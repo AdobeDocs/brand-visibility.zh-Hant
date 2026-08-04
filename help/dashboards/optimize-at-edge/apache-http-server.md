@@ -2,9 +2,12 @@
 title: 邊緣最佳化 - Apache HTTP 伺服器
 description: 瞭解如何在Adobe Brand Visibility中設定Apache HTTP Server （自行託管反向Proxy） BYOCDN以在Edge進行最佳化。
 feature: Opportunities
-product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+product_v2:
+  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2:
+  - id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2:
+  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
 source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
 workflow-type: tm+mt
 source-wordcount: 588
