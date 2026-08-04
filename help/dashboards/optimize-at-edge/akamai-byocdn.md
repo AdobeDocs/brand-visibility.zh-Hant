@@ -18,10 +18,10 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 797
-ht-degree: 96%
+source-wordcount: 1170
+ht-degree: 66%
 
 ---
 
@@ -38,11 +38,57 @@ ht-degree: 96%
 * 從Edge UI擷取的Adobe Brand Visibility最佳化API金鑰。 相關步驟請參閱[檢索 API 金鑰](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
 * (選用) 若要測試中繼路由，請參閱[中繼 API 金鑰](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)。
 
+## 設定選項
+
+有兩種方法可設定Akamai以在Edge最佳化：
+
+* [**選項1：在Adobe Brand Visibility中引導式設定（建議）**](#option-1-guided-setup-in-adobe-brand-visibility) — 使用Adobe Brand Visibility部署路由設定。
+* [**選項2：手動設定**](#option-2-manual-setup) — 在Akamai屬性管理員中設定路由。
+
+## 選項1：Adobe Brand Visibility中的引導式設定
+
+引導式設定需要在您自己的Akamai帳戶中使用Akamai EdgeGrid API使用者端，並具有&#x200B;**屬性管理員(PAPI) — 讀取 — 寫入**&#x200B;目標屬性的群組和合約的存取權，以及在Akamai Staging和Production上啟用屬性版本的許可權。 Adobe Brand Visibility僅將這些憑證用於設定，不會儲存它們。
+
+### 準備Akamai EdgeGrid API使用者端
+
+如果您還沒有合適的API使用者端，請在Akamai控制中心建立一個使用者端：
+
+1. 開啟&#x200B;**管理>識別與存取**。
+2. 在&#x200B;**使用者和API使用者端**&#x200B;上，選取&#x200B;**建立API使用者端**。
+3. 選取&#x200B;**我自己**，然後選取&#x200B;**進階**。 將使用者端限製為&#x200B;**屬性管理員(PAPI) — READ-WRITE**，僅保留目標群組和合約，並確認在中繼和生產環境上啟用的許可權。
+4. 建立使用者端，然後立即下載或複製認證檔案。 您需要使用者端密碼、API主機、存取權杖和使用者端權杖。 使用者端密碼只會顯示一次。
+
+![在Akamai Identity and Access Management中建立API使用者端](/help/assets/optimize-at-edge/akamai-iam-create-api-client.png)
+
+![將API使用者端限製為屬性管理員(PAPI)讀寫](/help/assets/optimize-at-edge/akamai-iam-advanced-papi.png)
+
+>[!NOTE]
+>
+>將認證檔案儲存在組織核准的密碼管理員中。 Adobe Brand Visibility不會儲存這些認證；這些認證會保留在您的瀏覽器工作階段中，並在您關閉部署儀表板時清除。
+
+### 部署路由設定
+
+1. 針對您要設定的URL開啟&#x200B;**CDN設定**。
+2. 在&#x200B;**將最佳化部署到AI代理程式**&#x200B;中，視需要選取&#x200B;**啟用**。
+3. 選取&#x200B;**在Akamai (Beta)**&#x200B;中部署路由。
+4. 貼上EdgeGrid認證檔案，或分別輸入使用者端密碼、API主機、存取權杖和使用者端權杖，然後連線。
+5. 選取Akamai屬性，檢閱提議的變更，然後依照引導式步驟進行部署。 啟用新屬性版本前請先取得核准。
+
+從Adobe Brand Visibility![&#128279;](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)在Akamai中部署路由
+
+>[!NOTE]
+>
+>引導式設定可作為合格帳戶的搶先存取功能使用。 如需入門協助，請連絡您的Adobe客戶團隊或傳送電子郵件至[llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)。
+
+## 選項 2：手動設定
+
+使用下列步驟手動設定Akamai屬性管理員規則。
+
 **設定**
 
 下列 Akamai Property Manager 規則將代理式 HTML 頁面流量路由至 Edge Optimize。 設定包含以下步驟：
 
-## &#x200B;1. 設定路由推薦準則 (使用者 AI 代理與 HTML 流量比對)
+### &#x200B;1. 設定路由推薦準則 (使用者 AI 代理與 HTML 流量比對)
 
 設定下列使用者代理的路由：
 
@@ -64,7 +110,7 @@ ht-degree: 96%
 
 ![設定路由準則](/help/assets/optimize-at-edge/akamai-step1-routing.png)
 
-## &#x200B;2. 設定來源和 SSL 行為
+### &#x200B;2. 設定來源和 SSL 行為
 
 將來源設定為 `live.edgeoptimize.net`，並將比對 SAN 設定為 `*.edgeoptimize.net`
 
@@ -74,17 +120,17 @@ ht-degree: 96%
 
 ![Set 來源和 SSL 行為](/help/assets/optimize-at-edge/akamai-step2-origin.png)
 
-## &#x200B;3. 設定快取金鑰變數
+### &#x200B;3. 設定快取金鑰變數
 
 將快取鍵變數 `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` 設為 `LLMCLIENT=TRUE;X_FORWARDED_HOST={{builtin.AK_HOST}}`
 
 ![設定快取金鑰變數](/help/assets/optimize-at-edge/akamai-step3-cachekey.png)
 
-## &#x200B;4. 快取規則
+### &#x200B;4. 快取規則
 
 ![快取規則](/help/assets/optimize-at-edge/akamai-step4-rules.png)
 
-## &#x200B;5. 修改傳入要求標頭
+### &#x200B;5. 修改傳入要求標頭
 
 設定以下傳入要求標頭：
 `x-edgeoptimize-api-key` 設定為從 LLMO 擷取的 API 金鑰
@@ -93,7 +139,7 @@ ht-degree: 96%
 
 ![修改傳入要求標頭](/help/assets/optimize-at-edge/akamai-step5-request.png)
 
-## 透過防火牆規則允許邊緣最佳化 (選用)
+### 透過防火牆規則允許邊緣最佳化 (選用)
 
 {{waf-allowlist-setup}}
 
@@ -103,25 +149,25 @@ ht-degree: 96%
 >
 >同時將 Akamai Bot Manager 中的 `*AdobeEdgeOptimize/1.0*` 使用者代理和 `x-edgeoptimize-fetcher-key` 標頭加入允許清單。
 
-## &#x200B;6. 修改傳入回應標頭
+### &#x200B;6. 修改傳入回應標頭
 
 ![修改傳入回應標頭](/help/assets/optimize-at-edge/akamai-step6-response.png)
 
-## &#x200B;7. 快取 ID 修改
+### &#x200B;7. 快取 ID 修改
 
 ![快取 ID 修改](/help/assets/optimize-at-edge/akamai-step7-cacheid.png)
 
-## &#x200B;8. 修改傳出要求標頭
+### &#x200B;8. 修改傳出要求標頭
 
 將 `x-forwarded-host` 標頭設為 `{{builtin.AK_HOST}}`
 
 ![修改傳出要求標頭](/help/assets/optimize-at-edge/akamai-step8-outgoing-request.png)
 
-## &#x200B;9. 網站容錯移轉
+### &#x200B;9. 網站容錯移轉
 
 網站容錯移轉設定包含兩個部分：主要邊緣最佳化路由規則內的容錯移轉行為，以及當發生遞補時新增回應標頭的同級規則。
 
-### 9a. 設定網站容錯移轉行為
+#### 9a. 設定網站容錯移轉行為
 
 在主要邊緣最佳化路由規則中，建立一個名為「**網站容錯移轉行為**」的子規則。 將其設定為「**符合任何**」並新增這些條件：
 
@@ -132,7 +178,7 @@ ht-degree: 96%
 
 ![設定網站容錯移轉行為](/help/assets/optimize-at-edge/akamai-step9-failover-settings.png)
 
-### 9b. 設定容錯移轉回應標頭規則
+#### 9b. 設定容錯移轉回應標頭規則
 
 >[!IMPORTANT]
 >

@@ -19,10 +19,10 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 2345
-ht-degree: 98%
+source-wordcount: 2557
+ht-degree: 91%
 
 ---
 
@@ -40,7 +40,34 @@ ht-degree: 98%
 * 從Edge UI擷取的Adobe Brand Visibility最佳化API金鑰。 相關步驟請參閱[檢索 API 金鑰](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
 * (選用) 若要測試中繼路由，請參閱[中繼 API 金鑰](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)。
 
-## 步驟 1：建立邊緣最佳化來源
+## 設定選項
+
+有兩種方法可設定CloudFront以在Edge最佳化：
+
+* [**選項1：在Adobe Brand Visibility中引導式設定（建議）**](#option-1-guided-setup-in-adobe-brand-visibility) — 使用Adobe Brand Visibility部署路由設定。
+* [**選項2：手動設定**](#option-2-manual-setup) — 在AWS主控台中設定路由。
+
+## 選項1：Adobe Brand Visibility中的引導式設定
+
+1. 針對您要設定的URL開啟&#x200B;**CDN設定**。
+2. 在&#x200B;**將最佳化部署到AI代理程式**&#x200B;中，視需要選取&#x200B;**啟用**。
+3. 選取&#x200B;**在CloudFront (Beta)中部署路由**。
+4. 輸入包含CloudFront分配的12位數AWS帳戶ID。
+5. 使用Adobe Brand Visibility產生的連結來建立聯結器角色。 如果您不是AWS管理員，請複製連結並與可以建立該角色的人共用。
+6. 選取您要設定的CloudFront分佈、現有來源和快取行為。
+7. 檢閱提出的變更，然後遵循引導步驟來部署和驗證設定。
+
+從Adobe Brand Visibility![&#128279;](/help/assets/optimize-at-edge/cloudfront-llmo-ui-deploy-via-automation.png)在CloudFront中部署路由
+
+>[!NOTE]
+>
+>引導式設定可作為合格帳戶的搶先存取功能使用。 如需入門協助，請連絡您的Adobe客戶團隊或傳送電子郵件至[llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)。
+
+## 選項 2：手動設定
+
+使用以下步驟手動設定CloudFront。
+
+### 步驟 1：建立邊緣最佳化來源
 
 **導覽：**「AWS 主控台」>「CloudFront」>「分發」>「[您的分發]」>「來源」標籤
 
@@ -66,7 +93,7 @@ ht-degree: 98%
 
 ![建立 Cloudfront 來源](/help/assets/optimize-at-edge/cloudfront-origin-creation.png)
 
-## 步驟 2：建立檢視器請求函式
+### 步驟 2：建立檢視器請求函式
 
 **導覽：**「AWS 主控台」>「CloudFront」>「函式」
 
@@ -88,7 +115,7 @@ ht-degree: 98%
 ![建立 Cloudfront 函式](/help/assets/optimize-at-edge/cloudfront-function-creation.png)
 
 
-## 步驟 3：設定快取原則
+### 步驟 3：設定快取原則
 
 **導覽：**「AWS 主控台」>「CloudFront」>「分發」>「[您的分發]」>「行為」
 
@@ -98,7 +125,7 @@ ht-degree: 98%
 * **情境 B (自訂原則)：**&#x200B;您會看到已選取&#x200B;**快取原則**，而且該原則使用由您或您的團隊建立的名稱 (非 AWS 提供的原則)。
 * **情境 C (受管理原則)：**&#x200B;您會看到已選取&#x200B;**快取原則**，而且該原則使用 AWS 提供的名稱，例如 `CachingOptimized`、`CachingDisabled` 或 `CachingOptimizedForUncompressedObjects`，且這些名稱無法編輯。
 
-### 情境 A：舊版快取設定
+#### 情境 A：舊版快取設定
 
 如果您的行為使用舊版快取設定：
 
@@ -119,7 +146,7 @@ ht-degree: 98%
 
 4. 按一下「**儲存變更**」。
 
-### 情境 B：具有自訂快取原則的非舊版設定
+#### 情境 B：具有自訂快取原則的非舊版設定
 
 如果您的行為已使用自訂快取原則 (由您建立而非 AWS 管理的原則)：
 
@@ -129,7 +156,7 @@ ht-degree: 98%
 
 2. 按一下「**編輯**」。
 
-3. 建議將&#x200B;**最小 TTL**  設定為 `0`。但是，如果您目前的最小 TTL 已經很短，則可能無需變更。
+3. 建議將「**最小 TTL**」設定為「`0`」。 不過，如果您目前的「最小 TTL」已經很短，則可能不需要變更。
    ![快取原則 TTL 設定](/help/assets/optimize-at-edge/cloudfront-cache-policy-ttl.png)
 
 4. 在「**快取鍵設定**」>「**標頭**」下方，連同您現有的包含項目，新增「`x-edgeoptimize-config`」和「`x-edgeoptimize-url`」。
@@ -137,7 +164,7 @@ ht-degree: 98%
 
 5. 按一下「**儲存變更**」。
 
-### 情境 C：具有受管理之 (AWS) 快取原則的非舊版設定
+#### 情境 C：具有受管理之 (AWS) 快取原則的非舊版設定
 
 如果您的行為使用 AWS 管理的快取原則 (例如 `CachingOptimized`)，就無法加以編輯。 您必須建立新的自訂快取原則來複製現有的受管理原則設定，並在上方新增 Edge Optimize 標頭。
 
@@ -185,12 +212,12 @@ ht-degree: 98%
    3. 從下拉式選單中選擇「`edgeoptimize-cache`」。
    4. 按一下「**儲存變更**」。
 
-## 步驟 4：建立 Lambda@Edge 函式 (來源請求與回應)
+### 步驟 4：建立 Lambda@Edge 函式 (來源請求與回應)
 
 >[!IMPORTANT]
 >Lambda@Edge 函式&#x200B;**必須在 `us-east-1` (維吉尼亞州北部) 區域**&#x200B;建立。 這是 AWS 的要求。 即使是在 `us-east-1` 中建立函式，AWS 會自動將函式複製到全球所有 CloudFront 邊緣位置，以便在距離檢視器最近的邊緣位置執行函式。 繼續執行之前，請確認您位於 AWS 主控台中的 `us-east-1` 區域。
 
-### 建立 Lambda 函式
+#### 建立 Lambda 函式
 
 **導覽：**「AWS 主控台」>「Lambda」
 
@@ -210,7 +237,7 @@ ht-degree: 98%
 
 7. 記下「**設定**」>「**權限**」下方顯示的&#x200B;**執行角色名稱** (例如 `edgeoptimize-origin-role-xxxxx`)。 在接下來的步驟中，您會需要此名稱。
 
-### 更新執行角色的信任原則
+#### 更新執行角色的信任原則
 
 自動建立的角色只會信任 `lambda.amazonaws.com`。 針對 Lambda@Edge，您也必須新增「`edgelambda.amazonaws.com`」。
 
@@ -225,7 +252,7 @@ ht-degree: 98%
 >[!WARNING]
 >Lambda@Edge **必須**&#x200B;設定服務主體 `edgelambda.amazonaws.com`。 若沒有服務主體，CloudFront 就無法在邊緣位置叫用您的函式。
 
-### 修正 CloudWatch 記錄權限原則
+#### 修正 CloudWatch 記錄權限原則
 
 自動建立的角色隨附針對一般 Lambda 設定的 `AWSLambdaBasicExecutionRole` 原則，而該原則的 Lambda@Edge 區域和記錄群組名稱皆不正確。 您必須加以更新。
 
@@ -242,7 +269,7 @@ ht-degree: 98%
 >[!WARNING]
 >ARN 中的區域必須是 `*`，Lambda@Edge 會在離檢視器最近的邊緣位置執行，因此記錄會寫入邊緣位置所在區域的 CloudWatch (例如 `ap-south-1`、`eu-west-1`)，而不一定是在 `us-east-1`。 記錄群組會使用冠上區域前置詞的名稱：`/aws/lambda/us-east-1.FUNCTION_NAME`，其中 `us-east-1` 永遠是函式的主區域。
 
-### 修正 CloudWatch 記錄連結
+#### 修正 CloudWatch 記錄連結
 
 根據預設，Lambda 主控台中的「**檢視 CloudWatch 記錄**」捷徑連結到 `us-east-1` 中的 `/aws/lambda/FUNCTION_NAME`，這是錯誤的 Lambda@Edge 記錄群組。 設定自訂記錄群組，讓連結指向正確的路徑。
 
@@ -263,7 +290,7 @@ ht-degree: 98%
 >[!NOTE]
 >即使在此修正之後，如果您在錯誤的區域，**檢視 CloudWatch 記錄**&#x200B;連結會開啟正確的記錄群組名稱，但可能不會顯示任何資料。 Lambda@Edge 記錄寫入到處理請求的邊緣區域 (例如 `eu-west-1`、`ap-south-1`)，而不是 `us-east-1`。 您仍需在 CloudWatch 中切換到正確的區域才能檢視記錄。
 
-### 發佈版本
+#### 發佈版本
 
 1. 在函式頁面上，按一下「**動作**」(右上方) >「**發佈新版本**」。
 
@@ -275,7 +302,7 @@ ht-degree: 98%
 4. 複製或記下&#x200B;**函式 ARN**，在下一個步驟會需要使用。
    ![Lambda ARN](/help/assets/optimize-at-edge/cloudfront-lambda-arn.png)
 
-## 步驟 5：將函式和快取原則與行為建立關聯
+### 步驟 5：將函式和快取原則與行為建立關聯
 
 **導覽：**「AWS 主控台」>「CloudFront」>「分發」>「[您的分發]」>「行為」
 
@@ -294,11 +321,11 @@ ht-degree: 98%
 
 4. 按一下「**儲存變更**」。
 
-## 透過防火牆規則允許邊緣最佳化 (選用)
+### 透過防火牆規則允許邊緣最佳化 (選用)
 
 {{waf-allowlist-setup}}
 
-## 步驟 6：測試設定
+### 步驟 6：測試設定
 
 **1. 測試機器人流量 (應經過最佳化)**
 
