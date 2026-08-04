@@ -1,14 +1,13 @@
 ---
 cloud: Experience Cloud
 solution: LLM Optimizer
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
 usetq: true
 type: Documentation
 description: LLM Optimizer檔案。
 mini-toc-levels: 2
 feature-set: LLM Optimizer
-git-repo: https://github.com/AdobeDocs/brand-visibility.zh-Hant
+git-repo: https://github.com/AdobeDocs/brand-visibility.en
 index: true
 recommendations: noDisplay
 source-git-commit: f00f000667054b1cf1b76c79cc84e691b9a40c95
