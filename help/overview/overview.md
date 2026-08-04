@@ -1,0 +1,91 @@
+---
+title: Adobe Brand Visibility概觀
+description: 瞭解Adobe Brand Visibility （前身為LLM Optimizer）如何促進AI導向式搜尋的品牌可見度。 追蹤提及次數、引用次數和洞察。 立即開始最佳化，以利增進參與度和影響力。
+feature: Onboarding
+autotag-review: '2026-07-15T18:10:25.350Z'
+TQID: 'https://experienceleague.adobe.com/C-54mDBaDgmIWPOrLhkeUHlK1cXMbX0kRNrJZTC--4c'
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: c898dfb2-0885-42fb-b2af-b2d756752646id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+source-git-commit: 9baeae67c68ee6b5d0d9374ad70f59f5b823ad55
+workflow-type: tm+mt
+source-wordcount: 540
+ht-degree: 47%
+
+---
+
+
+# Adobe Brand Visibility概觀
+
+<!--
+>[!VIDEO](https://video.tv.adobe.com/v/3492471/?learn=on){transcript=true}
+
+-->
+
+本頁面概述開始使用工具前，您需要瞭解有關Adobe Brand Visibility的所有內容：
+
+* [什麼是Adobe Brand Visibility？](#what-is-adobe-brand-visibility)
+* [什麼是Adobe Brand Visibility功能？](#what-are-adobe-brand-visibility-capabilities)
+* [為什麼 LLM 最佳化對您的品牌很重要？](#why-llm-optimization-matters-for-your-brand)
+* [哪些人應該使用Adobe Brand Visibility？](#who-should-use-adobe-brand-visibility)
+* [Adobe Brand Visibility有什麼用處？](#what-can-i-do-with-adobe-brand-visibility)
+
+>[!NOTE]
+>
+> LLM Optimizer已演化為Adobe Brand Visibility，在單一工作流程中結合Adobe的最佳化功能與Semrush的市場情報。 客戶現在可以順暢地從瞭解他們在AI可見度方面的差距，轉變為排定商機的優先順序，並部署可改善品牌可見度的最佳化。
+
+## 什麼是Adobe Brand Visibility？
+
+Adobe Brand Visibility是創作AI優先的應用程式，適用於Generative Engine Optimization （也稱為Answer Engine Optimization），旨在協助品牌在AI驅動的搜尋環境中提升其可見度、準確性和影響力。 此應用程式可以針對品牌在 AI 生成回答中的存在感進行洞察分析、提供指示性內容建議，並自動執行最佳化修正。
+
+## 什麼是Adobe Brand Visibility功能？
+
+Adobe Brand Visibility提供一套工具，專門針對產生式引擎最佳化而設計：
+
+* **衡量品牌能見度**：追蹤您的品牌出現在 AI 驅動的搜尋結果中的時間點、位置和頻率，並提供明確的能見度分數以利進行基準分析。
+* **其他品牌基準對照**：將您的品牌之聲量佔比和存在感，與其他品牌 (包括生成式引擎中的競爭者) 進行比較。
+* **探索可操作的機會**：找出內容與技術方面需改進的地方 (例如常見問答集、摘要、結構描述、可抓取性)，以增加提及次數和引用次數。
+* **追蹤流量影響**：監視指向您的自有資產的代理式 (AI 助理) 和轉介流量，將能見度與參與度關聯。
+* **實現團隊協作**：共用儀表板、指派負責人，並讓行銷、SEO 和傳播團隊的目標保持一致。
+
+## 為什麼 LLM 最佳化對您的品牌很重要？
+
+LLM 最佳化的重要性越來越高：
+
+* AI 生成回答正在重塑消費者的探索行為。
+* Adobe Brand Visibility可確保您的品牌在這些環境中可見、準確且具有影響力。
+* 此工具將 AI 能見度轉化為實質的業務成果，例如參與度和收入。
+* 在零點按歷程的環境中，此工具是保持競爭力的關鍵所在。
+
+## 哪些人應該使用Adobe Brand Visibility？
+
+生成式引擎最佳化在本質上就必須跨部門運作。 Adobe Brand Visibility是使用此鏡頭為列出的不同角色設計的：
+
+* **行銷經理**&#x200B;要衡量 AI 搜尋中的品牌能見度和行銷活動成效。
+* **SEO 分析人員**&#x200B;要追蹤品牌提及次數、引用次數和其他洞察，作為制定內容策略的參考。
+* **公關傳播經理**&#x200B;透過第三方平台追蹤 LLM 的品牌知覺，並處理錯誤資訊、管理情緒及維護品牌信任度。
+
+## Adobe Brand Visibility有什麼用處？
+
+透過Adobe Brand Visibility，您可以：
+
+**測量品牌可見度** — 追蹤在AI支援的搜尋結果中提及您品牌的時間、地點和頻率。透過清晰的可見度分數超越猜測，您可以隨時間設定基準。請參閱[品牌可見度檢視](/help/dashboards/brand-visibility-overview.md)。
+**設定其他人的基準** — 瞭解您的品牌如何與包括創成式引擎競爭者在內的其他品牌進行比對。找出聲音份額差距，發掘競爭優勢。請參閱[品牌可見度檢視](/help/dashboards/brand-visibility-overview.md)。
+**探索可操作的商機** — 精確定位內容商機（例如常見問答集、摘要、結構描述）和技術商機（可抓取性、索引問題），這些商機會直接增加提及次數和引用次數。檢視[機會儀表板](/help/dashboards/opportunities-overview.md)。
+**追蹤來自AI的流量影響** — 監視代理流量（來自AI助理）並引薦流量（來自引文的使用者點按）到您擁有的屬性。將GEO可見性與實際參與度繫結。檢視[代理流量儀表板](/help/dashboards/agentic-traffic.md)和[引薦流量儀表板](/help/dashboards/referral-traffic.md)。
+**啟用Team Collaboration** — 共用儀表板、指派提示或類別的擁有者，並確保在行銷、搜尋引擎最佳化(SEO)和通訊功能間追蹤可見度目標。請參閱[Collaboration儀表板](/help/dashboards/collaboration.md)。
+
+## 了解更多
+
+以下資源可協助您充份運用Adobe Brand Visibility：
+
+* [快速入門](/help/overview/quick-start.md)讓您快速上手使用。
+* [儀表板總覽](/help/dashboards/dashboards-overview.md)說明Adobe Brand Visibility中可用的所有儀表板。
+* [設定類別、主題、提示和其他品牌以追蹤的最佳實務](/help/overview/best-practices-topics-prompts.md)包含設定Adobe Brand Visibility的重要資訊。
+* [最佳做法](/help/tutorials/best-practices.md)讓您了解 LLM 最佳化的最佳做法，以提升您的品牌在 AI 搜尋中的能見度。
+
+
+
+
+
+

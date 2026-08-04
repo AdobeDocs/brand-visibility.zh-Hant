@@ -1,0 +1,165 @@
+---
+title: 快速入門
+description: 瞭解如何入門品牌和網域、啟用試用版，以及完成Adobe Brand Visibility （前身為LLM Optimizer）的設定。
+feature: Quickstart, Onboarding
+autotag-review: '2026-07-15T18:07:16.514Z'
+TQID: 'https://experienceleague.adobe.com/Hp5j1st4fkfiBVKTTL-eHQX6Ovmw61-2hX2g1T8Ui8Y'
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9aid: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: d00e9f03-e50b-4162-b143-0c0817c937c2id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: ecc41f157b55964e9983288085c17098b17507e4
+workflow-type: tm+mt
+source-wordcount: 1234
+ht-degree: 62%
+
+---
+
+
+# 快速入門
+
+若要開始使用Adobe Brand Visibility，請完成入門流程。 然後，請自訂類別、主題和提示，設定內容傳遞網路記錄轉送並開啟[儀表板](/help/dashboards/dashboards-overview.md)，即可獲得更完整的深入分析。
+
+>[!NOTE]
+>
+>LLM Optimizer已演化為Adobe Brand Visibility，在單一工作流程中結合Adobe的最佳化功能與Semrush的市場情報。 客戶現在可以順暢地從瞭解他們在AI可見度方面的差距，轉變為排定商機的優先順序，並部署可改善品牌可見度的最佳化。
+
+
+## 品牌導向體驗 {#brand-centric-experience}
+
+根據預設，客戶會從聚焦式、品牌優先的介面搭配由上線流程驅動的設定開始使用。 在這個介面中，每個組織開始時都有一個使用中的品牌並可以選擇其他建議品牌。<!--Existing Adobe Brand Visibility customers will shift to this Brand Centric experience gradually.-->
+
+## 上線概觀
+
+上線程序從您將網域和品牌名稱上線開始。 以下詳細說明了入門歷程的每個部分，以及有關如何儘快開始使用Adobe Brand Visibility的實用提示。
+
+### 允許Adobe Brand Visibility存取公開頁面
+
+為了提供精確的內容和技術建議，Adobe Brand Visibility需要存取您的公開頁面。 而這項操作是透過安全內部爬蟲 (Spacecat/1.0 使用者代理) 所完成。
+
+設定要求：
+
+* 在網站的 robots.txt 檔案或機器人流量管理規則的允許清單中，加入 Spacecat/1.0 使用者 AI 代理。
+* 請確認在網域或內容傳遞網路層級皆未封鎖相關頁面。 被封鎖的頁面無法編入索引，意味著無法為這些頁面生成最佳化任務和洞察。
+
+如果儀表板中顯示的內容能見度很低，請確認爬蟲可以存取您的網域。 存取權受限制是索引不完整的常見原因。
+
+## 步驟 1：將您的品牌名稱和網域上線 {#step-1-onboard-your-domain}
+
+若要開始使用Adobe Brand Visibility，請先啟用您的試用版（如果適用），並加入您的品牌名稱和網域。
+
+### 啟用試用版
+
+依您的 Adobe 產品而定，啟用流程會有所不同。
+
+#### AEM Cloud 客戶
+
+若要啟用試用版，您身為 AEM Cloud 客戶，可以執行下列動作：
+
+* 導覽至[Experience Hub](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/experience-hub/experience-hub)，並使用產品公告卡啟用Adobe Brand Visibility。 選取&#x200B;**試用Adobe Brand Visibility**&#x200B;後，您會重新導向至[https://abv.adobe.com](https://abv.adobe.com)。 透過 IMS 登入，然後輸入網域和品牌名稱，開始上線程序。
+* 或直接移至[https://abv.adobe.com](https://abv.adobe.com)並登入。
+
+![Adobe Brand Visibility試用版](/help/overview/assets/llm-trial.png)
+
+#### Adobe Analytics 和 Adobe Customer Journey Analytics
+
+Adobe Analytics 和 Adobe Customer Journey Analytics 的客戶會在 Experience Cloud 首頁看到一個橫幅。
+
+![Experience Cloud首頁包含開始您的Adobe Brand Visibility試用橫幅](/help/overview/assets/experience-cloud-llmo-trial-banner.png)
+
+您可以透過下列其中一種方式啟用試用版：
+
+* 在橫幅中選取&#x200B;**開始您的Adobe Brand Visibility試用版**。
+* 直接移至[https://abv.adobe.com](https://abv.adobe.com)並登入。
+
+試用版啟用後，開始將您的品牌名稱和網域上線。
+
+>[!NOTE]
+>
+> * **免費試用版：** AEM Cloud和Adobe Analytics/Customer Journey Analytics客戶可以使用Adobe Brand Visibility的免費試用版。
+> * **在 2026 年 4 月 1 日當天或之後啟用試用版的客戶，**&#x200B;可使用最多 100 個提示、一個網域，以及針對單一機會類型在最多 10 個 URL 中部署最佳化。
+> * **在 2026 年 4 月 1 日之前啟用試用版的客戶，**&#x200B;根據其現有條款，可以繼續存取最多 200 個提示。
+>
+>超出上限的使用量需有另外的授權合約。 依「現狀」及「現可提供」之基礎提供存取權，並可隨時修改、限制或移除。 如需詳細資訊，請聯絡您的帳戶代表。
+
+#### 將您的品牌名稱和網域上線
+
+開始使用Adobe Brand Visibility的品牌名稱和網域。
+
+1. 輸入您的品牌名稱和關聯的網域。
+
+   * 這個網域應是您想要分析和最佳化內容的主要網域。
+
+1. 完成上線。
+
+   * 提交後，Adobe Brand Visibility就會開始分析您的網域並產生深入分析。
+
+>[!NOTE]
+>處理完成之前，新新增的提示不會出現在[品牌可見度檢視](/help/dashboards/brand-visibility-overview.md)中。
+
+>[!NOTE]
+>您提供的網域將供組織中所有人使用，且無法變更。
+
+在上線階段將生成一組少量的類別、主題和提示。 您的網站上線後不久，即可獲取針對這些提示所做的品牌存在感分析。
+
+也可以在邊緣架構部署最佳化。 深入瞭解[在Edge最佳化 — 常見問題](/help/dashboards/optimize-at-edge/overview.md#frequently-asked-questions)。
+
+此外，若要進行流量分析，請設定[內容傳遞網路記錄轉寄](#step-4)。 Adobe Brand Visibility需要來自代理和引薦流量的品牌存在感資料和深入分析，以識別機會並提供可提升AI可見度的規範性建議。
+
+### 非 AEM Cloud 客戶
+
+貴組織完成商業合約後，您會使用您組織選取的網域加入Adobe Brand Visibility。 上線完成時，請登入[https://abv.adobe.com](https://abv.adobe.com)。
+
+## 第 2 步：自訂類別、主題和提示 {#step-2-customize-categories-topics-and-prompts}
+
+您的網站上線後，您便可以檢視根據上線階段自動生成的一小組提示進行的品牌存在感分析。 之後，您可以自訂品牌的類別、主題和提示。
+
+### 品牌導向體驗的類別、主題和提示
+
+您可以新增類別、主題和提示，如下所示：
+
+* **類別** — 瀏覽至&#x200B;**品牌管理**，然後按一下&#x200B;**類別**。 類別是在全域層級定義，並套用至「品牌管理」下的所有品牌。
+
+  ![在導覽中使用類別的品牌管理](/help/assets/brand-centric-experience/llmo-app-shell.png)
+
+* **主題和提示** — 瀏覽至&#x200B;**提示管理**&#x200B;以建立主題和提示，包括特定品牌的提示。
+
+>[!NOTE]
+>您詢問 LLM 的確切提示並不會對外公開，因為 LLM 並未揭露這些內容。
+
+>[!NOTE]
+>
+> 如需如何設定類別、主題、提示的詳細資訊，請參閱[設定類別、主題、提示的最佳做法](/help/overview/best-practices-topics-prompts.md)頁面。
+
+## 第 3 步：品牌存在感洞察
+
+您的網域上線後，您將會在品牌存在感視圖中看到根據上線期間自動生成的提示所獲取的初步洞察。 一旦您自訂自己的類別、主題和提示，Adobe Brand Visibility就會根據您提供的提示自動觸發品牌存在感分析，結果將在24小時內可用。
+
+導覽至「**品牌存在感**」，然後使用品牌下拉式選單選取要查看品牌存在感的品牌。 您也可以使用此體驗，在「**所有品牌**」層級檢視品牌能見度。
+
+## 第 4 步：提供內容傳遞網路記錄轉送的相關資訊 {#step-4}
+
+若要解除鎖定代理流量和引薦流量深入分析，請註冊CDN記錄轉送，讓Adobe Brand Visibility可讀取您的存取記錄。
+
+### 內容傳遞網路記錄轉送
+
+您可以用以下方式加入取自&#x200B;**品牌管理**&#x200B;的內容傳遞網路記錄轉送資訊：開啟「**品牌管理**」，然後點選「**內容傳遞網路**」標籤。
+
+![品牌管理 — 內容傳遞網路記錄轉送](/help/assets/brand-centric-experience/brands-management-cdn.png)
+
+>[!NOTE]
+>關於使用客戶管理的內容傳遞網路 (BYOCDN) 時進行記錄轉送的詳細資訊，請參閱 [BYOCDN 記錄轉送概觀](/help/overview/log-forwarding/log-forwarding-overview.md)
+
+
+## 第 5 步：探索儀表板並採取行動
+
+提供內容傳遞網路記錄轉送的資訊後，您可以從左側的導覽區段存取所需的儀表板。
+
+* 檢視[品牌可見度檢視](/help/dashboards/brand-visibility-overview.md)，並檢視您的可見度分數和追蹤您相對於其他品牌的效能。
+* 若已經設定內容傳遞網路記錄轉寄，請探索[代理式](/help/dashboards/agentic-traffic.md)和[轉介流量](/help/dashboards/referral-traffic.md)儀表板。
+* 使用[機會](/help/dashboards/opportunities-overview.md)來找出需要改善的內容與技術項目。
+* 匯出資料並與您的團隊協作，或邀請您的同事使用產品。
+
+最後，若要完全瞭解Adobe Brand Visibility的功能，您應該探索所有可用的[控制面板](/help/dashboards/dashboards-overview.md)。
+
