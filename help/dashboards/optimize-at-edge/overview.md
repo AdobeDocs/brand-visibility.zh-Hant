@@ -24,9 +24,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: c23d1a55ec58a9285d12d39d362610c2a13e72d3
+source-git-commit: 1809723e7bec7fb18942d134255f2e74ffa1721f
 workflow-type: tm+mt
-source-wordcount: 2954
+source-wordcount: 3195
 ht-degree: 90%
 
 ---
@@ -133,8 +133,8 @@ Edge最佳化是Adobe Brand Visibility中的邊緣型部署功能，可為LLM使
 
 ### 復原內容能見度
 
-此機會可標記因用戶端轉譯導致對 AI 代理隱藏關鍵內容的頁面。所識別的每個頁面都會確切顯示 AI 代理視角中缺少哪些內容、醒目標示能見度缺口，並讓您可以直接套用變更以復原所隱藏的內容。當您透過邊緣最佳化部署此機會時，系統會為 LLM 使用者代理提供預先轉譯的 AI 最佳化頁面版本，使其無需執行 Javascript 即可存取完整內容。
-這樣可確保該頁面首先以完全可見的狀態呈現給 AI 代理。在該預先轉譯的 HTML 之上，系統再套用其他增強功能。
+這個機會將標示那些因為用戶端轉譯，導致主要內容被隱藏使得 AI 代理無法讀取的頁面。 對於所指出的每個頁面，此機會將準確地告訴您 AI 代理視圖中缺少哪些內容、特別標示能見度缺口，並讓您直接套用變更以復原隱藏的內容。 當您透過邊緣最佳化部署此機會時，系統會將預先轉譯的 AI 最佳化頁面版本提供給 LLM 使用者代理，讓他們無需執行 Javascript 亦可存取完整內容。
+這樣做可確保 AI 代理優先完整讀取頁面內容。 在該預先轉譯的 HTML 上，再套用其他增強功能。
 
 >[!IMPORTANT]
 >若使用邊緣最佳化部署，則此預先轉譯功能會自動套用至下列所有機會，以確保 AI 代理可以完整讀取頁面內容。
@@ -223,9 +223,9 @@ Edge最佳化是Adobe Brand Visibility中的邊緣型部署功能，可為LLM使
 
 可以，試用版客戶可以存取一個最佳化機會，並將其部署至最多 10 個頁面。 預設情況下，該機會是「復原內容能見度」，可讓 AI 代理存取頁面內容的完整版本。
 
-問：您使用邊緣最佳化鎖定哪類 LLM？
+問：「Edge最佳化」鎖定哪些AI平台？
 
-要鎖定的使用者代理清單是由您在上線流程中定義的。
+Edge最佳化可為ChatGPT、Perplexity和Claude提供支援的機會，涵蓋最大、最具影響力的LLM流量。 隨著AI生態系統的發展，我們將繼續評估對其他平台的支援，這些平台可為客戶提供有意義的價值。
 
 <!--
 Q. What does "Edge" in Optimize at Edge mean?
@@ -243,7 +243,7 @@ The CDN is where the optimized version of the page is assembled and delivered to
 
 問：當來源更新內容時會發生什麼事？
 
-只要基礎來源頁面未變更，我們就會從快取中提供您頁面的最佳化版本。不過，當來源確實變更&#x200B;**復原內容可見度**&#x200B;時，我們的系統會自動重新整理，因此AI代理程式一律會收到最新的內容。這是因為我們使用低快取存留時間(TTL)設定（依分鐘數順序），因此您網站上的任何內容更新都會觸發該視窗中的新最佳化。針對&#x200B;**新增LLM友善摘要**&#x200B;等內容機會，Adobe Brand Visibility會監控來源頁面是否有變更。如果偵測到變更，我們會暫停最佳化並將其標幟為人類檢閱，以防止代理程式可見頁面和人類可見頁面之間的內容漂移。
+只要基礎的來源頁面未變更，我們會從快取提供頁面的最佳化版本。 但是，當來源的&#x200B;**復原內容能見度**&#x200B;確實有所變更時，我們的系統會自動重新整理，讓 AI 代理總是收到最新的內容。 這是因為我們使用低快取存留時間 (TTL) 設定 (通常只有數分鐘)，以便您的網站上任何內容更新都會在該視窗中觸發新的最佳化。 針對&#x200B;**新增LLM友善摘要**&#x200B;等內容機會，Adobe Brand Visibility會監控來源頁面是否有變更。 如果偵測到變更，我們會暫停最佳化並加上人工審閱的標記，防止 AI 代理可見頁面和真人可見頁面之間出現內容偏差。
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
 
 問：邊緣最佳化是否僅適用於使用 Adobe Edge Delivery Service (EDS) 的網站？

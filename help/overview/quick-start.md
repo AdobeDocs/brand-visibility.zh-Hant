@@ -18,10 +18,10 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: ecc41f157b55964e9983288085c17098b17507e4
+source-git-commit: 21ddb260da7eaf4374a3a8b39e0cf591e573e5dd
 workflow-type: tm+mt
 source-wordcount: 1234
-ht-degree: 62%
+ht-degree: 59%
 
 ---
 
@@ -87,7 +87,7 @@ Adobe Analytics 和 Adobe Customer Journey Analytics 的客戶會在 Experience 
 >[!NOTE]
 >
 > * **免費試用版：** AEM Cloud和Adobe Analytics/Customer Journey Analytics客戶可以使用Adobe Brand Visibility的免費試用版。
-> * **在 2026 年 4 月 1 日當天或之後啟用試用版的客戶，**&#x200B;可使用最多 100 個提示、一個網域，以及針對單一機會類型在最多 10 個 URL 中部署最佳化。
+> * **在2026年4月1日或之後啟用試用版的客戶**&#x200B;最多可使用100個提示、一個網域，以及針對單一機會型別最多在50個URL中部署最佳化。
 > * **在 2026 年 4 月 1 日之前啟用試用版的客戶，**&#x200B;根據其現有條款，可以繼續存取最多 200 個提示。
 >
 >超出上限的使用量需有另外的授權合約。 依「現狀」及「現可提供」之基礎提供存取權，並可隨時修改、限制或移除。 如需詳細資訊，請聯絡您的帳戶代表。
