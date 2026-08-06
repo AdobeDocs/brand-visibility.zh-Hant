@@ -4,22 +4,14 @@ description: 瞭解Adobe Brand Visibility如何在沒有機器可讀文字的視
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:13.112Z'
 TQID: 'https://experienceleague.adobe.com/lsMTVS4cFaGnhZonULQE4MB31bMdkzxoKA62o4IBcz0'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 55d7496358dc4a51cd65480ba22b893fdfd99635
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87cid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 773
+source-wordcount: 779
 ht-degree: 89%
 
 ---
@@ -51,8 +43,8 @@ Adobe Brand Visibility會根據您的設定和頁面結構，標示內嵌媒體�
 
 每個頁面皆有以下項目：
 
-**多媒體摘要** – 衍生自影片內容的結構化摘要。
-**預覽** – 頁面的前後比較。
+**多媒體摘要** – 根據影片內容產生的結構化摘要。
+**預覽** – 套用前與套用後的頁面比較。
 
 ![目前建議中的有建議項目的 URL，已顯示的資料列以及內容修補、實施詳細資訊與理由](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-expand.png)
 
@@ -103,4 +95,4 @@ Adobe Brand Visibility會根據您的設定和頁面結構，標示內嵌媒體�
 
 ## 在示範中試用
 
-探索[&#x200B; Frescopa 示範](https://play.bv.now/org/demo-org)中的「新增多媒體逐字稿摘要」工作流程。
+探索[ Frescopa 示範](https://play.bv.now/org/demo-org)中的「新增多媒體逐字稿摘要」工作流程。

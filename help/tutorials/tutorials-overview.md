@@ -3,22 +3,14 @@ title: Adobe Brand Visibility概觀
 description: 瞭解Adobe Brand Visibility如何促進AI導向式搜尋的品牌可見度。 追蹤提及次數、引用次數和洞察。 立即開始最佳化，以利增進參與度和影響力。
 autotag-review: '2026-07-15T18:01:55.084Z'
 TQID: 'https://experienceleague.adobe.com/CLacB5dkUfEGpogS6f79CflqoSXpUtJmYLHmj53M2bs'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: b69b2659-1057-424e-8fc5-ed9e016dc554id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 397
-ht-degree: 61%
+source-wordcount: 512
+ht-degree: 70%
 
 ---
 
@@ -66,11 +58,11 @@ Adobe Brand Visibility提供一套工具，專門針對產生式引擎最佳化�
 
 透過Adobe Brand Visibility，您可以：
 
-**測量品牌能見度** — 追蹤在 AI 驅動的搜尋結果中提及您品牌的時間、地點和頻率。無需再靠猜測，利用明確的能見度分數，您可以建立長期的基準。
-**競爭者基準對照** — 了解您的品牌在生成式引擎方面與競爭者相比之表現。找出聲量佔比的缺口並發掘競爭優勢。
-**探索可操作的機會** — 準確指出可直接增加提及次數和引用次數的內容機會 (例如常見問題集、摘要、結構描述) 和技術機會 (可抓取性、索引問題)。
-**追蹤來自 AI 的流量影響** — 監視到達您所擁有的網站之代理式流量 (來自 AI 助理) 及轉介流量 (來自引用的使用者點按)。讓 GEO 能見度與實際參與度掛鉤。
-**啟動團隊協作** — 共用儀表板、指派提示或類別的負責人，並確保行銷、搜尋引擎最佳化 (SEO) 和通訊三個部門皆追蹤能見度目標。
+**衡量品牌能見度**：追蹤在 AI 驅動的搜尋結果中提及您品牌的時間點、位置和頻率。 獲取明確的能見度分數，可以針對一段時間進行基準分析，不必再憑猜測行動。
+**競爭者基準對照** - 了解您的品牌在生成式引擎中與競爭者的實力對比。 找出聲量佔比的缺口並揭示競爭優勢。
+**探索可操作的機會** - 找出可以直接增加被提及和引用次數的內容改進機會 (例如常見問題集、摘要、結構描述) 和技術改進機會 (可抓取性、索引問題)。
+**追蹤來自 AI 的流量影響** - 監視指向您的自有資產的代理式流量 (來自 AI 助理) 和轉介流量 (來自引用來源的使用者點按)。 將 GEO 能見度與實質的參與度相關聯。
+**實現團隊協作** - 共用儀表板、指派提示或類別的所有者，以及確實追蹤橫跨行銷、搜尋引擎最佳化和傳播部門的能見度目標。
 
 
 
