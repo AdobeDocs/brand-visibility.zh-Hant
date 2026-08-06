@@ -1,17 +1,16 @@
 ---
 cloud: Experience Cloud
-solution: LLM Optimizer
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+solution: Brand Visibility
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
 usetq: true
 type: Documentation
 description: 品牌可見度檔案。
 mini-toc-levels: 2
 feature-set: LLM Optimizer
-git-repo: https://github.com/AdobeDocs/brand-visibility.zh-Hant
+git-repo: https://github.com/AdobeDocs/brand-visibility.en
 index: true
 recommendations: noDisplay
-source-git-commit: 5c3ed055865948f0764f1fc085a53da3fb75f606
+source-git-commit: b5b71bffaa355d7e90d640cabf3bec49455aa00e
 workflow-type: tm+mt
 source-wordcount: 72
 ht-degree: 0%
