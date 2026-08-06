@@ -25,7 +25,7 @@ ht-degree: 59%
 # Adobe Brand Visibility概觀
 
 <!--
->[!VIDEO](https://video.tv.adobe.com/v/3492471/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492480/?captions=chi_hant&learn=on){transcript=true}
 
 -->
 
