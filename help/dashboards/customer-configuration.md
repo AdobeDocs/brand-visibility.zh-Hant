@@ -20,9 +20,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
-source-git-commit: 55d7496358dc4a51cd65480ba22b893fdfd99635
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 3954
+source-wordcount: 3966
 ht-degree: 91%
 
 ---
@@ -235,7 +235,7 @@ Adobe Brand Visibility可讓您整合Google Search Console帳戶，將真正的�
 1. 在「Google Search Console」標籤上，檢閱取自 Search Console 的主題和提示清單。
    ![提示清單](/help/dashboards/assets/prompts-list.png)
 1. 按一下所需的主題/提示類別，將清單展開。
-1. 使用「**新增**」按鈕，將清單中的提示加入。您也可以使用「**全部新增**」大量新增提示和類別。
+1. 使用「**新增**」按鈕，從清單新增提示。 您也可以使用「**全部新增**」來大量新增提示和類別。
    ![新增提示](/help/dashboards/assets/add-prompts.png)
 1. 您對選取內容感到滿意後，請按一下通知訊息上的「**儲存**」。
 

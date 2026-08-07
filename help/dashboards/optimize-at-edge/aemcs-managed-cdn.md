@@ -21,10 +21,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: c23d1a55ec58a9285d12d39d362610c2a13e72d3
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 822
-ht-degree: 83%
+source-wordcount: 843
+ht-degree: 84%
 
 ---
 
@@ -37,9 +37,9 @@ ht-degree: 83%
 
 若要存取此功能：
 
-- 付費客戶必須擁有 **Adobe LLM Optimizer 使用者** IMS 產品設定檔的存取權。請聯絡您組織的管理員申請存取權。
+- 付費客戶必須擁有 **Adobe LLM Optimizer 使用者** IMS 產品設定檔的存取權。 請聯絡貴組織的管理員以要求存取權。
   ![將使用者新增至產品設定檔](/help/assets/optimize-at-edge/cs-fastly-user-product-profiles.png)
-- 試用版客戶必須是 **LLMO 管理員** IMS 群組的成員。如果該群組不存在，您組織的管理員可以建立該群組並將您加入。
+- 試用版客戶必須屬於 **LLMO 管理員** IMS 群組。 如果群組不存在，則組織的管理員可以建立群組並把您新增到群組中。
   ![建立 LLMO 管理員 IMS 群組](/help/assets/optimize-at-edge/cs-fastly-create-ims-group.png)
 
 >[!NOTE]
