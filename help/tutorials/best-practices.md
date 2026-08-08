@@ -20,7 +20,7 @@ topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 1037f57d6d326d1ea64274af6817e13f8b6994a2
 workflow-type: tm+mt
 source-wordcount: 1725
 ht-degree: 87%
@@ -179,7 +179,7 @@ LLM 能見度的關鍵在於您的品牌在 AI 生成回答中出現的頻率及
    * 分析您的品牌有出現和沒有出現的提示。
    * 與競爭者在內的其他品牌進行能見度比較 (在[客戶設定儀表板](/help/dashboards/customer-configuration.md)中的「**其他品牌追蹤**」)
    * 審閱在使用者生成內容平台 (例如 Reddit、Quora 和維基百科) 上的能見度。 依平台細分 (ChatGPT、Google AI 模式等)
-   * 監視代理式流量，以了解 LLM 造訪哪些頁面。 代理式流量通常&#x200B;**不會**&#x200B;造訪首頁，而是位在較低階層的其他頁面。 請參閱[代理式流量](/help/assets/overview/agentic-traffic-card.png)儀表板。
+   * 監視代理式流量，以了解 LLM 造訪哪些頁面。 代理式流量通常&#x200B;**不會**&#x200B;造訪首頁，而是位在較低階層的其他頁面。 請參閱[代理式流量](/help/assets/overview/agentic-traffic-card0.png)儀表板。
 1. 監視一段時間內的變化。
    * 使用時間篩選器來追蹤每週和每個月的變動。
    * 留意能見度分數的飆升或驟降的情況。
