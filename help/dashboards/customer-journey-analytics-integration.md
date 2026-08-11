@@ -70,7 +70,7 @@ CJA存取與Adobe Brand Visibility存取是分開的。 登入的Adobe使用者�
 
 1. 選取&#x200B;**儲存並啟用**。 儲存後，組態會顯示&#x200B;**已連線**&#x200B;狀態。 選取&#x200B;**移至引薦流量儀表板**&#x200B;以返回&#x200B;**引薦流量>業務影響**。
 
-   顯示Customer Journey Analytics ](/help/dashboards/assets/brands-management-cja-connected.png)連線狀態的![Adobe Brand Visibility設定
+   顯示Customer Journey Analytics ![&#128279;](/help/dashboards/assets/brands-management-cja-connected.png)連線狀態的Adobe Brand Visibility設定
 
 >[!NOTE]
 >
