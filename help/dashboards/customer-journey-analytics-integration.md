@@ -2,9 +2,9 @@
 title: Customer Journey Analytics整合
 description: 瞭解如何連結Customer Journey Analytics (CJA)與Adobe Brand Visibility，在引薦流量儀表板中測量AI驅動的探索、網站參與和業務成果。
 feature: Referral Traffic
-source-git-commit: 5ea9619702cb802a84c74e990990fa03b545e9d9
+source-git-commit: 5fbf99d1003739eb239cd7ad725c858ba5d7c853
 workflow-type: tm+mt
-source-wordcount: '1525'
+source-wordcount: '1534'
 ht-degree: 9%
 
 ---
@@ -54,6 +54,8 @@ CJA存取與Adobe Brand Visibility存取是分開的。 登入的Adobe使用者�
 
 1. 如果出現提示，請選取&#x200B;**登入**，並使用在網站的IMS組織中具有CJA存取許可權的Adobe ID進行驗證，然後選取&#x200B;**連線**。 Adobe Brand Visibility會探索您現有的CJA存取權中可用的Adobe資料檢視，並在該資訊可用時依CJA連線將其分組。
 
+   使用「連線」按鈕的![Customer Journey Analytics連線步驟](/help/dashboards/assets/brands-management-cja-connect.png)
+
 1. 檢閱建議的&#x200B;**資料檢視**。 Adobe Brand Visibility會儘可能預先選取建議的資料檢視；您可以選取其他檢視。
 
    按CJA連線分組的![資料檢視選擇器](/help/dashboards/assets/brands-management-cja-select-data-view.png)
@@ -68,7 +70,7 @@ CJA存取與Adobe Brand Visibility存取是分開的。 登入的Adobe使用者�
 
 1. 選取&#x200B;**儲存並啟用**。 儲存後，組態會顯示&#x200B;**已連線**&#x200B;狀態。 選取&#x200B;**移至引薦流量儀表板**&#x200B;以返回&#x200B;**引薦流量>業務影響**。
 
-   顯示Customer Journey Analytics ![&#128279;](/help/dashboards/assets/brands-management-cja-connected.png)連線狀態的Adobe Brand Visibility設定
+   顯示Customer Journey Analytics ](/help/dashboards/assets/brands-management-cja-connected.png)連線狀態的![Adobe Brand Visibility設定
 
 >[!NOTE]
 >
