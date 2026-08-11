@@ -16,10 +16,10 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
 workflow-type: tm+mt
-source-wordcount: 711
-ht-degree: 96%
+source-wordcount: 741
+ht-degree: 92%
 
 ---
 
@@ -34,6 +34,11 @@ ht-degree: 96%
 
 >[!NOTE]
 >預設狀態下，此儀表板會利用&#x200B;**內容傳遞網路記錄**&#x200B;建置流量洞察。 若您的組織是採用付費產品方案，您可以連接 **Adobe Analytics** 或 **Google Analytics 4** (GA4) 以新增測量 AI 驅動探索和網站參與度的資料。 可於「**業務影響**」標籤取得這些資料。 請注意，若未與 Adobe Analytics 或 GA4 整合，則該標籤不會填入資料。 因此，請參閱 [Adobe Analytics 整合](/help/dashboards/adobe-analytics-integration.md)或 [Google Analytics 整合](/help/dashboards/google-analytics-integration.md)以了解更多詳細資訊。
+
+<!-- -->
+
+>[!NOTE]
+>為您的組織啟用CJA後，您也可以連線&#x200B;**Customer Journey Analytics** (CJA)以填入&#x200B;**業務影響**&#x200B;標籤。 如需詳細資訊，請參閱[Customer Journey Analytics整合](/help/dashboards/customer-journey-analytics-integration.md)。
 
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 

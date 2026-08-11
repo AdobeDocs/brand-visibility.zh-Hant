@@ -17,10 +17,10 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 080ca6ca28d213a151ce524f7fb4056ea0e57c9e
 workflow-type: tm+mt
-source-wordcount: 958
-ht-degree: 68%
+source-wordcount: 1175
+ht-degree: 46%
 
 ---
 
@@ -47,6 +47,15 @@ Adobe Analytics整合將Adobe Brand Visibility與您組織的Adobe Analytics資�
 
 連結流程從「[轉介流量](/help/dashboards/referral-traffic.md)」儀表板開始，如下所示：
 
+### 開始之前 {#before-you-start}
+
+* Adobe Analytics整合需要付費的Adobe Brand Visibility選件。
+* 使用可在與您設定之網站相同的IMS組織中存取Adobe Analytics的Adobe帳戶登入。
+* 您的Adobe Analytics產品存取權必須包含您要連線的報表套裝。
+* 您必須有在Adobe Brand Visibility中管理設定的許可權。
+
+您不需要建立Adobe Developer Console專案，也不需要提供技術帳戶、使用者端ID或使用者端密碼。 Adobe Brand Visibility會使用您現有的Adobe登入來探索您已有存取權的Adobe Analytics公司和報表套裝。
+
 1. 開啟「[轉介流量](/help/dashboards/referral-traffic.md)」儀表板。 預設視圖為「**流量洞察**」。
 
 1. 選取「**業務影響**」標籤。 若未連結分析提供者，會顯示橫幅：「**連結以檢視業務影響**」，以及「**連結 Analytics**」。
@@ -57,22 +66,33 @@ Adobe Analytics整合將Adobe Brand Visibility與您組織的Adobe Analytics資�
 
    使用Adobe Analytics、Google Analytics 4和Customer Journey Analytics的「品牌管理」中的![Analytics提供者選擇器](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
-1. 在「**認證**」下，輸入「**用戶端 ID**」和「**用戶端密碼**」，然後選取「**驗證並繼續**」。 請注意下列事項：
+1. 選取&#x200B;**與Adobe Analytics連線**。 如果系統提示，請以可存取網站IMS組織和Adobe Analytics報表套裝的Adobe帳戶登入。
 
-   * 只有在兩個欄位都填寫時才能使用「**驗證並繼續**」。
-   * 成功驗證後，便會載入報告套裝。
-   * 您所使用的「**用戶端 ID**」和「**用戶端密碼**」，必須來自具備所需報告套裝之存取權的[技術帳戶](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/)。
+   ![使用「與Adobe Analytics連線」按鈕的Adobe Analytics連線步驟](/help/dashboards/assets/brands-management-analytics-connect.png)
 
-1. 在「**設定**」下，選擇一個「**報告套裝**」。
+1. 如果您的帳戶有多個可用的Adobe Analytics公司，請選取擁有您所需報表套裝的公司，然後選取「**繼續**」。 如果只有一個符合資格的公司可供使用，Adobe Brand Visibility會略過此步驟。
 
-   選取報表套裝時，Adobe Brand Visibility會載入該套裝可用的&#x200B;**頁面URL Dimension**&#x200B;選項。
+   ![Adobe Analytics公司選擇器顯示可用的公司](/help/dashboards/assets/brands-management-analytics-choose-company.png)
 
-1. 選擇一個「**頁面 URL 維度**」(套裝特定的維度清單)，然後選取「**儲存並啟用**」。
+1. 檢閱建議的&#x200B;**報告套裝**&#x200B;和&#x200B;**頁面URL Dimension**，然後選取「**儲存並啟用**」。 請注意下列事項：
 
-   * 在選取報告套裝並載入維度之前，「**頁面 URL 維度**」會保持停用狀態。
-   * 只有在您選取頁面 URL 維度後才能使用「**儲存並啟用**」。
+   * Adobe Brand Visibility會儘可能預先選取建議值；您可以變更任一選取專案。
+   * 標準&#x200B;**頁面**&#x200B;維度可作為預設使用。
+   * 如果您選擇不同的報表套裝，Adobe Brand Visibility會載入該套裝可用的頁面維度選項。
 
-1. 儲存後，設定應該會顯示「**已連結**」狀態。 您可以使用「**前往轉介流量儀表板**」返回轉介流量儀表板。 在「**業務影響**」標籤上的「**轉介流量**」中，狀態應顯示為「**已連結 Adobe Analytics**」。
+   ![報告套裝和頁面URL維度檢閱畫面（含「儲存並啟用」）](/help/dashboards/assets/brands-management-analytics-review-settings.png)
+
+1. 儲存後，組態會顯示&#x200B;**已連線**&#x200B;狀態。 您可以使用「**前往轉介流量儀表板**」返回轉介流量儀表板。 在「**業務影響**」標籤上的「**轉介流量**」中，狀態應顯示為「**已連結 Adobe Analytics**」。
+
+   顯示「已連線」狀態、報表套裝和頁面URL維度的![Adobe Analytics設定](/help/dashboards/assets/brands-management-analytics-connected.png)
+
+### 如果您的公司或報表套裝遺失 {#troubleshooting}
+
+連線流程會反映登入使用者現有的Adobe Analytics存取權，不會授與額外存取權。
+
+* 確認您使用正確的Adobe帳戶和IMS組織登入。
+* 請要求Adobe Analytics產品管理員或系統管理員驗證您的產品指派、產品設定檔許可權和報表套裝存取權。
+* 存取變更後，視需要登出並重新登入，然後再次選取&#x200B;**與Adobe Analytics連線**。
 
 ### 完成連結之後 {#after-connect}
 
