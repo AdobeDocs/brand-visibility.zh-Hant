@@ -4,22 +4,15 @@ description: 了解如何使用轉介流量儀表板來查看訪客如何從外�
 feature: Referral Traffic
 autotag-review: '2026-07-15T18:05:26.973Z'
 TQID: 'https://experienceleague.adobe.com/L1Aqqdbs-aPaX0Qj0ekHaQHjx0713gZfY740wIwAtRY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: e1e0219c-f879-479f-8427-888ed2a6e9c2id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
+source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
 workflow-type: tm+mt
-source-wordcount: 711
-ht-degree: 96%
+source-wordcount: 741
+ht-degree: 92%
 
 ---
 
@@ -34,6 +27,11 @@ ht-degree: 96%
 
 >[!NOTE]
 >預設狀態下，此儀表板會利用&#x200B;**內容傳遞網路記錄**&#x200B;建置流量洞察。 若您的組織是採用付費產品方案，您可以連接 **Adobe Analytics** 或 **Google Analytics 4** (GA4) 以新增測量 AI 驅動探索和網站參與度的資料。 可於「**業務影響**」標籤取得這些資料。 請注意，若未與 Adobe Analytics 或 GA4 整合，則該標籤不會填入資料。 因此，請參閱 [Adobe Analytics 整合](/help/dashboards/adobe-analytics-integration.md)或 [Google Analytics 整合](/help/dashboards/google-analytics-integration.md)以了解更多詳細資訊。
+
+<!-- -->
+
+>[!NOTE]
+>為您的組織啟用CJA後，您也可以連線&#x200B;**Customer Journey Analytics** (CJA)以填入&#x200B;**業務影響**&#x200B;標籤。 如需詳細資訊，請參閱[Customer Journey Analytics整合](/help/dashboards/customer-journey-analytics-integration.md)。
 
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 
