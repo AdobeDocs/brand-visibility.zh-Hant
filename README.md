@@ -1,5 +1,5 @@
 ---
-source-git-commit: 66f8e4ab4959905042692ca9a89a2e223e52f6b8
+source-git-commit: 8f1c777d176e7d30de2dbcb81773c45842e29bed
 workflow-type: tm+mt
 source-wordcount: '521'
 ht-degree: 0%
@@ -62,4 +62,3 @@ ht-degree: 0%
 
 * **變更已傳送給作者**：作者已收到處理提取要求的通知。
 * **準備合併**：準備由我們的拉取要求稽核團隊檢閱。
-
