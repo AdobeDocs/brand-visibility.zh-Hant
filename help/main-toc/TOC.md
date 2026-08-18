@@ -2,8 +2,8 @@
 user-guide-title: Adobe 品牌能見度
 breadcrumb-title: Adobe 品牌能見度
 user-guide-description: 透過Adobe Brand Visibility提升您的品牌。 追蹤提及次數、揭露洞察，並主導 AI 驅動的搜尋。 掌控您的能見度，馬上開始最佳化！
-nudge: purple
-source-git-commit: 6f72440ff8c4c8773e9e5fb7e9af044f63e898eb
+color: red
+source-git-commit: 2c6f450b5287d5d99d0da4bf2f063f6dac551c35
 workflow-type: tm+mt
 source-wordcount: '221'
 ht-degree: 78%
