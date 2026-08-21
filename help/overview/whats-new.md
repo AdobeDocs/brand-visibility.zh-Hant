@@ -13,10 +13,10 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-source-git-commit: 6fc2735b94b4240b5e797fb5b154a55d7b1b2a67
+source-git-commit: 996d3f49558b5955667946722be051805039634f
 workflow-type: tm+mt
-source-wordcount: 553
-ht-degree: 0%
+source-wordcount: 459
+ht-degree: 1%
 
 ---
 
@@ -55,9 +55,11 @@ ht-degree: 0%
 
 是的，可能不同。 聲音份額現在會反映您依搜尋需求和排名位置加權的可見度，這種衡量方式比簡單的提及份額更注重流量。
 
-### 我的提及次數或引文次數是否看起來不同？
+<!--
+### Do my mentions or citation counts look different?
 
-可以，而且可能更高。 增強型體驗引進了兩個新量度 — 「提及次數」和「引用次數」，可計算AI產生的回應中您品牌或網站的每個發生次數，而不只是它們是否出現。 您現有的品牌提及和引文量度已重新命名為「包含提及的回應」和「包含引文的回應」，並繼續使用與之前相同的方法 — 每個回應會計數一次。 若要最接近與歷史資料的比較，請使用這些重新命名的量度，並專注於整體趨勢，而非直接比較。
+No. Your existing Brand Mentions metric is now called Mentions, and your existing Citations metric keeps its name. Both continue to use the same methodology as before - each response is counted once if your brand is mentioned or your website is cited.
+-->
 
 ### 我的現有機會是否會有所變更？
 
