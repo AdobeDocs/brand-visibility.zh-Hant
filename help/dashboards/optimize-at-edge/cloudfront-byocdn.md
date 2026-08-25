@@ -1,28 +1,18 @@
 ---
 title: 邊緣最佳化：CloudFront (BYOCDN)
-description: 瞭解如何在Adobe Brand Visibility中為Edge最佳化設定CloudFront BYOCDN。
+description: 了解在 Adobe Brand Visibility 中如何設定 CloudFront BYOCDN 進行邊緣最佳化。
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:25.674Z'
 TQID: 'https://experienceleague.adobe.com/yIEUTzlnvOX-WBf276KQcAN8sGYDpZNVibJt024VMWU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 2557
-ht-degree: 91%
+ht-degree: 99%
 
 ---
 
@@ -37,35 +27,35 @@ ht-degree: 91%
 
 * 為您的網站提供服務的現有 CloudFront 分發
 * AWS IAM 的權限，可建立 Lambda 函式、IAM 角色、CloudFront 分發及快取原則。
-* 從Edge UI擷取的Adobe Brand Visibility最佳化API金鑰。 相關步驟請參閱[檢索 API 金鑰](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
+* 從 Adobe Brand Visibility 使用者介面擷取的 Edge Optimize API 金鑰。 相關步驟請參閱[檢索 API 金鑰](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
 * (選用) 若要測試中繼路由，請參閱[中繼 API 金鑰](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)。
 
 ## 設定選項
 
-有兩種方法可設定CloudFront以在Edge最佳化：
+有兩種方法可設定 CloudFront 進行邊緣最佳化：
 
-* [**選項1：在Adobe Brand Visibility中引導式設定（建議）**](#option-1-guided-setup-in-adobe-brand-visibility) — 使用Adobe Brand Visibility部署路由設定。
-* [**選項2：手動設定**](#option-2-manual-setup) — 在AWS主控台中設定路由。
+* [**選項 1：在 Adobe Brand Visibility 中的引導式設定 (建議)**](#option-1-guided-setup-in-adobe-brand-visibility)；使用 Adobe Brand Visibility 部署路由設定。
+* [**選項 2：手動設定**](#option-2-manual-setup)；在 AWS 主控台中設定路由。
 
-## 選項1：Adobe Brand Visibility中的引導式設定
+## 選項 1：Adobe Brand Visibility 中的引導式設定
 
-1. 針對您要設定的URL開啟&#x200B;**CDN設定**。
-2. 在&#x200B;**將最佳化部署到AI代理程式**&#x200B;中，視需要選取&#x200B;**啟用**。
-3. 選取&#x200B;**在CloudFront (Beta)中部署路由**。
-4. 輸入包含CloudFront分配的12位數AWS帳戶ID。
-5. 使用Adobe Brand Visibility產生的連結來建立聯結器角色。 如果您不是AWS管理員，請複製連結並與可以建立該角色的人共用。
-6. 選取您要設定的CloudFront分佈、現有來源和快取行為。
-7. 檢閱提出的變更，然後遵循引導步驟來部署和驗證設定。
+1. 針對您要設定的 URL 開啟&#x200B;**內容傳遞網路設定**。
+2. 在「**將最佳化部署至 AI 代理**」中，視需要選取「**啟用**」。
+3. 選取「**在 CloudFront 中部署路由 (Beta)**」。
+4. 輸入包含 CloudFront 分配的 12 位數 AWS 帳戶 ID。
+5. 使用 Adobe Brand Visibility 產生的連結，建立連接器角色。 如果您不是 AWS 管理員，請複製連結並與可以建立該角色的人共用。
+6. 選取您要設定的 CloudFront 分配、現有來源和快取行為。
+7. 審閱提出的變更，然後遵循引導步驟來部署和驗證設定。
 
-從Adobe Brand Visibility![&#128279;](/help/assets/optimize-at-edge/cloudfront-llmo-ui-deploy-via-automation.png)在CloudFront中部署路由
+![自 Adobe Brand Visibility 在 CloudFront 中部署路由](/help/assets/optimize-at-edge/cloudfront-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
->引導式設定可作為合格帳戶的搶先存取功能使用。 如需入門協助，請連絡您的Adobe客戶團隊或傳送電子郵件至[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
+>引導式設定為合格帳戶的搶先存取功能。 如需入門協助，請連絡您的Adobe客戶團隊或傳送電子郵件至[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
 
 ## 選項 2：手動設定
 
-使用以下步驟手動設定CloudFront。
+使用以下步驟手動設定 CloudFront。
 
 ### 步驟 1：建立邊緣最佳化來源
 

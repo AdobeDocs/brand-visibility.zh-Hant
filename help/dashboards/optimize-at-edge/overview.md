@@ -1,33 +1,18 @@
 ---
 title: 邊緣最佳化
-description: 瞭解如何在CDN邊緣的Adobe Brand Visibility中提供最佳化，而不需要任何編寫變更。
+description: 了解如何在不需要更動原始內容的情況下於內容傳遞網路邊緣完成 Adobe Brand Visibility 最佳化。
 feature: Opportunities
 autotag-review: '2026-07-15T18:10:00.249Z'
 TQID: 'https://experienceleague.adobe.com/nRq5punuSnNb4XXIJzkO1NGF66tsyN1rdt-O9dd8tmU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-  - id: a6256a78-8814-462c-9627-86699b39cee1
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: e9001ce2-5245-4a8e-8601-dd958009072f
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021id: a6256a78-8814-462c-9627-86699b39cee1id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64fid: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: e9001ce2-5245-4a8e-8601-dd958009072fid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
 workflow-type: tm+mt
 source-wordcount: 3288
-ht-degree: 86%
+ht-degree: 96%
 
 ---
 
@@ -38,11 +23,11 @@ ht-degree: 86%
 
 ## 什麼是邊緣最佳化？
 
-Edge最佳化是Adobe Brand Visibility中的邊緣型部署功能，可為LLM使用者代理提供人工智慧易用的變更。 在目前的情境下，「邊緣」(Edge) 是指在內容傳遞網路層套用最佳化。 因為這是在內容傳遞網路層提供最佳化，不需要變更內容管理系統 (CMS) 的原始內容，因此原始的 CMS 維持不變。 藉由這樣的區隔，您不需要變動現有的發佈工作流程，亦可改善 LLM 能見度。 此一最佳化僅針對代理式流量，而不影響真人使用者或 SEO 機器人。 當Adobe Brand Visibility偵測到最佳化頁面的機會時，使用者可以直接在CDN邊緣部署修正。
+邊緣最佳化是 Adobe Brand Visibility 的一項邊緣型部署功能，可以針對 LLM 使用者代理提供適合 AI 的變更。 在目前的情境下，「邊緣」(Edge) 是指在內容傳遞網路層套用最佳化。 因為這是在內容傳遞網路層提供最佳化，不需要變更內容管理系統 (CMS) 的原始內容，因此原始的 CMS 維持不變。 藉由這樣的區隔，您不需要變動現有的發佈工作流程，亦可改善 LLM 能見度。 此一最佳化僅針對代理式流量，而不影響真人使用者或 SEO 機器人。 當 Adobe Brand Visibility 偵測到最佳化頁面的機會時，使用者可以直接在內容傳遞網路邊緣部署修正。
 
 相對於傳統修正方式需要複雜的工程技術，邊緣最佳化是速度更快、更精簡的替代方案。 如前所述，您只要完成一次性設定，便不需要變更平台或經歷漫長的開發週期亦可套用變更。 不需要開發人員參與，您可以在數分鐘內發佈改善功能。 透過這個方法，您不需要更動任何程式碼，便能讓您的網站針對 AI 代理進行最佳化。
 
-邊緣最佳化是專為行銷、SEO、內容和數位策略團隊設計的功能。 這可讓業務使用者完成Adobe Brand Visibility的完整歷程：識別機會、瞭解建議，並輕鬆部署修正。 透過邊緣最佳化，使用者可以預覽變更、在內容傳遞網路邊緣快速部署變更，以及驗證最佳化是否已上線。 可在Adobe Brand Visibility生態系統中追蹤效能。
+邊緣最佳化是專為行銷、SEO、內容和數位策略團隊設計的功能。 業務使用者可藉助這項功能，完成在 Adobe Brand Visibility 的完整歷程：發現機會、了解建議並輕鬆部署修正。 透過邊緣最佳化，使用者可以預覽變更、在內容傳遞網路邊緣快速部署變更，以及驗證最佳化是否已上線。 可在 Adobe Brand Visibility 生態系統中追蹤效能。
 
 ### 主要優點
 
@@ -60,14 +45,14 @@ Edge最佳化是Adobe Brand Visibility中的邊緣型部署功能，可為LLM使
 
 <!--You should reach out to either your Adobe account team or the FDE team to start the onboarding process. Your IT or CDN team is also required to complete the pre-requisites and setup process. Additionally, you can also contact `llmo-at-edge@adobe.com` for further onboarding assistance.-->
 
-在您的Adobe Brand Visibility帳戶中開始入門流程：
+在您的 Adobe Brand Visibility 帳戶中開始上線程序：
 
-1. 移至&#x200B;**品牌管理**。
+1. 前往&#x200B;**品牌管理**。
 
    ![品牌管理 — 內容傳遞網路記錄轉送](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
-1. 按一下&#x200B;**CDN**&#x200B;標籤並完成設定。
-1. 對於由AEM Cloud Service管理的Fastly客戶，路由設定是自助式的，可以直接在Adobe Brand Visibility UI中完成。 對於使用其他內容傳遞網路提供者的客戶，您的 IT/內容傳遞網路團隊必須完成必要的設定及滿足先決條件。 如需其他指引，您也可以參閱下方提供的內容傳遞網路指南範例。
+1. 按一下「**內容傳遞網路**」標籤並完成設定。
+1. 對於由 AEM Cloud Service 管理的 Fastly 客戶，路由採自助方式設定並可直接在 Adobe Brand Visibility 使用者介面中完成。 對於使用其他內容傳遞網路提供者的客戶，您的 IT/內容傳遞網路團隊必須完成必要的設定及滿足先決條件。 如需其他指引，您也可以參閱下方提供的內容傳遞網路指南範例。
 
 >[!NOTE]
 >請參閱以下涵蓋完整上線流程的逐步操作指南。 如有指南中未能解決的問題，您可以聯絡 `abv-at-edge@adobe.com`。
@@ -78,7 +63,7 @@ Edge最佳化是Adobe Brand Visibility中的邊緣型部署功能，可為LLM使
 * 請確認在網域或內容傳遞網路層級並未封鎖頁面。
 * 在內容傳遞網路中新增邊緣最佳化路由規則。
 * 如果您的內容傳遞網路有 WAF 或機器人管理員規則，請將 `*AdobeEdgeOptimize/1.0*` 使用者代理加入允許清單。 如果需要其他驗證，請設定 `x-edgeoptimize-fetcher-key` 標頭。 以下每個 BYOCDN 指南都包含相關步驟。
-* 在Adobe Brand Visibility介面中確認Edge路由最佳化。
+* 在 Adobe Brand Visibility 介面中確認邊緣最佳化。
 
 下圖顯示使用邊緣最佳化進行 BYOCDN 設定時的請求處理流程：
 
@@ -103,7 +88,7 @@ Edge最佳化是Adobe Brand Visibility中的邊緣型部署功能，可為LLM使
 
 >[!NOTE]
 >
->如果您的CDN提供者未列入上述清單，或您在Adobe Brand Visibility UI中找不到您的網域或電子郵件，請聯絡`abv-at-edge@adobe.com`以取得入門協助。 完成設定後，您可以在Adobe Brand Visibility中部署最佳化Edge機會的建議。
+>如果上述清單內並未列出您的內容傳遞網路提供者，或您在 Adobe Brand Visibility 使用者介面中找不到您的網域或電子郵件，請聯絡 `abv-at-edge@adobe.com` 取得上線協助。 完成設定後，您可以在 Adobe Brand Visibility 中部署邊緣最佳化機會之建議。
 
 上述每項內容傳遞網路設定指南在結尾皆有提供詳細的驗證步驟，可以確認代理式流量依正確方式路由，而且真人流量並未受到影響。
 
@@ -125,7 +110,7 @@ Edge最佳化是Adobe Brand Visibility中的邊緣型部署功能，可為LLM使
 
 [AI 內容能見度檢查程式](https://chromewebstore.google.com/detail/ai-content-visibility-che/jbjngahjjdgonbeinjlepfamjdmdcbcc)瀏覽器擴充功能，會顯示 LLM 可以存取多少網頁內容以及哪些內容仍然隱藏。 這是一項免費使用的獨立診斷工具，不需要產品授權或設定。
 
-只需點按一次，您便可以評估任何網站的機器可讀性。 您可以檢視AI代理程式檢視的內容與人類使用者檢視內容的並排比較，並估計使用Adobe Brand Visibility可復原的內容量。 請參閱 [AI 可以讀取您的網站嗎？](https://business.adobe.com/tw/blog/introducing-the-llm-optimizer-chrome-extension) 頁面取得更多資訊。
+只需點按一次，您便可以評估任何網站的機器可讀性。 您可以透過並排比較查看 AI 代理與真人使用者看到的內容，並預估使用 Adobe Brand Visibility 可以復原多少內容。 請參閱 [AI 可以讀取您的網站嗎？](https://business.adobe.com/blog/introducing-the-llm-optimizer-chrome-extension) 頁面取得更多資訊。
 
 ## 機會的詳細說明
 
@@ -181,7 +166,7 @@ Edge最佳化是Adobe Brand Visibility中的邊緣型部署功能，可為LLM使
 
 對於每個機會，您可以預覽、編輯、部署、即時檢視和回復在邊緣的最佳化。
 
->[!VIDEO](https://video.tv.adobe.com/v/3477995/?captions=chi_hant&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3477983/?learn=on&enablevpops)
 
 ### 預覽
 
@@ -215,7 +200,7 @@ Edge最佳化是Adobe Brand Visibility中的邊緣型部署功能，可為LLM使
 
 ## 其他資源
 
-如需有關「在Edge最佳化」功能的詳細資訊，請參閱下列播放清單[Adobe Brand Visibility — 在Edge最佳化](https://www.youtube.com/playlist?list=PLzbVcr6JHocVSMWBCaCw4xxjQ_VFVvFh0)。
+如需更多有關「邊緣最佳化」功能的詳細資訊，請參閱下列播放清單 [Adobe Brand Visibility — 邊緣最佳化](https://www.youtube.com/playlist?list=PLzbVcr6JHocVSMWBCaCw4xxjQ_VFVvFh0)。
 
 ## 常見問題
 
@@ -223,9 +208,9 @@ Edge最佳化是Adobe Brand Visibility中的邊緣型部署功能，可為LLM使
 
 可以，試用版客戶可以存取一個最佳化機會，並將其部署至最多 10 個頁面。 預設情況下，該機會是「復原內容能見度」，可讓 AI 代理存取頁面內容的完整版本。
 
-問：「Edge最佳化」鎖定哪些AI平台？
+問：邊緣最佳化鎖定哪些 AI 平台？
 
-Edge最佳化可為ChatGPT、Perplexity和Claude提供支援的機會，涵蓋最大、最具影響力的LLM流量。 隨著AI生態系統的發展，我們將繼續評估對其他平台的支援，這些平台可為客戶提供有意義的價值。
+邊緣最佳化可為 ChatGPT、Perplexity 和 Claude 提供支援的機會，涵蓋最大、最具影響力的 LLM 流量。 隨著 AI 生態系統的發展，我們將繼續評估對其他平台的支援，這些平台可為客戶提供有意義的價值。
 
 <!--
 Q. What does "Edge" in Optimize at Edge mean?
@@ -243,7 +228,7 @@ The CDN is where the optimized version of the page is assembled and delivered to
 
 問：當來源更新內容時會發生什麼事？
 
-只要基礎的來源頁面未變更，我們會從快取提供頁面的最佳化版本。 但是，當來源的&#x200B;**復原內容能見度**&#x200B;確實有所變更時，我們的系統會自動重新整理，讓 AI 代理總是收到最新的內容。 這是因為我們使用低快取存留時間 (TTL) 設定 (通常只有數分鐘)，以便您的網站上任何內容更新都會在該視窗中觸發新的最佳化。 針對&#x200B;**新增LLM友善摘要**&#x200B;等內容機會，Adobe Brand Visibility會監控來源頁面是否有變更。 如果偵測到變更，我們會暫停最佳化並加上人工審閱的標記，防止 AI 代理可見頁面和真人可見頁面之間出現內容偏差。 若要偵測更新，Adobe Brand Visibility需仰賴來源頁面的`Last-Modified` HTTP回應標頭。 每次為頁面提供最佳化時，都會檢查此標題，以判斷來源內容在建議部署後是否有所變更。 如果`Last-Modified`標頭不存在，則會略過最佳化，因為沒有偵測頁面已更新的可靠訊號。
+只要基礎的來源頁面未變更，我們會從快取提供頁面的最佳化版本。 但是，當來源的&#x200B;**復原內容能見度**&#x200B;確實有所變更時，我們的系統會自動重新整理，讓 AI 代理總是收到最新的內容。 這是因為我們使用低快取存留時間 (TTL) 設定 (通常只有數分鐘)，以便您的網站上任何內容更新都會在該視窗中觸發新的最佳化。 針對&#x200B;**新增 LLM 友善摘要**&#x200B;等內容機會，Adobe Brand Visibility 會監控來源頁面是否有所變更。 如果偵測到變更，我們會暫停最佳化並加上人工審閱的標記，防止代理可見頁面和真人可見頁面之間出現內容偏差。 若要偵測更新，Adobe Brand Visibility需仰賴來源頁面的`Last-Modified` HTTP回應標頭。 每次為頁面提供最佳化時，都會檢查此標題，以判斷來源內容在建議部署後是否有所變更。 如果`Last-Modified`標頭不存在，則會略過最佳化，因為沒有偵測頁面已更新的可靠訊號。
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
 
 問：我是否需要清除CDN快取以允許最佳化？

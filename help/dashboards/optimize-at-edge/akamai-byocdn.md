@@ -1,27 +1,18 @@
 ---
 title: 邊緣最佳化：Akamai (BYOCDN)
-description: 瞭解如何在Adobe Brand Visibility中為Edge最佳化設定Akamai BYOCDN。
+description: 了解在 Adobe Brand Visibility 中如何設定 Akamai BYOCDN 進行邊緣最佳化。
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
 workflow-type: tm+mt
 source-wordcount: 1218
-ht-degree: 65%
+ht-degree: 96%
 
 ---
 
@@ -35,54 +26,54 @@ ht-degree: 65%
 在設定 Akamai Property Manager 規則之前，請確定您已準備好以下項目：
 
 * 您網域的 Akamai Property Manager 存取權。
-* 從Edge UI擷取的Adobe Brand Visibility最佳化API金鑰。 相關步驟請參閱[檢索 API 金鑰](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
+* 從 Adobe Brand Visibility 使用者介面擷取的 Edge Optimize API 金鑰。 相關步驟請參閱[檢索 API 金鑰](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
 * (選用) 若要測試中繼路由，請參閱[中繼 API 金鑰](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)。
 
 ## 設定選項
 
-有兩種方法可設定Akamai以在Edge最佳化：
+有兩種方法可設定 Akamai 進行邊緣最佳化：
 
-* [**選項1：在Adobe Brand Visibility中引導式設定（建議）**](#option-1-guided-setup-in-adobe-brand-visibility) — 使用Adobe Brand Visibility部署路由設定。
-* [**選項2：手動設定**](#option-2-manual-setup) — 在Akamai屬性管理員中設定路由。
+* [**選項 1：在 Adobe Brand Visibility 中的引導式設定 (建議)**](#option-1-guided-setup-in-adobe-brand-visibility)；Adobe Brand Visibility 部署路由設定。
+* [**選項 2：手動設定**](#option-2-manual-setup)；在 Akamai 屬性管理員中設定路由。
 
-## 選項1：Adobe Brand Visibility中的引導式設定
+## 選項 1：Adobe Brand Visibility 中的引導式設定
 
-引導式設定需要在您自己的Akamai帳戶中使用Akamai EdgeGrid API使用者端，並具有&#x200B;**屬性管理員(PAPI) — 讀取 — 寫入**&#x200B;目標屬性的群組和合約的存取權，以及在Akamai Staging和Production上啟用屬性版本的許可權。 Adobe Brand Visibility僅將這些憑證用於設定，不會儲存它們。
+若要進行引導式設定，您的 Akamai 帳戶中必須具備 Akamai EdgeGrid API 用戶端，並具有&#x200B;**屬性管理員 (PAPI) — 讀取-寫入**&#x200B;存取權，可存取目標屬性的群組與合約，以及在 Akamai 預備環境和生產環境啟用屬性版本的權限。 Adobe Brand Visibility 僅將這些認證用於設定，不會將其儲存。
 
-### 準備Akamai EdgeGrid API使用者端
+### 準備 Akamai EdgeGrid API 用戶端
 
-如果您還沒有合適的API使用者端，請在Akamai控制中心建立一個使用者端：
+如果您還沒有合適的 API 用戶端，請在 Akamai 控制中心建立一個：
 
-1. 開啟&#x200B;**管理>識別與存取**。
-2. 在&#x200B;**使用者和API使用者端**&#x200B;上，選取&#x200B;**建立API使用者端**。
-3. 選取&#x200B;**我自己**，然後選取&#x200B;**進階**。 將使用者端限製為&#x200B;**屬性管理員(PAPI) — READ-WRITE**，僅保留目標群組和合約，並確認在中繼和生產環境上啟用的許可權。
-4. 建立使用者端，然後立即下載或複製認證檔案。 您需要使用者端密碼、API主機、存取權杖和使用者端權杖。 使用者端密碼只會顯示一次。
+1. 開啟「**管理 > 識別與存取**」。
+2. 在「**使用者和 API 用戶端**」上，選取「**建立 API 用戶端**」。
+3. 選取「**我自己**」，然後選取「**進階**」。 將用戶端限制為&#x200B;**屬性管理員 (PAPI) — 讀取-寫入**，僅保留目標群組和合約，並確認在預備和生產環境上啟用的權限。
+4. 建立用戶端，然後立即下載或複製認證檔案。 您需要用戶端密碼、API 主機、存取權杖和用戶端權杖。 用戶端密碼只會顯示一次。
 
-![在Akamai Identity and Access Management中建立API使用者端](/help/assets/optimize-at-edge/akamai-iam-create-api-client.png)
+![在 Akamai 身分識別與存取權管理中建立 API 用戶端](/help/assets/optimize-at-edge/akamai-iam-create-api-client.png)
 
-![將API使用者端限製為屬性管理員(PAPI)讀寫](/help/assets/optimize-at-edge/akamai-iam-advanced-papi.png)
+![將 API 用戶端限制為屬性管理員 (PAPI) 讀取-寫入](/help/assets/optimize-at-edge/akamai-iam-advanced-papi.png)
 
 >[!NOTE]
 >
->將認證檔案儲存在組織核准的密碼管理員中。 Adobe Brand Visibility不會儲存這些認證；這些認證會保留在您的瀏覽器工作階段中，並在您關閉部署儀表板時清除。
+>將認證檔案儲存在組織核准的密碼管理員中。 Adobe Brand Visibility 不會儲存這些認證；這些認證會保留在您的瀏覽器工作階段中，並在您關閉部署儀表板時清除。
 
 ### 部署路由設定
 
-1. 針對您要設定的URL開啟&#x200B;**CDN設定**。
-2. 在&#x200B;**將最佳化部署到AI代理程式**&#x200B;中，視需要選取&#x200B;**啟用**。
-3. 選取&#x200B;**在Akamai (Beta)**&#x200B;中部署路由。
-4. 貼上EdgeGrid認證檔案，或分別輸入使用者端密碼、API主機、存取權杖和使用者端權杖，然後連線。
-5. 選取Akamai屬性，檢閱提議的變更，然後依照引導式步驟進行部署。 啟用新屬性版本前請先取得核准。
+1. 針對您要設定的 URL 開啟&#x200B;**內容傳遞網路設定**。
+2. 在「**將最佳化部署至 AI 代理**」中，視需要選取「**啟用**」。
+3. 選取「**在 Akamai 部署路由 (Beta)**」。
+4. 貼上 EdgeGrid 認證檔案，或分別輸入用戶端密碼、API 主機、存取權杖和用戶端權杖，然後連線。
+5. 選取 Akamai 屬性、審閱提議的變更，然後依照引導式步驟進行部署。 啟用新屬性版本前請先取得核准。
 
-從Adobe Brand Visibility![&#128279;](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)在Akamai中部署路由
+![從 Adobe Brand Visibility 在 Akamai 中部署路由](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
->引導式設定可作為合格帳戶的搶先存取功能使用。 如需入門協助，請連絡您的Adobe客戶團隊或傳送電子郵件至[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
+>引導式設定為合格帳戶的搶先存取功能。 如需入門協助，請連絡您的Adobe客戶團隊或傳送電子郵件至[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
 
 ## 選項 2：手動設定
 
-使用下列步驟手動設定Akamai屬性管理員規則。
+使用下列步驟手動設定 Akamai 屬性管理員規則。
 
 **設定**
 
@@ -151,7 +142,7 @@ ht-degree: 65%
 
 ### &#x200B;6. 修改傳入回應標頭
 
-![修改傳入回應標頭](/help/assets/optimize-at-edge/akamai-step6-response.png)
+![修改傳入回答標頭](/help/assets/optimize-at-edge/akamai-step6-response.png)
 
 ### &#x200B;7. 快取 ID 修改
 

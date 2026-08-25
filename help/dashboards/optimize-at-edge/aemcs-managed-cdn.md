@@ -1,30 +1,18 @@
 ---
 title: 邊緣最佳化：AEM Cloud Service 管理的內容傳遞網路 (Fastly)
-description: 瞭解如何在Adobe Brand Visibility中設定AEM Cloud Service Managed CDN (Fastly)以便在Edge最佳化。
+description: 了解在 Adobe Brand Visibility 中如何設定 AEM Cloud Service 管理的內容傳遞網路 (Fastly) 進行邊緣最佳化。
 feature: Opportunities
 autotag-review: '2026-07-15T16:49:32.275Z'
 TQID: 'https://experienceleague.adobe.com/2-IzfF1iTEzW-gpqPA-t3mffRuhMxaKi1Dp0A62IZ9U'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: c1579802-ddd4-4214-8a91-97b2066abe11id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 843
-ht-degree: 84%
+ht-degree: 100%
 
 ---
 
@@ -49,7 +37,7 @@ ht-degree: 84%
 
 若要開始將代理流量路由至 Edge Optimize：
 
-1. 移至&#x200B;**品牌管理**，然後按一下&#x200B;**CDN**&#x200B;標籤。
+1. 前往「**品牌管理**」，然後按一下「**內容傳遞網路**」標籤。
 
    ![品牌管理 — 內容傳遞網路記錄轉送](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -81,9 +69,9 @@ ht-degree: 84%
 
 使用以下清單來識別錯誤及遵循指示。
 
-1. **使用者沒有Adobe Brand Visibility產品存取權**
+1. **使用者沒有 Adobe Brand Visibility 產品存取權**
 
-   **原因：**&#x200B;使用者帳戶在您的Adobe IMS設定檔中沒有Adobe Brand Visibility產品內容。 付費客戶必須具備該內容才能設定內容傳遞網路路由。
+   **原因：**&#x200B;在您的 Adobe IMS 設定檔中使用者帳戶不具備 Adobe Brand Visibility 產品內容。 付費客戶必須具備該內容才能設定內容傳遞網路路由。
 
    **建議：**&#x200B;確認您的組織管理員已在 Adobe Admin Console 中為您指派 **Adobe LLM Optimizer 使用者**&#x200B;產品設定檔。
 
@@ -101,7 +89,7 @@ ht-degree: 84%
 
 4. **探測網站時發生錯誤**
 
-   **原因：** Adobe Brand Visibility在路由設定期間無法連線到您的網站。 如果網站關閉、無法連線或要求逾時，便可能發生此狀況。
+   **原因：** Adobe Brand Visibility 在路由設定期間無法連線到您的網站。 如果網站關閉、無法連線或要求逾時，便可能發生此狀況。
 
    **建議：**&#x200B;確認您的網站可公開存取及傳回有效的回應，然後再試一次。
 
@@ -109,13 +97,13 @@ ht-degree: 84%
 
    **原因：**&#x200B;在設定期間進行探測時，網站傳回非預期的 HTTP 狀態 (不是 2xx 或 301)。
 
-   **建議：**&#x200B;請確認您的網站針對Adobe Brand Visibility中註冊的基底URL傳回成功的回應(2xx)，然後再試一次。
+   **建議：**&#x200B;確認您的網站針對 Adobe Brand Visibility 中註冊的基礎 URL 傳回成功的回答 (2xx)，然後再試一次。
 
 6. **上游 IMS 服務的驗證失敗**
 
    **原因：**&#x200B;工作階段可能已過期，或在路由要求期間 Adobe IMS 驗證發生問題。
 
-   **建議：**&#x200B;登出Adobe Brand Visibility並重新登入，然後再次嘗試啟用路由。
+   **建議：**&#x200B;登出 Adobe Brand Visibility 並重新登入，然後再次嘗試啟用路由。
 
 如果問題仍然存在，請聯絡您的 Adobe 帳戶團隊或 `abv-at-edge@adobe.com`。
 
@@ -157,9 +145,9 @@ ht-degree: 84%
    | `x-edgeoptimize-request-id` | 存在：包含唯一的要求 ID | 不存在 |
    | `x-edgeoptimize-fo` | 唯有發生容錯移轉時存在 (值：`1`) | 不存在 |
 
-4. **檢查Adobe Brand Visibility中的路由狀態**
+4. **檢查 Adobe Brand Visibility 中的路由狀態**
 
-   您也可以在Adobe Brand Visibility UI中確認路由。 移至&#x200B;**品牌管理**，然後按一下&#x200B;**CDN**&#x200B;標籤。 當路由已啟用時，「**將最佳化部署到 AI 代理**」區段會顯示「**已完成**」。
+   您也可以在 Adobe Brand Visibility 使用者介面中確認路由。 前往「**品牌管理**」，然後按一下「**內容傳遞網路**」標籤。 當路由已啟用時，「**將最佳化部署到 AI 代理**」區段會顯示「**已完成**」。
 
    ![將最佳化部署到 AI 代理：已完成](/help/assets/optimize-at-edge/cs-fastly-disable-button.png)
 

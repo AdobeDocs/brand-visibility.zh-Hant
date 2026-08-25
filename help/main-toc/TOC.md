@@ -1,22 +1,22 @@
 ---
-user-guide-title: Adobe 品牌能見度
-breadcrumb-title: Adobe 品牌能見度
-user-guide-description: 透過Adobe Brand Visibility提升您的品牌。 追蹤提及次數、揭露洞察，並主導 AI 驅動的搜尋。 掌控您的能見度，馬上開始最佳化！
+user-guide-title: Adobe Brand Visibility
+breadcrumb-title: Adobe Brand Visibility
+user-guide-description: 透過 Adobe Brand Visibility 提升您的品牌。 追蹤提及次數、揭露洞察，並主導 AI 驅動的搜尋。 掌控您的能見度，馬上開始最佳化！
 color: red
 source-git-commit: 2c6f450b5287d5d99d0da4bf2f063f6dac551c35
 workflow-type: tm+mt
 source-wordcount: '221'
-ht-degree: 78%
+ht-degree: 100%
 
 ---
 
 
-# Adobe 品牌能見度 {#using}
+# Adobe Brand Visibility {#using}
 
-+ [Adobe 品牌能見度](/help/home.md)
-+ Adobe Brand Visibility Essentials{#essentials}
-  + [Adobe Brand Visibility的新增功能](/help/overview/whats-new.md)
-  + [Adobe Brand Visibility概觀](/help/overview/overview.md)
++ [Adobe Brand Visibility](/help/home.md)
++ Adobe Brand Visibility 關鍵{#essentials}
+  + [Adobe Brand Visibility 新增功能](/help/overview/whats-new.md)
+  + [Adobe Brand Visibility 概觀](/help/overview/overview.md)
   + [快速入門](/help/overview/quick-start.md)
   + [最佳做法](/help/tutorials/best-practices.md)
   + [針對類別、主題、提示和要追蹤的其他品牌的最佳做法](/help/overview/best-practices-topics-prompts.md)
@@ -25,9 +25,9 @@ ht-degree: 78%
   + [AI 能見度](/help/dashboards/ai-visibility.md)
   + [提示管理](/help/dashboards/prompt-management.md)
   + 品牌能見度{#brand-visibility}
-    + [品牌可見度概觀](/help/dashboards/brand-visibility-overview.md)
-    + [品牌存在感（由Semrush提供技術支援）](/help/dashboards/brand-presence-semrush.md)
-    + [品牌存在感（試用）](/help/dashboards/brand-presence-trial.md)
+    + [品牌能見度概觀](/help/dashboards/brand-visibility-overview.md)
+    + [品牌存在感 (由 Semrush 支援)](/help/dashboards/brand-presence-semrush.md)
+    + [品牌存在感 (試用版)](/help/dashboards/brand-presence-trial.md)
   + [代理式流量](/help/dashboards/agentic-traffic.md)
   + [轉介流量](/help/dashboards/referral-traffic.md)
   + [URL 檢查器](/help/dashboards/url-inspector.md)
@@ -75,9 +75,9 @@ ht-degree: 78%
   + [存取控制](/help/dashboards/access-control.md)
   + [Adobe Analytics 整合](/help/dashboards/adobe-analytics-integration.md)
   + [Google Analytics 整合](/help/dashboards/google-analytics-integration.md)
-  + [Customer Journey Analytics整合](/help/dashboards/customer-journey-analytics-integration.md)
-  + [Semrush建議](/help/dashboards/semrush-suggestions.md)
+  + [Customer Journey Analytics 整合](/help/dashboards/customer-journey-analytics-integration.md)
+  + [Semrush 建議](/help/dashboards/semrush-suggestions.md)
   + [引用嘗試](/help/dashboards/citation-attempt.md)
   + [合成人物誌](/help/dashboards/synthetic-personas.md)
-+ {hide-from-toc}[隱藏使用v1](hidden-use-v1.md)
-+ {hide-from-toc}[隱藏使用v2](hidden-use-v2.md)
++ {hide-from-toc}[隱藏使用 v1](hidden-use-v1.md)
++ {hide-from-toc}[隱藏使用 v2](hidden-use-v2.md)
