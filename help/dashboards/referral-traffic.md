@@ -4,22 +4,15 @@ description: 了解如何使用轉介流量儀表板來查看訪客如何從外�
 feature: Referral Traffic
 autotag-review: '2026-07-15T18:05:26.973Z'
 TQID: 'https://experienceleague.adobe.com/L1Aqqdbs-aPaX0Qj0ekHaQHjx0713gZfY740wIwAtRY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: e1e0219c-f879-479f-8427-888ed2a6e9c2id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
 source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 741
-ht-degree: 92%
+ht-degree: 100%
 
 ---
 
@@ -38,7 +31,7 @@ ht-degree: 92%
 <!-- -->
 
 >[!NOTE]
->為您的組織啟用CJA後，您也可以連線&#x200B;**Customer Journey Analytics** (CJA)以填入&#x200B;**業務影響**&#x200B;標籤。 如需詳細資訊，請參閱[Customer Journey Analytics整合](/help/dashboards/customer-journey-analytics-integration.md)。
+>為您的組織啟用 CJA 後，您也可以連線 **Customer Journey Analytics** (CJA)，藉以填入&#x200B;**業務影響**&#x200B;索引標籤內容。請參閱 [Customer Journey Analytics 整合](/help/dashboards/customer-journey-analytics-integration.md)了解進一步資訊。
 
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 
@@ -85,7 +78,7 @@ ht-degree: 92%
 
 儀表板會顯示多項主要量度，以便凸顯整體轉介效能，而這些量度包括：
 
-* **來自LLM的引薦流量** — 來自在AI產生的答案中點按引文連結的人類使用者的總流量。
+* **來自 LLM 的轉介流量** - 真人使用者點擊 AI 產生回答之引用連結的總流量。
 * **同意率**：訪客接受同意提示的百分比。
 * **跳出率**：來自轉介來源但是沒有任何參與事件的工作階段之百分比。
 
@@ -101,7 +94,7 @@ The Top Referral URLs list surfaces your site's most visited pages from referral
 
 ## 轉介來源詳細資料和 URL 效能分析 {#traffic-details}
 
-「轉介來源詳細資料」和「URL 效能分析」表格可協助您評估流量的數量和品質。 按一下每個標籤以取得詳細資訊：
+「轉介來源詳細資料」和「URL 效能分析」表格可協助您評估流量的數量和品質。 點按每個分頁標籤以取得詳細資料：
 
 ![轉介流量詳細資料](/help/dashboards/assets/traffic-details.png)
 

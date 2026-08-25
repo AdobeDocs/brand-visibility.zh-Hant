@@ -1,26 +1,18 @@
 ---
 title: 復原內容能見度
-description: 瞭解Adobe Brand Visibility如何識別對AI代理程式隱藏關鍵內容的頁面，以及如何使用邊緣型最佳化復原該可見性。
+description: 了解 Adobe Brand Visibility 如何識別對 AI 代理隱藏關鍵內容的頁面，以及如何透過邊緣最佳化復原這些內容的能見度。
 feature: Opportunities
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 933
-ht-degree: 87%
+ht-degree: 100%
 
 ---
 
@@ -41,13 +33,13 @@ AI 代理只能引用其可存取的內容。 當頁面上的關鍵內容隱藏�
 
 如需概述此機會的影片，您可以觀看[復原內容能見度](https://www.youtube.com/watch?v=BigPyJssFCw)。
 
-此機會可透過[&#128279;](/help/dashboards/optimize-at-edge/overview.md)邊緣最佳化進行最佳化。 最佳化內容只會提供給 AI 代理，且不會影響真人訪客 (僅對機器人傳遞)。 最佳化會直接在內容傳遞網路層套用，無需變更 CMS，且可在數分鐘內生效，也不需開發人員參與，是快速且低風險的部署方式。
+此機會可透過](/help/dashboards/optimize-at-edge/overview.md)邊緣最佳化[進行最佳化。 最佳化內容只會提供給 AI 代理，且不會影響真人訪客 (僅對機器人傳遞)。 最佳化會直接在內容傳遞網路層套用，無需變更 CMS，且可在數分鐘內生效，也不需開發人員參與，是快速且低風險的部署方式。
 
 ## 運作方式
 
-Adobe Brand Visibility會比較AI代理程式可以存取的內容與頁面上實際顯示的內容，藉此分析您的頁面。 接收大量代理式流量但內容能見度偏低的頁面，會顯示於&#x200B;**「有建議項目的 URL」**&#x200B;表格中，並以代理式流量多寡進行排序。
+Adobe Brand Visibility 會比較 AI 代理可存取的內容與頁面上實際存在的內容，藉此分析您的頁面。接收大量代理式流量但內容能見度偏低的頁面，會顯示於&#x200B;**「有建議項目的 URL」**&#x200B;表格中，並以代理式流量多寡進行排序。
 
-對於每個受影響的URL，Adobe Brand Visibility都會提供：
+對於每個受影響的 URL，Adobe Brand Visibility 會提供：
 
 - **AI 分析**：說明缺少哪些內容、其對 LLM 可引用性的重要性，以及可復原的內容參考清單。
 - **內容能見度**：該頁面上目前 AI 代理可以看見的內容百分比
@@ -95,15 +87,15 @@ Adobe Brand Visibility會比較AI代理程式可以存取的內容與頁面上�
 
 **此最佳化是否會影響真人訪客或搜尋引擎最佳化機器人？**
 
-不是。 邊緣最佳化僅針對 AI 使用者代理。 真人訪客與搜尋引擎最佳化機器人仍會與以往一樣接收原始頁面，其使用體驗與效能不受影響。
+不是。邊緣最佳化僅針對 AI 使用者代理。 真人訪客與搜尋引擎最佳化機器人仍會與以往一樣接收原始頁面，其使用體驗與效能不受影響。
 
 **我需要變更我的 CMS 或讓開發人員參與嗎？**
 
-不用。 最佳化項目會內容傳遞網路邊緣直接套用，無需進行編寫變更，亦無需部署程式碼或由開發人員參與。 在Edge上線最佳化後，您可以直接從Adobe Brand Visibility介面在幾分鐘內部署和復原變更。
+不用。 最佳化項目會內容傳遞網路邊緣直接套用，無需進行編寫變更，亦無需部署程式碼或由開發人員參與。 完成邊緣最佳化上線後，您可以直接透過 Adobe Brand Visibility 介面，在數分鐘內部署及復原變更。
 
 **如果部署後頁面內容有所變更，會發生什麼事？**
 
-在復原內容可見度中，Adobe Brand Visibility會使用低快取TTL設定，因此網站上的任何內容更新都會在數分鐘內觸發重新整理。 AI 代理總是會取得內容的最新版本。
+對於「復原內容能見度」，Adobe Brand Visibility 會使用低快取 TTL 設定，以便網站上任何內容的更新都會在數分鐘內觸發重新整理。AI 代理總是會取得內容的最新版本。
 
 **如何開始使用邊緣最佳化？**
 

@@ -1,26 +1,18 @@
 ---
 title: 新增多媒體逐字稿摘要
-description: 瞭解Adobe Brand Visibility如何在沒有機器可讀文字的視訊中識別關鍵資訊嵌入的頁面，以及如何透過Edge的「最佳化」檢閱和部署AI產生的成績單摘要。
+description: 了解 Adobe Brand Visibility 如何識別將關鍵資訊嵌入於影片中且缺乏機器可讀文字的頁面，以及如何透過邊緣最佳化審閱及部署 AI 生成的逐字稿摘要。
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:13.112Z'
 TQID: 'https://experienceleague.adobe.com/lsMTVS4cFaGnhZonULQE4MB31bMdkzxoKA62o4IBcz0'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87cid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 779
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
@@ -43,11 +35,11 @@ ht-degree: 89%
 - 在擷取的 HTML 中加入逐字稿摘要文字，以擴充頁面內容 (例如顯示於相關內嵌影片附近)。
 - 在內容傳遞網路層運作 (無需變更 CMS)。
 - 僅針對 AI 運作，不會影響真人訪客或搜尋引擎最佳化機器人。
-- 幾分鐘即可部署，而且可從Adobe Brand Visibility介面&#x200B;**完全還原**。
+- 只需幾分鐘即完成部署，且可透過 Adobe Brand Visibility 介面&#x200B;**完全還原**。
 
 ## 運作方式
 
-Adobe Brand Visibility會根據您的設定和頁面結構，標示內嵌媒體缺少機器可讀文字的高流量頁面。 受影響的 URL 會顯示在&#x200B;**「目前建議」**&#x200B;標籤的&#x200B;**「有建議項目的 URL」**&#x200B;表格中，您可以顯示資料列來檢視每個&#x200B;**「內容修補」**、其套用方式，以及建議使用的原因。
+Adobe Brand Visibility 會根據您的設定與頁面結構，標示嵌入式媒體缺乏機器可讀文字的高流量頁面。受影響的 URL 會顯示在&#x200B;**「目前建議」**&#x200B;標籤的&#x200B;**「有建議項目的 URL」**&#x200B;表格中，您可以顯示資料列來檢視每個&#x200B;**「內容修補」**、其套用方式，以及建議使用的原因。
 
 每個頁面皆有以下項目：
 
@@ -60,7 +52,7 @@ Adobe Brand Visibility會根據您的設定和頁面結構，標示內嵌媒體�
 
 - **顯示資料列**&#x200B;以檢視&#x200B;**「內容修補」**&#x200B;的文字、「**實施**&#x200B;詳細資訊」(包括規劃的 DOM 作業和 CSS 選擇器) 以及變更的&#x200B;**「理由」**。
 - **預覽**&#x200B;代理式流量變更前後的比較。
-- 如果您在Adobe Brand Visibility外部處理商機，請&#x200B;**標示為已修正**。
+- 如果您在 Adobe Brand Visibility 之外處理了該機會，請&#x200B;**標記為已解決**。
 - **忽略**&#x200B;不相關的建議。
 
 若支援編輯功能 (鉛筆圖示控制項)，您可直接在資料列中編輯修補文字，然後使用該列的核取方塊選取要部署的項目。 頁尾會顯示已選取項目的數量，並提供&#x200B;**「標記為已修正」**、**「忽略建議」**&#x200B;和&#x200B;**「部署最佳化項目」**。
@@ -103,4 +95,4 @@ Adobe Brand Visibility會根據您的設定和頁面結構，標示內嵌媒體�
 
 ## 在示範中試用
 
-探索[&#x200B; Frescopa 示範](https://play.bv.now/org/demo-org)中的「新增多媒體逐字稿摘要」工作流程。
+探索[ Frescopa 示範](https://play.bv.now/org/demo-org)中的「新增多媒體逐字稿摘要」工作流程。

@@ -1,24 +1,18 @@
 ---
 title: 引用情緒分析
-description: 瞭解Adobe Brand Visibility如何分析排名最前的URL以呈現可改善您的品牌認知度以及在AI 搜尋結果中的可見度的建議。
+description: 了解 Adobe Brand Visibility 如何分析熱門引用的 URL，並提出有助於提升品牌知覺及 AI 搜尋結果能見度的建議。
 feature: Opportunities
 autotag-review: '2026-07-15T17:45:11.828Z'
 TQID: 'https://experienceleague.adobe.com/B-gDBklZ7XjMCQx-HaYx8H8yr9eZbXBvuRTAUfqJ-QU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
-subfeature_v2:
-  - id: cd42f7fa-7c4e-41cf-ba86-6e0de16ed456
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+subfeature_v2: id: cd42f7fa-7c4e-41cf-ba86-6e0de16ed456
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1032
-ht-degree: 94%
+ht-degree: 100%
 
 ---
 
@@ -43,7 +37,7 @@ ht-degree: 94%
 
 ## 運作方式
 
-Adobe Brand Visibility會識別在AI產生的回應中，出現在您的品牌存在感儀表板提示集中提示的前幾個引證URL。 其分析這些頁面中的品牌提及次數、情緒、聲量佔比及 AI 引用數， 還會比較您的品牌與市場競爭者的表現、識別重複出現的主題，並提出建議，以改善 AI 系統最重視頁面中的品牌知覺落差。
+Adobe Brand Visibility 會針對您的品牌存在感儀表板提示集之各個提示，識別在 AI 生成回答中出現的熱門引用 URL。其分析這些頁面中的品牌提及次數、情緒、聲量佔比及 AI 引用數， 還會比較您的品牌與市場競爭者的表現、識別重複出現的主題，並提出建議，以改善 AI 系統最重視頁面中的品牌知覺落差。
 
 如果針對提示集中各個提示皆未偵測到被引用的 URL，此機會便不會顯示於儀表板中。
 

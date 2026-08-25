@@ -1,26 +1,18 @@
 ---
 title: 產品詳細資訊頁面擴充
-description: 瞭解Adobe Brand Visibility如何識別對AI代理程式隱藏目錄資料的產品頁面，以及如何使用Adobe Commerce支援的邊緣型最佳化和產品目錄深入解析來復原可見性。
+description: 了解 Adobe Brand Visibility 如何識別對 AI 代理隱藏產品目錄資料的產品頁面，以及如何透過 Adobe Commerce 支援的邊緣型最佳化與產品目錄洞察來復原其能見度。
 feature: Opportunities
 autotag-review: '2026-07-15T17:50:18.330Z'
 TQID: 'https://experienceleague.adobe.com/UINqU57uqqbNJE3cV6zK56hxCcAmRrMMv-esNEfxqKI'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: a6256a78-8814-462c-9627-86699b39cee1
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: a6256a78-8814-462c-9627-86699b39cee1
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dcid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1216
-ht-degree: 86%
+ht-degree: 100%
 
 ---
 
@@ -38,13 +30,13 @@ AI 代理只能推薦其能完全理解的產品。 在大多數電商店面平�
 
 ![擴充產品詳細資訊頁面儀表板](/help/dashboards/opportunities/assets/enrich-product-detail-pages-overview.png)
 
-此機會可透過[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge)邊緣最佳化進行最佳化。 最佳化項目只會提供給 AI 代理，不會影響真人訪客 (僅對機器人傳遞)，並在內容傳遞網路層進行套用且無需變更 CMS 或產品目錄，無需開發人員參與即可在數分鐘內生效，因此成為大型產品目錄快速且低風險的部署方式。
+此機會可透過](https://experienceleague.adobe.com/zh-hant/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge)邊緣最佳化[進行最佳化。 最佳化項目只會提供給 AI 代理，不會影響真人訪客 (僅對機器人傳遞)，並在內容傳遞網路層進行套用且無需變更 CMS 或產品目錄，無需開發人員參與即可在數分鐘內生效，因此成為大型產品目錄快速且低風險的部署方式。
 
 ## 運作方式
 
 Adobe Commerce 目錄代理會讀取您的完整產品目錄資料，包括：產品變體、更完整的產品關聯、屬性、篩選側欄、類別中繼資料，以及所有產品特性。 然後，將這些資料與 AI 代理在對應店面 PDP 中實際可存取的內容進行比較。 對 AI 爬蟲隱藏目錄資料的頁面會顯示於&#x200B;**「有建議項目的 URL」**&#x200B;表格中，並依代理式流量多寡排定優先順序。
 
-對於每個受影響的產品頁面，Adobe Brand Visibility都提供：
+對於每個受影響的產品頁面，Adobe Brand Visibility 會提供：
 
 - **AI 分析預覽**：顯示 AI 代理視圖中缺少的完整目錄資訊清單，以及這些資訊對 LLM 驅動的產品搜尋的重要性，內容包含可復原的資料點，例如產品變體、尺寸選項、材質規格與相容性詳細資訊等。
 
@@ -70,9 +62,9 @@ Adobe Commerce 目錄代理會讀取您的完整產品目錄資料，包括：�
 
 >[!NOTE]
 >
->部署最佳化需要(1)將Adobe Brand Visibility連線至Adobe Commerce，以及(2)完成Edge上線最佳化程式。
+>部署最佳化項目需要 (1) 將 Adobe Brand Visibility 連接至 Adobe Commerce，以及 (2) 完成邊緣最佳化上線流程。
 
-如果您的Commerce執行個體尚未連線至Adobe Brand Visibility，系統會在套用擴充功能之前，將您導向連線設定。
+如果您的 Commerce 執行個體尚未連接至 Adobe Brand Visibility，系統會在套用擴充項目之前將您導向連線設定。
 
 如果您尚未上線，按一下&#x200B;**「部署最佳化項目」**，系統便會將您導向上線流程。 如需了解邊緣最佳化的運作方式、支援的內容傳遞網路提供者和上線流程的完整詳細資訊，請參閱[邊緣最佳化](https://experienceleague.adobe.com/zh-hant/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge)頁面。
 
@@ -96,12 +88,12 @@ Adobe Commerce 目錄代理會讀取您的完整產品目錄資料，包括：�
 
 **這個最佳化項目是否會影響真人訪客、搜尋引擎最佳化爬蟲或店面表現？**
 
-不是。 邊緣最佳化僅針對 AI 使用者代理。 真人訪客與搜尋引擎最佳化爬蟲接收到的原始產品頁面與先前完全相同，其使用體驗、頁面載入效能與店面設計皆不受影響。
+不是。邊緣最佳化僅針對 AI 使用者代理。 真人訪客與搜尋引擎最佳化爬蟲接收到的原始產品頁面與先前完全相同，其使用體驗、頁面載入效能與店面設計皆不受影響。
 
 **我需要變更 Commerce 目錄、CMS 或讓開發人員參與嗎？**
 
-否。 最佳化項目會在內容傳遞網路邊緣層進行套用，無需變更 Adobe Commerce 目錄，亦無需部署程式碼或讓開發人員參與。 在Edge上線最佳化後，您可以直接從Adobe Brand Visibility介面在幾分鐘內部署和復原增強功能。
+否。最佳化項目會在內容傳遞網路邊緣層進行套用，無需變更 Adobe Commerce 目錄，亦無需部署程式碼或讓開發人員參與。 完成邊緣最佳化上線後，您可以直接透過 Adobe Brand Visibility 介面，在數分鐘內部署及復原擴充。
 
 **如果我的產品資料在部署後有所變更，會發生什麼事？**
 
-在豐富產品詳細資料頁面機會中，Adobe Brand Visibility會使用低快取TTL設定，這樣Commerce目錄中的任何產品更新都會在數分鐘內觸發重新整理。 AI 代理總是會取得產品資料的最新版本。
+在「擴充產品詳細資訊頁面」機會中，Adobe Brand Visibility 會使用低快取 TTL 設定，因此 Commerce 目錄中的任何產品更新都會在數分鐘內觸發重新整理。AI 代理總是會取得產品資料的最新版本。

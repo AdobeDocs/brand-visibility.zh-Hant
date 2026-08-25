@@ -1,24 +1,18 @@
 ---
 title: YouTube 情緒分析
-description: 瞭解Adobe Brand Visibility如何分析YouTube影片和評論，以顯示可改善您品牌認知度和AI 搜尋結果可見度的建議。
+description: 了解 Adobe Brand Visibility 如何分析 YouTube 影片及留言，並提出可改進品牌知覺與 AI 搜尋結果能見度的建議。
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:20.630Z'
 TQID: 'https://experienceleague.adobe.com/qWlMzK13noSQULxakuUKHlDGZ-307yJjGJ4vsru2W6M'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1257
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -45,7 +39,7 @@ YouTube 是最具影響力的平台之一，會影響消費者觀感與品牌聲
 
 ## 運作方式
 
-Adobe Brand Visibility會監視AI系統所引用的YouTube影片，以在品牌存在感儀表板提示集中顯示提示。 當偵測到被引用的影片時，系統會針對這些影片及其留言，分析品牌提及次數、情緒、聲量佔比與 AI 引用數。 系統會將您與市場競爭者及相關品牌的表現進行比較、識別影響情緒的重複主題，並生成改善品牌知覺落差的建議。
+Adobe Brand Visibility 會監視 AI 系統針對品牌存在感儀表板提示集中各項提示所引用的 YouTube 影片。當偵測到被引用的影片時，系統會針對這些影片及其留言，分析品牌提及次數、情緒、聲量佔比與 AI 引用數。 系統會將您與市場競爭者及相關品牌的表現進行比較、識別影響情緒的重複主題，並生成改善品牌知覺落差的建議。
 
 如果您的提示集中各項提示未引用任何 YouTube 影片，此機會便不會顯示於儀表板中。
 

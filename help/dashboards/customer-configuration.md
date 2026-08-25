@@ -4,26 +4,15 @@ description: 使用客戶設定來定義 LLM Optimizer 平台中監控及分析�
 feature: Customer Configuration
 autotag-review: '2026-07-15T17:48:20.742Z'
 TQID: 'https://experienceleague.adobe.com/BvaFF-pMzojy1TNZvCQQRbcT5c5AQ75OqjclmDi14Z0'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: c898dfb2-0885-42fb-b2af-b2d756752646
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: e69d5a42-0217-4ca5-9396-a9a826a170da
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-  - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: c898dfb2-0885-42fb-b2af-b2d756752646id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: e69d5a42-0217-4ca5-9396-a9a826a170da
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 3966
-ht-degree: 91%
+ht-degree: 100%
 
 ---
 
@@ -32,7 +21,7 @@ ht-degree: 91%
 
 >[!WARNING]
 >
->此頁面僅保留供舊版參考。 設定已移至[品牌管理](/help/dashboards/brands-management.md)儀表板。
+>此頁面僅保留供舊版參考。設定已移至[品牌管理](/help/dashboards/brands-management.md)儀表板。
 
 「客戶設定儀表板」是功能強大的工具，可協助您洞察品牌在 LLM 中的能見度。 只要正確設定類別、主題、提示，便可以確保品牌具備出現在 LLM 生成回答的極佳條件。 此設定可確保平台根據您的業務情境提供量身打造的洞察，讓您能夠準確地分析能見度、流量和機會。
 
@@ -40,7 +29,7 @@ ht-degree: 91%
 
 ![客戶設定儀表板](/help/dashboards/assets/customer-config.png)
 
-為了設定Adobe Brand Visibility如何跨不同市場和競爭環境監視和分析您的品牌存在感，您可以存取以下標籤：
+您擁有以下分頁標籤的存取權，能夠設定 Adobe Brand Visibility 如何針對不同的市場和競爭態勢監視及分析您的品牌存在感：
 
 * [提示](#prompts-brand)
 * [類別](#categories)
@@ -131,7 +120,7 @@ ht-degree: 91%
 
 ## 內容傳遞網路設定 {#cdn-configuration}
 
-您可以在此標籤設定CDN串流，讓Adobe Brand Visibility分析您的CDN資料。 這些資訊將可用於支援儀表板 (如代理式流量)，提供有關流量模式、效能量度和最佳化機會的洞察。 若要讓您的內容傳遞網路供應商上線，請點選「**內容傳遞網路上線**」。
+您可以利用此分頁標籤設定內容傳遞網路串流，讓 Adobe Brand Visibility 分析您的內容傳遞網路資料。這些資訊將可用於支援儀表板 (如代理式流量)，提供有關流量模式、效能量度和最佳化機會的洞察。 若要讓您的內容傳遞網路供應商上線，請點選「**內容傳遞網路上線**」。
 
 ![客戶設定內容傳遞網路](/help/overview/assets/cc-cdn.png)
 
@@ -144,11 +133,11 @@ ht-degree: 91%
 
 ## Google Search Console {#google-console}
 
-Adobe Brand Visibility可讓您整合Google Search Console帳戶，將真正的搜尋查詢直接帶入介面。 透過顯示真實的 Google Search Console 查詢，您可以根據實際的搜尋行為和高意圖探索模式來建立提示集。 藉此，您可以根據經證實的需求來決定提示的優先順序，並確保 LLM 最佳化作業符合使用者目前的搜尋方式。 此外，您保有完整的控制權，因為查詢絕對不會自動新增，且必須經過明確選取才會成為有效的提示。
+您可以透過 Adobe Brand Visibility 整合 Google Search Console 帳戶，以便將真實的搜尋查詢直接導入介面中。透過顯示真實的 Google Search Console 查詢，您可以根據實際的搜尋行為和高意圖探索模式來建立提示集。 藉此，您可以根據經證實的需求來決定提示的優先順序，並確保 LLM 最佳化作業符合使用者目前的搜尋方式。 此外，您保有完整的控制權，因為查詢絕對不會自動新增，且必須經過明確選取才會成為有效的提示。
 
 ### 運作方式 {#how-it-works}
 
-關於Adobe Brand Visibility與Google搜尋主控台之間的整合，要記住的主要事項如下：我們不以手動方式猜測客戶可能會向AI助理詢問哪些內容，而是檢視他們&#x200B;**已在搜尋**&#x200B;哪些內容，並將這些真正的查詢轉換為自然、對話式的提示。 這個從搜尋查詢轉換成 AI 提示的過程，如下方圖表所示。
+關於 Adobe Brand Visibility 與 Google Search Console 之間的整合，最需要記住的一點是：無須用人工方式猜測客戶可能會對 AI 助理提出什麼問題，請了解他們&#x200B;**目前正在搜尋的內容**，並將這些真實的查詢轉換成自然的對話式提示。這個從搜尋查詢轉換成 AI 提示的過程，如下方圖表所示。
 
 ![流程圖](/help/dashboards/assets/diagram-flow.png)
 
@@ -164,7 +153,7 @@ Adobe Brand Visibility可讓您整合Google Search Console帳戶，將真正的�
 
 #### 步驟 3：根據類別和主題進行分組 {#gsc-three}
 
-相關的查詢資料會自動依據&#x200B;**類別** (廣泛的業務主題) 和&#x200B;**主題** (每個類別內的細分子主題) 分類在一起。 系統會優先處理已在Adobe Brand Visibility設定中設定的類別。 此外，也會顯示您的搜尋資料所揭露但尚未受到監視的新類別。 下圖是某個家具品牌之類別和主題的範例：
+相關的查詢資料會自動依據&#x200B;**類別** (廣泛的業務主題) 和&#x200B;**主題** (每個類別內的細分子主題) 分類在一起。 系統會優先處理 Adobe Brand Visibility 設定中已設定的類別。此外，也會顯示您的搜尋資料所揭露但尚未受到監視的新類別。 下圖是某個家具品牌之類別和主題的範例：
 
 ![家具品牌](/help/dashboards/assets/diagram-example.png)
 
@@ -189,11 +178,11 @@ Adobe Brand Visibility可讓您整合Google Search Console帳戶，將真正的�
 * 語言品質：去除機器人的用字遣詞，讓提示顯得語氣自然。
 * 一致性檢查：驗證日期、移除冗詞贅句、確保語句簡潔。
 
-此外，每個提示都標示其類別、主題、意圖型別和品牌/非品牌分類，讓Adobe Brand Visibility可以開始監視。
+此外，每個提示都會標記其類別、主題、意圖類型和品牌/非品牌分類，可供 Adobe Brand Visibility 開始監視。
 
 #### 提示剖析 {#prompt-anatomy}
 
-完成上述程式後，傳送至Adobe Brand Visibility的每個提示都會具備下列屬性：
+完成上述過程後，交付至 Adobe Brand Visibility 的每個提示皆具備下列屬性：
 
 | 欄位 | 說明 |
 |---------|----------|
@@ -206,26 +195,26 @@ Adobe Brand Visibility可讓您整合Google Search Console帳戶，將真正的�
 
 ### 使用方法 {#how-to-use}
 
-請依照下列步驟，將Google Search Console查詢與Adobe Brand Visibility整合及使用。
+依照下列步驟，將 Google Search Console 查詢與 Adobe Brand Visibility 整合並搭配運用。
 
 #### 連接 Google Search Console {#connect-console}
 
 您必須先將 Google Search Console 帳戶與 LLM optimizer 進行整合，才能使用這項功能。
 
-1. 開啟&#x200B;**品牌管理**，然後按一下您要連線之品牌上的&#x200B;**GSC**&#x200B;標籤。
+1. 開啟&#x200B;**品牌管理**，然後按一下您要連線之品牌上的 **GSC** 標籤。
 
-   ![品牌管理在品牌卡上有GSC標籤](/help/dashboards/assets/brands-management-gsc-label.png)
+   ![品牌管理的品牌卡片上有 GSC 標籤](/help/dashboards/assets/brands-management-gsc-label.png)
 
-   這會開啟&#x200B;**Google Search Console**&#x200B;標籤下的Google Search Console整合。
+   **Google Search Console** 索引標籤下的 Google Search Console 整合會開啟。
 
-   品牌管理中的![Google搜尋主控台索引標籤](/help/dashboards/assets/google-console.png)
+   ![品牌管理中的 Google Search Console 索引標籤](/help/dashboards/assets/google-console.png)
 
-1. 按一下&#x200B;**連線帳戶**。
+1. 按一下「**連結帳戶**」。
 1. 使用具有所需 Search Console 屬性之存取權的 Google 帳戶登入。
    ![Google 帳戶](/help/dashboards/assets/google-account.png)
 1. 選擇您要連接的屬性。
    ![Console 屬性](/help/dashboards/assets/console-property.png)
-1. 連線完成後，Adobe Brand Visibility會開始擷取相關的搜尋查詢。
+1. 連線完成後，Adobe Brand Visibility 就會開始擷取相關的搜尋查詢。
    ![擷取資料](/help/dashboards/assets/console-complete.png)
 
 #### 檢閱和搜尋查詢 {#search-query}
@@ -263,7 +252,7 @@ Adobe Brand Visibility可讓您整合Google Search Console帳戶，將真正的�
 
 問：連線至 Google Search Console 後，多久之後我才會看到取自 Google Search Console 的提示？
 
-通常在您建立 Google Search Console 連線後&#x200B;**數小時內**&#x200B;即可取得提示。 該管道會自動提取您的搜尋資料，經過產生和品質保證步驟加以處理，並將最終提示集傳送給Adobe Brand Visibility。
+通常在您建立 Google Search Console 連線後&#x200B;**數小時內**&#x200B;即可取得提示。 該管道會自動提取您的搜尋資料，經過產生和品質保證步驟加以處理，並將最終提示集交付至 Adobe Brand Visibility。
 
 問：誰可以連接至 Google Search Console？
 
@@ -281,7 +270,7 @@ Adobe Brand Visibility可讓您整合Google Search Console帳戶，將真正的�
 
 **提示建議**&#x200B;不會猜測哪些提示最重要，而是從 AI 代理與使用者目前已存取或透過轉介連至您網站的內容為起點。
 
-Adobe Brand Visibility會分析您的CDN資料，以識別AI代理程式已一致存取哪些頁面（引用嘗試）和將使用者反向連結至(LLM引薦流量)。 之後其會根據目前提示涵蓋範圍的缺口自動產生提示建議。 工作流程不會猜測要優先處理哪些 URL 及要建立哪些提示，而是從真正的流量訊號，即 AI 代理已經持續觸及的頁面著手，然後定義相關頁面應該回應哪些類型的使用者提示。
+Adobe Brand Visibility 會分析您的內容傳遞網路資料，以找出 AI 代理目前已經持續存取哪些頁面 (引用嘗試次數)，以及轉介使用者前往哪些頁面 (LLM 轉介流量)。之後其會根據目前提示涵蓋範圍的缺口自動產生提示建議。 工作流程不會猜測要優先處理哪些 URL 及要建立哪些提示，而是從真正的流量訊號，即 AI 代理已經持續觸及的頁面著手，然後定義相關頁面應該回應哪些類型的使用者提示。
 
 當 AI 代理已經持續存取某個頁面時，重點不是如何讓 AI 代理發現這個頁面，而是頁面內容可以回答哪些問題。 如果沒有針對這些頁面設定相關提示，您將無從瞭解您的品牌在最重要主題的 AI 回答中如何被呈現。 來自代理式流量的提示建議會填補該缺口，讓您針對 AI 代理已經最為活躍的頁面追蹤及改善品牌能見度。
 
@@ -322,7 +311,7 @@ Adobe Brand Visibility會分析您的CDN資料，以識別AI代理程式已一�
 
 #### 步驟 3 — 檢查現有的提示涵蓋範圍 {#prompt-suggestions-step-3}
 
-在產生任何新內容之前，管道會檢查每個合格頁面是否已包含在您的Adobe Brand Visibility帳戶中設定的提示中，並分兩次執行：
+在產生任何新內容之前，管道會檢查您的 Adobe Brand Visibility 帳戶所設定的提示中是否已經涵蓋每個符合資格的頁面，並分成兩次進行：
 
 1. 透過語意相似度掃描，從現有的提示資料庫中快速找出可能與頁面相關的候選提示。
 2. 透過 LLM 驅動的審閱，針對每個候選提示與頁面內容的契合度進行評分，不只是主題是否相關，也要確認是否涵蓋頁面的內容。
@@ -368,7 +357,7 @@ Adobe Brand Visibility會分析您的CDN資料，以識別AI代理程式已一�
 
 問：建議內容會隨著時間改變嗎？
 
-是。 有新的內容傳遞網路資料可用時，管道會定期執行。 隨著使用者和 AI 代理的行為演變 (存取哪些頁面、存取頻率以及哪些頁面推動轉介流量)，建議會反映這些變更。 先前不是高訊號的頁面在未來的執行中可能會符合資格，而已解決的既有缺口將不再產生新建議。
+是。有新的內容傳遞網路資料可用時，管道會定期執行。 隨著使用者和 AI 代理的行為演變 (存取哪些頁面、存取頻率以及哪些頁面推動轉介流量)，建議會反映這些變更。 先前不是高訊號的頁面在未來的執行中可能會符合資格，而已解決的既有缺口將不再產生新建議。
 
 問：為什麼我在建議中看到非預期的 URL？
 

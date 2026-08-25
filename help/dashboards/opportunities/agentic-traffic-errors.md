@@ -1,28 +1,18 @@
 ---
 title: 代理式流量錯誤
-description: 瞭解Adobe Brand Visibility如何偵測AI代理程式抓取您的網站所遇到的HTTP錯誤，以及如何修正這些錯誤以改進內容可存取性和AI可見性。
+description: 了解 Adobe Brand Visibility 如何偵測 AI 代理在抓取您的網站時遇到的 HTTP 錯誤，以及如何修正這些錯誤，以此提升內容可存取性與 AI 能見度。
 feature: Opportunities
 autotag-review: '2026-07-15T17:28:13.287Z'
 TQID: 'https://experienceleague.adobe.com/PWMllnv-p7VBlmv6bZ8jUQtLPSGW3jMH3RuikgyRKKw'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
-  - id: d095671a-1355-40aa-8b5f-06c33c68080b
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: e06fae5f-830b-4222-a469-b5e148d36465id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: c1579802-ddd4-4214-8a91-97b2066abe11id: cc72dcf1-72e1-48cc-b434-e7c27d62d67cid: d095671a-1355-40aa-8b5f-06c33c68080b
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1052
-ht-degree: 81%
+ht-degree: 100%
 
 ---
 
@@ -48,11 +38,11 @@ ht-degree: 81%
 
 ## 運作方式
 
-Adobe Brand Visibility透過Athena查詢您的CDN記錄，以識別傳回404、403或5xx狀態代碼給AI代理使用者代理程式的URL。 使用者代理包括 ChatGPT、Claude、Perplexity 和 Gemini。 每次稽核最多會分析 500 個 URL，並依流量排序。 依預設，稽核會每週執行。
+Adobe Brand Visibility 會透過 Athena 查詢您的內容傳遞網路記錄，以此識別對 AI 代理使用者代理傳回 404、403 或 5xx 狀態代碼的 URL。使用者代理包括 ChatGPT、Claude、Perplexity 和 Gemini。 每次稽核最多會分析 500 個 URL，並依流量排序。 依預設，稽核會每週執行。
 
-系統會在顯示 URL 前先進行驗證，以篩除誤判與過時資料。 Adobe Brand Visibility會重新測試每個URL以確認其目前狀態，並比較AI代理程式回應與人類瀏覽器回應，以識別爬蟲特定問題。
+系統會在顯示 URL 前先進行驗證，以篩除誤判與過時資料。 Adobe Brand Visibility 會重新測試每個 URL，確認其目前狀態，並比較 AI 代理與人類瀏覽器的回答，以此識別爬蟲特定問題。
 
-針對 **404 錯誤**，相關建議皆是 AI 驅動的。 因此，Adobe Brand Visibility會分析中斷的URL結構和內容，以建議保留使用者意圖的替代URL，以及說明建議的信賴分數和理由。
+針對 **404 錯誤**，相關建議皆是 AI 驅動的。因此，Adobe Brand Visibility 會分析失效 URL 的結構與內容，並推薦可保留使用者意圖的替代 URL，同時提供信賴分數並說明建議理由。
 
 針對 **403 和 5xx 錯誤**，系統會根據範本提供建議，為每種錯誤類型提供對應指引。
 
@@ -114,11 +104,11 @@ Adobe Brand Visibility透過Athena查詢您的CDN記錄，以識別傳回404、4
 
 **為何 403 錯誤只會影響 AI 代理，而不會影響真人訪客？**
 
-某些安全性設定或存取控制設定可能會封鎖 AI 代理使用者代理，使其無法存取真人訪客可正常存取的內容。 Adobe Brand Visibility會比較AI代理程式回應與人類瀏覽器回應，特別標示這些案例。
+某些安全性設定或存取控制設定可能會封鎖 AI 代理使用者代理，使其無法存取真人訪客可正常存取的內容。 Adobe Brand Visibility 會比較 AI 代理與真人瀏覽器的回答，並特別標示這些情況。
 
 **如何篩選出誤判項目？**
 
-Adobe Brand Visibility會重新測試URL以確認其目前狀態，然後將其顯示為建議，並比較AI代理程式回應與人類瀏覽器回應，以識別爬蟲特定問題。 不再傳回錯誤的 URL 將不會顯示。
+Adobe Brand Visibility 會重新測試 URL，確認其目前狀態，再將其顯示為建議，並比較 AI 代理與真人瀏覽器的回答，以此識別 AI 爬蟲特定問題。不再傳回錯誤的 URL 將不會顯示。
 
 **分析多久會更新一次？**
 
@@ -126,4 +116,4 @@ Adobe Brand Visibility會重新測試URL以確認其目前狀態，然後將其�
 
 **系統會監視哪些 AI 代理？**
 
-Adobe Brand Visibility會監控來自所有偵測到的AI代理程式使用者代理程式模式的錯誤回應，包括：ChatGPT、Claude、Perplexity和Gemini爬蟲。
+Adobe Brand Visibility 會監視所有已偵測到的 AI 代理使用者代理模式所產生的錯誤回答，包括 ChatGPT、Claude、Perplexity 和 Gemini 爬蟲。

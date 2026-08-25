@@ -1,25 +1,18 @@
 ---
 title: 新增適合 LLM 讀取的摘要
-description: 瞭解Adobe Brand Visibility如何識別缺少AI代理程式簡明摘要和關鍵點的高流量頁面，以及如何使用Edge最佳化檢閱和部署這些頁面。
+description: 了解 Adobe Brand Visibility 如何識別缺少 AI 代理所需簡潔摘要與重點內容的高流量頁面，以及如何透過邊緣最佳化進行審閱與部署。
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:03.003Z'
 TQID: 'https://experienceleague.adobe.com/InOzeT7WlDaACpB-WT0F-JqI1nopOJewihCP9eUQnNY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 797
-ht-degree: 88%
+ht-degree: 100%
 
 ---
 
@@ -37,12 +30,12 @@ ht-degree: 88%
 - 為 AI 代理提供預先轉譯的 HTML 快照。
 - 透過 AI 代理擷取的 HTML 中的摘要和/或重點內容，擴充頁面內容。
 - 在內容傳遞網路層運作 (無需變更 CMS)。
-- 僅限AI — 不會對人類訪客或SEO機器人造成影響。
-- 幾分鐘即可部署，而且可從Adobe Brand Visibility介面&#x200B;**完全還原**。
+- 僅針對 AI 運作 - 不會影響真人訪客或搜尋引擎最佳化機器人。
+- 只需幾分鐘即完成部署，且可透過 Adobe Brand Visibility 介面&#x200B;**完全還原**。
 
 ## 運作方式
 
-Adobe Brand Visibility會識別頁面或區段層級&#x200B;**摘要**&#x200B;和&#x200B;**關鍵點**&#x200B;有助於AI理解的高流量頁面。 受影響的 URL 會出現在&#x200B;**「目前建議」**&#x200B;標籤的&#x200B;**「有建議項目的 URL」**&#x200B;表格中，而您可以顯示資料列來檢視各個建議。
+Adobe Brand Visibility 會識別在頁面或區段層級加入&#x200B;**摘要**&#x200B;和&#x200B;**重點內容**&#x200B;可協助 AI 理解的高流量頁面。受影響的 URL 會出現在&#x200B;**「目前建議」**&#x200B;標籤的&#x200B;**「有建議項目的 URL」**&#x200B;表格中，而您可以顯示資料列來檢視各個建議。
 
 ![目前建議中的有建議項目的 URL，已顯示資料列並有頁面與區段摘要建議。](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-expand.png)
 
@@ -50,7 +43,7 @@ Adobe Brand Visibility會識別頁面或區段層級&#x200B;**摘要**&#x200B;�
 
 - **顯示資料列**&#x200B;以檢視分析和建議的摘要文字 (以及重點內容，若有包含)。
 - **預覽**&#x200B;代理式流量變更前後的比較。
-- 如果您在Adobe Brand Visibility外部處理商機，請&#x200B;**標示為已修正**。
+- 如果您在 Adobe Brand Visibility 之外處理了該機會，請&#x200B;**標記為已解決**。
 - **忽略**&#x200B;不相關的建議。
 
 每個顯示的項目都會顯示頁面層級與區段層級的摘要指示、**AI 生成的**&#x200B;副本、編輯控制項以及與即時頁面相關的背景資訊。

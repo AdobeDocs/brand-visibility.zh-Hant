@@ -1,25 +1,18 @@
 ---
-title: 品牌存在感（試用）
-description: 瞭解如何使用品牌存在感儀表板的試用體驗，以瞭解如何在AI產生的回應層級感知您的品牌。
+title: 品牌存在感 (試用版)
+description: 了解如何使用品牌存在感儀表板的試用版體驗，掌握您的品牌在 AI 生成回答中的形象。
 feature: Brand Presence
 autotag-review: '2026-07-15T17:44:10.254Z'
 TQID: 'https://experienceleague.adobe.com/XBRLNcs-1flf9qdYI93NAwqusTP8i8-1ulTfz-iLD-4'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
-subfeature_v2:
-  - id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+subfeature_v2: id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1364
-ht-degree: 90%
+ht-degree: 100%
 
 ---
 
@@ -28,11 +21,11 @@ ht-degree: 90%
 
 品牌存在感儀表板會詳細說明您的品牌在 AI 生成回答中形象如何。 其中會顯示提及您品牌的位置、頻率以及相關情境。 您可以使用儀表板來衡量能見度、追蹤引用及探索情緒趨勢。 儀表板分為數個區段，每個區段提供不同的洞察。 您也可以利用自訂篩選器來精確調整所顯示的資料。
 
-![包含篩選器、關鍵量度、市場追蹤、品牌存在感分析和資料深入分析的情緒（試用）概觀](/help/dashboards/assets/brand-presence-trial-overview.png)
+![品牌存在感 (試用版) 概觀，以及篩選器、關鍵量度、行銷追蹤、情緒分析以及資料洞察](/help/dashboards/assets/brand-presence-trial-overview.png)
 
-如果您要從此試用版體驗移至增強的Semrush支援體驗，請參閱[從試用版轉換至增強版](/help/dashboards/brand-visibility-overview.md#transitioning-trial-to-enhanced)。
+如果您要從此試用版體驗移至增強版 Semrush 支援體驗，請參閱[從試用版過渡到增強版](/help/dashboards/brand-visibility-overview.md#transitioning-trial-to-enhanced)。
 
-導覽至「**品牌存在感**」。 在品牌下拉式清單中，選取您要分析的品牌，或選擇「**所有品牌**」以審閱完整品牌集的可見度。
+導覽至「**品牌存在感**」。 在品牌下拉式清單中，選取您要分析的品牌，或選擇「**所有品牌**」以審閱完整品牌集的能見度。
 
 <!-- ![Brand Presence overview](/help/dashboards/assets/brand-main.png)-->
 
@@ -51,7 +44,7 @@ ht-degree: 90%
 * **日期範圍**：選取所顯示資料的時間範圍。 例如最近 4 週。 您也可選取「**自訂週數**」選項來自訂時段。
 * **類別**：依預先定義的類別或自訂類別篩選顯示的結果。
 * **主題**：依主題篩選，以便分析您的品牌針對哪些內容主題和學科領域會出現在 AI 回答中。
-* **平台**：選擇要分析的 AI 引擎。 Adobe Brand Visibility目前支援ChatGPT、Google AI概述、Google AI模式、Microsoft Co-pilot、Google Gemini和Perplexity。
+* **平台**：選擇要分析的 AI 引擎。 Adobe Brand Visibility 目前支援 ChatGPT、Google AI Overviews、Google AI 模式、Microsoft Co-pilot、Google Gemini 和 Perplexity。
 * **提示來源**：選擇提示的來源。 來源可以是使用者輸入或由 AI 生成。
 * **品牌關聯提示**：依品牌化提示或非品牌化提示來篩選結果。
 * **區域**：依地理位置篩選結果。 並非所有區域在啟動時皆會開放使用。
@@ -80,7 +73,7 @@ ht-degree: 90%
 
 ## 市場追蹤 {#market-tracking}
 
-在「市場追蹤」區段中，您可以選取最多五個其他品牌，並將其提及次數和引用次數與您的品牌進行比較。 這樣，您便可以檢視您的效能與其他品牌的比較結果並進行基準對照。
+在行銷追蹤區段，您可以選取最多五個其他品牌，並就提及次數和引用次數與您的品牌進行比較。這樣，您便可以檢視您的效能與其他品牌的比較結果並進行基準對照。
 
 ![市場追蹤](/help/dashboards/assets/other-comparison.png)
 
@@ -88,7 +81,7 @@ ht-degree: 90%
 
 ## 情緒分析 {#sentiment-analysis}
 
-在情緒分析區段中，您可以追蹤在取樣AI答案中如何看待您的品牌。 情緒量度可為正數、中性或負數。 例如，如果回答強調產品品質，可能是正面的，如果答案提及服務不佳，則可能是負面的。 趨勢圖顯示品牌知覺每週的變化情況。 本區段僅在您的品牌被提及之後才會填入資料。
+在情緒分析區段，您可以追蹤自己的品牌在所抽樣的 AI 回答中之形象。情緒量度可為正面、中性或負面。例如，如果回答強調產品品質，可能是正面的，如果答案提及服務不佳，則可能是負面的。 趨勢圖顯示品牌知覺每週的變化情況。 本區段僅在您的品牌被提及之後才會填入資料。
 
 ![情緒分析](/help/dashboards/assets/sentiment-trend.png)
 

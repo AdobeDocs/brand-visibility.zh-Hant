@@ -1,17 +1,14 @@
 ---
 title: 邊緣最佳化 - Apache HTTP 伺服器
-description: 瞭解如何在Adobe Brand Visibility中設定Apache HTTP Server （自行託管反向Proxy） BYOCDN以在Edge進行最佳化。
+description: 了解在 Adobe Brand Visibility 中如何設定 Apache HTTP 伺服器 (自行託管反向 Proxy) BYOCDN 進行邊緣最佳化。
 feature: Opportunities
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 588
-ht-degree: 91%
+ht-degree: 100%
 
 ---
 
@@ -28,7 +25,7 @@ ht-degree: 91%
 
 * 已啟用下列模組的 Apache HTTP 伺服器 2.4 或更新版本：`proxy`、`proxy_http`、`ssl`、`rewrite`、`headers`、`env` 和 `setenvif`。
 * 可存取您的 Apache 設定 (網站的 `<VirtualHost>`) 以及重新載入 Apache 的功能。
-* 從Edge UI擷取的Adobe Brand Visibility最佳化API金鑰。 相關步驟請參閱[檢索 API 金鑰](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
+* 從 Adobe Brand Visibility 使用者介面擷取的 Edge Optimize API 金鑰。相關步驟請參閱[檢索 API 金鑰](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)。
 * (選用) 若要測試中繼路由，請參閱[中繼 API 金鑰](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)。
 
 ## 設定
@@ -47,7 +44,7 @@ ht-degree: 91%
 
 **2. 啟用網域並設定 API 金鑰 (`domains.conf`)**
 
-編輯`domains.conf`，並為每個要啟用的網域新增一行設定。 以您的網域取代主機，並使用Adobe Brand Visibility UI中的金鑰取代`YOUR_API_KEY`。 未列出的網域仍會維持原有路由，因此您可以一次啟用一個網域。
+編輯`domains.conf`，並為每個要啟用的網域新增一行設定。 將主機取代為您的網域，並將 `YOUR_API_KEY` 改為從 Adobe Brand Visibility 使用者介面取得的金鑰。未列出的網域仍會維持原有路由，因此您可以一次啟用一個網域。
 
 ```
 SetEnvIfExpr "%{HTTP_HOST} =~ m#(?i)^(www\.)?example\.com(:\d+)?$#" OAE_DOMAIN_ENABLED=1 OAE_API_KEY=YOUR_API_KEY

@@ -1,42 +1,33 @@
 ---
 title: 記錄轉送 - Cloudflare
-description: 瞭解如何將CDN記錄檔從Cloudflare轉送至Adobe的S3貯體，以便在Adobe Brand Visibility中收集代理流量資料。
+description: 了解如何將內容傳遞網路記錄從 Cloudflare 轉送至 Adobe 的 S3 貯體，以便在 Adobe Brand Visibility 中收集代理式流量資料。
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:45:52.167Z'
 TQID: 'https://experienceleague.adobe.com/6D7Xe-ysQOSsNMONyart2HaTfdyQR64l0r3AeFNsOpI'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 388
-ht-degree: 64%
+ht-degree: 100%
 
 ---
 
 
 # 記錄轉送：Cloudflare {#log-forwarding-cloudflare}
 
-本頁面詳細說明如何將內容傳遞網路記錄從 Cloudflare 轉送至 Adobe 的 S3 貯體，以收集代理式流量資料。 您將使用Adobe Brand Visibility CDN設定頁面加入Adobe Brand Visibility。 完成上線流程後，請依照本頁面提供的步驟，在 Cloudflare 儀表板控制台中設定記錄轉送。
+本頁面詳細說明如何將內容傳遞網路記錄從 Cloudflare 轉送至 Adobe 的 S3 貯體，以收集代理式流量資料。 您將使用 Adobe Brand Visibility 內容傳遞網路設定頁面上線 Adobe Brand Visibility。完成上線流程後，請依照本頁面提供的步驟，在 Cloudflare 儀表板控制台中設定記錄轉送。
 
-## 步驟1：在Adobe Brand Visibility中加入 {#step-1}
+## 步驟 1：在 Adobe Brand Visibility 中上線 {#step-1}
 
-在Adobe Brand Visibility頁面[https://abv.adobe.com/](https://abv.adobe.com/)上：
+在 Adobe Brand Visibility 頁面 [https://abv.adobe.com/](https://abv.adobe.com/) 上：
 
-1. 移至&#x200B;**品牌管理**。
+1. 前往&#x200B;**品牌管理**。
 
-1. 按一下&#x200B;**CDN**&#x200B;標籤。
+1. 按一下「**內容傳遞網路**」標籤。
 
    ![品牌管理 — 內容傳遞網路記錄轉送](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -65,11 +56,11 @@ ht-degree: 64%
 1. 在「**選取目標**」中，選擇「**Amazon S3**」。
 1. 輸入下列目標資訊：
 
-   - **貯體**：S3 貯體名稱。 從Adobe Brand Visibility CDN設定頁面複製值。
+   - **貯體**：S3 貯體名稱。 從 Adobe Brand Visibility 內容傳遞網路設定頁面複製該值。
 
      ![貯體名稱](/help/overview/assets/log-forwarding/common/bucket-name.png)
 
-   - **路徑**：儲存體容器中的貯體位置。 從Adobe Brand Visibility CDN設定頁面複製值。
+   - **路徑**：儲存體容器中的貯體位置。 從 Adobe Brand Visibility 內容傳遞網路設定頁面複製該值。
 
      ![Cloudflare 路徑](/help/overview/assets/log-forwarding/cloudflare/cloudflare-path.png)
 
@@ -77,7 +68,7 @@ ht-degree: 64%
 
      ![按日建立的子資料夾](/help/overview/assets/log-forwarding/cloudflare/cloudflare-daily-subfolders.png)
 
-   - **貯體區域** — 從Adobe Brand Visibility CDN設定頁面複製值。
+   - **貯體區域** — 從 Adobe Brand Visibility 內容傳遞網路設定頁面複製該值。
 
      <!-- ![Region](/help/overview/assets/log-forwarding/cloudflare/cloudflare-region.png)-->
 
@@ -85,7 +76,7 @@ ht-degree: 64%
 
    完成上述步驟後，請選取「**繼續**」。
 
-1. 為了證明所有權，Cloudflare 會將一個檔案傳送至您指定的目標。 若要尋找權杖，請在所有權挑戰檔案的「**概觀**」分頁中按一下「**開啟**」按鈕。 從Adobe Brand Visibility CDN設定頁面複製擁有權權權杖，然後貼到Cloudflare儀表板中，驗證您對貯體的存取權。 輸入所有權權杖並選取「**繼續**」。
+1. 為了證明所有權，Cloudflare 會將一個檔案傳送至您指定的目標。 若要尋找權杖，請在所有權挑戰檔案的「**概觀**」分頁中按一下「**開啟**」按鈕。 從 Adobe Brand Visibility 內容傳遞網路設定頁面複製所有權權杖，然後貼到 Cloudflare 儀表板中，驗證您對貯體的存取權。輸入所有權權杖並選取「**繼續**」。
 
    <!--![Ownership token](/help/overview/assets/log-forwarding/cloudflare/cloudflare-ownership-token.png)-->
 
@@ -95,7 +86,7 @@ ht-degree: 64%
 
    - 輸入&#x200B;**工作名稱**。
 
-   - 在&#x200B;**傳送下列欄位**&#x200B;中，檢視Adobe Brand Visibility設定頁面中的值。
+   - 在「**傳送下列欄位**」中，檢視 Adobe Brand Visibility 設定頁面中的值。
 
      ![Logpush 欄位](/help/overview/assets/log-forwarding/cloudflare/cloudflare-logpush-fields.png)
 

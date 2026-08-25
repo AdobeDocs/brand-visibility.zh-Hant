@@ -1,32 +1,25 @@
 ---
 title: 存取控制
-description: 瞭解產品指派的使用者和組織使用者在Adobe Brand Visibility中的差異、唯讀使用者在UI中看到的內容，以及管理員如何在Adobe Admin Console中指派存取權。
+description: 了解在 Adobe Brand Visibility 中產品指派和組織使用者的差異、唯讀使用者在 UI 中看到的內容，以及管理員如何在 Adobe Admin Console 中指派存取權。
 feature: Customer Configuration
 autotag-review: '2026-07-15T16:44:26.227Z'
 TQID: 'https://experienceleague.adobe.com/km1BB-gqTl1U92LhHxbXtoH4MTA2tLXS3mPx5u9rEoQ'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: d622681e-b12a-44e4-b49f-91c12f18b52b
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: d622681e-b12a-44e4-b49f-91c12f18b52b
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
-source-wordcount: 619
-ht-degree: 82%
+workflow-type: ht
+source-wordcount: 618
+ht-degree: 100%
 
 ---
 
 
 # 存取控制
 
-Adobe Brand Visibility根據使用者角色支援基本存取控制。 此功能僅供&#x200B;**付費客戶**&#x200B;使用，並按要求啟用。 試用版客戶無法使用此功能。
+Adobe Brand Visibility 根據使用者人物誌支援基本存取控制。此功能僅供&#x200B;**付費客戶**&#x200B;使用，並按要求啟用。 試用版客戶無法使用此功能。
 
 >[!IMPORTANT]
 >
@@ -44,7 +37,7 @@ Adobe Brand Visibility根據使用者角色支援基本存取控制。 此功能
 
 ## 組織使用者 {#organizational-users}
 
-組織使用者是&#x200B;**未**&#x200B;指派給產品的標準使用者。 如果您是組織使用者，則您擁有[Adobe Brand Visibility儀表板](/help/dashboards/dashboards-overview.md)和相關檢視的&#x200B;**唯讀**&#x200B;存取權。 以下限制適用。
+組織使用者是&#x200B;**未**&#x200B;指派給產品的標準使用者。 如果您是組織使用者，則您擁有 [Adobe Brand Visibility 儀表板](/help/dashboards/dashboards-overview.md)和相關視圖的&#x200B;**唯讀**&#x200B;存取權。以下限制適用。
 
 ### 客戶設定 {#customer-configuration-restrictions}
 
@@ -115,10 +108,10 @@ Adobe Brand Visibility根據使用者角色支援基本存取控制。 此功能
 
 ## 將產品指派給使用者或群組 {#assign-product}
 
-您組織的&#x200B;**系統管理員**&#x200B;可以使用[Adobe Admin Console](https://adminconsole.adobe.com/)將Adobe Brand Visibility指派給使用者或群組。
+您組織的&#x200B;**系統管理員**&#x200B;可以使用 [Adobe Admin Console](https://adminconsole.adobe.com/) 將 Adobe Brand Visibility 指派給使用者或群組。
 
 1. 使用具有組織管理權限的帳戶登入 [Adobe Admin Console](https://adminconsole.adobe.com/)。
-1. 將Adobe Brand Visibility產品設定檔（或您組織的對等產品權利）指派給應接收產品指派權能的使用者或群組。
+1. 將 Adobe Brand Visibility 產品設定檔 (或是您的組織對應的產品權益) 指派給應獲得產品指派功能的使用者或群組。
 
 如需詳細步驟，請參閱[在 Admin Console 中管理產品](https://helpx.adobe.com/tw/enterprise/using/manage-products.html)和[管理使用者群組](https://helpx.adobe.com/tw/enterprise/using/user-groups.html)。
 
