@@ -1,6 +1,6 @@
 ---
 title: Reddit 情緒分析
-description: 瞭解Adobe Brand Visibility如何分析Reddit對話串，以顯示可改善您品牌認知度和AI 搜尋結果可見度的建議。
+description: 了解 Adobe Brand Visibility 如何分析 Reddit 對話串，並提出有助於提升品牌知覺及 AI 搜尋結果能見度的建議。
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
 TQID: 'https://experienceleague.adobe.com/trt7J6hxXtRdGat8Ohhd32JkwwIAJ26G8M98pBrN1CY'
@@ -15,9 +15,9 @@ role_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1165
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -42,7 +42,7 @@ Reddit 是大型語言模型的重要資料來源。 當使用者向 AI 助理�
 
 ## 運作方式
 
-Adobe Brand Visibility會監視AI系統所引用的Reddit對話串，以在品牌存在感儀表板提示集中顯示提示。 當偵測到被引用的對話串時，系統會針對這些對話串及其留言分析品牌提及次數、情緒、聲量佔比與 AI 引用數。 系統會將您與市場競爭者的品牌表現進行比較、識別影響情緒的重複主題，並生成改善品牌知覺落差的建議。
+Adobe Brand Visibility 會監視 AI 系統針對品牌存在感儀表板提示集之各項提示所引用的 Reddit 對話串。當偵測到被引用的對話串時，系統會針對這些對話串及其留言分析品牌提及次數、情緒、聲量佔比與 AI 引用數。 系統會將您與市場競爭者的品牌表現進行比較、識別影響情緒的重複主題，並生成改善品牌知覺落差的建議。
 
 如果您的提示集中各項提示皆未引用 Reddit 對話串，此機會便不會顯示於儀表板中。
 

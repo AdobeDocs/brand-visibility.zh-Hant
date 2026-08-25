@@ -1,6 +1,6 @@
 ---
 title: 簡化複雜的內容
-description: 瞭解Adobe Brand Visibility如何使用高流量頁面識別AI代理程式難以解讀的密集副本，以及如何使用Edge最佳化檢閱和部署簡化文字。
+description: 了解 Adobe Brand Visibility 如何識別內容過於密集而導致 AI 代理難以解讀的高流量頁面，以及如何透過邊緣最佳化審閱並部署簡化文字。
 feature: Opportunities
 autotag-review: '2026-07-15T18:04:55.581Z'
 TQID: 'https://experienceleague.adobe.com/uMK9qeAGMNrtvR0TYbeg8SIOKlwKf4L5NIE9ZgsJaUw'
@@ -17,9 +17,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 789
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
@@ -38,11 +38,11 @@ ht-degree: 89%
 - 更新 AI 代理可見頁面，利用與即時頁面相符的&#x200B;**「改良文本」**&#x200B;取代或補充複雜的段落。
 - 在內容傳遞網路層運作 (無需變更 CMS)。
 - 僅針對 AI 運作，不會影響真人訪客或搜尋引擎最佳化機器人。
-- 幾分鐘即可部署，而且可從Adobe Brand Visibility介面&#x200B;**完全還原**。
+- 只需幾分鐘即完成部署，且可透過 Adobe Brand Visibility 介面&#x200B;**完全還原**。
 
 ## 運作方式
 
-Adobe Brand Visibility會識別接收高代理流量且內容分數低於可讀性臨界值的頁面，然後建議重寫副本。 每個頁面皆有以下項目：
+Adobe Brand Visibility 會識別接收到大量代理式流量以及內容分數低於可讀性臨界值的頁面，然後提出內容改寫建議。每個頁面皆有以下項目：
 
 **改良文本** - 以頁面現有內容為基礎的簡化內容。
 **預覽** - 代理式流量變更前後的比較。
@@ -55,7 +55,7 @@ Adobe Brand Visibility會識別接收高代理流量且內容分數低於可讀�
 
 - **顯示資料列**&#x200B;以檢視該頁面的&#x200B;**「改良文本」**&#x200B;建議。
 - **預覽**&#x200B;代理式流量變更前後的比較。
-- 如果您在Adobe Brand Visibility外部處理商機，請&#x200B;**標示為已修正**。
+- 如果您在 Adobe Brand Visibility 之外處理了該機會，請&#x200B;**標記為已解決**。
 - **忽略**&#x200B;不相關的建議。
 
 各個&#x200B;**視圖**&#x200B;包含&#x200B;**「目前建議」**、**「已修正建議」** (部署後狀態為&#x200B;**「已最佳化」**) 以及&#x200B;**「已忽略建議」**。 您可以在&#x200B;**「已修正建議」**&#x200B;中使用&#x200B;**「檢視即時版本」**&#x200B;來驗證即時部署，並隨時復原。

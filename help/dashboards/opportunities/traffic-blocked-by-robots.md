@@ -1,6 +1,6 @@
 ---
 title: 遭 robots.txt 封鎖的流量
-description: 瞭解Adobe Brand Visibility如何偵測您的robots.txt檔案何時封鎖AI代理程式存取您的內容，以及如何進行修正。
+description: 了解 Adobe Brand Visibility 如何偵測 robots.txt 檔案是否阻止 AI 代理存取您的內容，以及如何修正這些問題。
 feature: Opportunities
 autotag-review: '2026-07-15T18:04:23.113Z'
 TQID: 'https://experienceleague.adobe.com/rk82xEtvYBr47tTNzhC6ZbFw1Bim3Otr-D2ncBWPmwM'
@@ -19,9 +19,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 824
-ht-degree: 85%
+ht-degree: 100%
 
 ---
 
@@ -41,7 +41,7 @@ ht-degree: 85%
 
 ## 運作方式
 
-Adobe Brand Visibility會擷取您的`robots.txt`檔案，並根據6個主要的AI代理程式使用者代理程式檢查您的最上層頁面：
+Adobe Brand Visibility 會擷取您的 `robots.txt` 檔案，並使用六種主要 AI 代理使用者代理來檢查您的熱門頁面：
 
 - ClaudeBot
 - GPTBot
@@ -86,7 +86,7 @@ User-agent: GPTBot
 Disallow: /blog/cold-brewing-101
 ```
 
-更新並重新發佈`robots.txt`檔案後，Adobe Brand Visibility會在下次稽核執行時偵測變更，並將建議標示為已解決。
+更新並重新發佈 `robots.txt` 檔案後，Adobe Brand Visibility 會在下次稽核執行時偵測變更，並將建議標示為已解決。
 
 ## 在示範中試用
 
@@ -104,17 +104,17 @@ Disallow: /blog/cold-brewing-101
 
 全面封鎖表示所有爬蟲 (包括一般網頁爬蟲) 都無法存取某個頁面。 選擇性封鎖表示一般爬蟲可以存取該頁面，但特定 AI 代理無法存取。 此機會只會標示選擇性封鎖，因為這代表有意或無意將 AI 代理排除於原本公開的內容之外，而這類問題最具處理價值。
 
-**Adobe Brand Visibility會檢查哪些AI代理程式？**
+**Adobe Brand Visibility 會檢查哪些 AI 代理？**
 
-Adobe Brand Visibility會檢查ClaudeBot、GPTBot、OAI-SearchBot、OAI-User、PerplexityBot和Perplexity-User。
+Adobe Brand Visibility 會檢查 ClaudeBot、GPTBot、OAI-SearchBot、OAI-User、PerplexityBot 和 Perplexity-User。
 
 **如果我想刻意封鎖某些 AI 代理，該怎麼做？**
 
 您可以審閱每個已標示的指令，並選擇保留該封鎖設定。 在多次稽核執行期間，已解除的建議均會保留但不會重新顯示，除非 `robots.txt` 檔案變更且規則重新出現。
 
-**Adobe Brand Visibility如何追蹤一段時間內robots.txt的變更？**
+**Adobe Brand Visibility 如何追蹤 robots.txt 的歷時變更？**
 
-Adobe Brand Visibility使用雜湊來跨執行追蹤您的`robots.txt`內容。 如果先前已解決的封鎖規則重新出現 (例如 `robots.txt` 更新後)，系統會將其重新顯示為新的建議。
+Adobe Brand Visibility 使用雜湊技術來追蹤您 `robots.txt` 內容在不同版本中的運作情況。如果先前已解決的封鎖規則重新出現 (例如 `robots.txt` 更新後)，系統會將其重新顯示為新的建議。
 
 **如何判定熱門頁面？**
 

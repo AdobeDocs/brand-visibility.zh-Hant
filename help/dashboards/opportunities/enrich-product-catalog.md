@@ -1,6 +1,6 @@
 ---
 title: 產品目錄擴充
-description: 瞭解Adobe Brand Visibility如何識別具有一般或技術密集說明的產品，以及如何使用Adobe Commerce支援的AI產生的敘述增強功能來改善這些產品。
+description: 了解 Adobe Brand Visibility 如何識別說明內容過於籠統或技術資訊含量過大的產品，以及如何透過 Adobe Commerce 支援的 AI 生成敘事擴充內容來改善產品說明。
 feature: Opportunities
 autotag-review: '2026-07-15T17:49:49.047Z'
 TQID: 'https://experienceleague.adobe.com/icskl9CwYYRbnFNXWLflduAD9Eba1y4xtXTKaebh-hs'
@@ -16,9 +16,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1270
-ht-degree: 92%
+ht-degree: 100%
 
 ---
 
@@ -46,7 +46,7 @@ Adobe Commerce 目錄代理會讀取您的產品目錄資料，並分析每個�
 
 例如，名為&#x200B;*「Coffee Grinder X200」*&#x200B;的產品，其說明僅列出「18 段研磨設定、450W 馬達」等規格，系統可能進一步擴充解釋：「X200 能提供媲美咖啡廳等級的義式濃縮咖啡一致口感，歸功於其 18 段研磨系統搭配高扭力馬達，讓您在家中也能獲得穩定的沖煮效果」。 價格與庫存等屬性會刻意排除在擴充內容之外，目錄代理專注於能傳達產品價值的屬性，也就是說明產品是什麼、如何使用，以及為何對購物者重要的資訊。
 
-含有擴充建議項目的產品會出現在&#x200B;**「有建議項目的 URL」**&#x200B;表格中，並依擴充項目的影響排定優先順序。 對於每個已識別的產品，Adobe Brand Visibility提供：
+含有擴充建議項目的產品會出現在&#x200B;**「有建議項目的 URL」**&#x200B;表格中，並依擴充項目的影響排定優先順序。 對於每個已識別的產品，Adobe Brand Visibility 提供：
 
 - **目前名稱**：顯示在您 Adobe Commerce 目錄中的現有產品名稱。
 - **已更新名稱**：由 AI 生成、以價值為導向的產品名稱，可向 LLM 傳達與購物者相關的情境與意圖。
@@ -77,7 +77,7 @@ Adobe Commerce 目錄代理會讀取您的產品目錄資料，並分析每個�
 
 >[!NOTE]
 >
->目錄擴充功能需要Adobe Brand Visibility連結至Adobe Commerce。 如果您的Commerce執行個體尚未連線至Adobe Brand Visibility，系統會在套用擴充功能之前，將您導向連線設定。
+>目錄擴充功能需要將 Adobe Brand Visibility 連接到 Adobe Commerce。如果您的 Commerce 執行個體尚未連接至 Adobe Brand Visibility，系統會在套用擴充項目之前將您導向連線設定。
 
 ![套用擴充項目對話框](/help/dashboards/opportunities/assets/enrich-product-catalog-deploy.png)
 
@@ -99,7 +99,7 @@ LLM 並不是透過尋找重疊關鍵字的方式將產品對應至購物者查�
 
 **我可以在套用之前編輯 AI 生成的擴充項目嗎？**
 
-是。 每個建議都包含建議產品名稱和說明的可編輯預覽。 您可以在套用至目錄前，修改擴充項目使其符合品牌語調、更正任何不準確之處，或結合其他內容。
+是。每個建議都包含建議產品名稱和說明的可編輯預覽。 您可以在套用至目錄前，修改擴充項目使其符合品牌語調、更正任何不準確之處，或結合其他內容。
 
 **擴充項目是否會改變真人訪客在我店面看到的內容？**
 
@@ -111,4 +111,4 @@ LLM 並不是透過尋找重疊關鍵字的方式將產品對應至購物者查�
 
 **如果我對結果不滿意，可以復原擴充項目嗎？**
 
-是。 您可以隨時從「已修正建議」視圖復原已套用的擴充項目，還原成 Adobe Commerce 目錄中的原始產品名稱和說明。
+是。您可以隨時從「已修正建議」視圖復原已套用的擴充項目，還原成 Adobe Commerce 目錄中的原始產品名稱和說明。

@@ -1,6 +1,6 @@
 ---
 title: 檢索 API 金鑰
-description: 如何從Adobe Brand Visibility擷取生產及測試Edge最佳化API金鑰。
+description: 如何從 Adobe Brand Visibility 檢索生產及中繼 Edge Optimize API 金鑰。
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:12.505Z'
 TQID: 'https://experienceleague.adobe.com/X3vIzxrlaqJ5Mx3K8rOpX2QqgGyxT6p8qfdLzTWC1gQ'
@@ -17,21 +17,21 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 334
-ht-degree: 85%
+ht-degree: 100%
 
 ---
 
 
 # 檢索 API 金鑰
 
-在設定CDN之前，請先從Adobe Brand Visibility UI擷取Edge最佳化API金鑰。 處理即時流量必須使用&#x200B;**生產** API 金鑰。 或者，您也可以先檢索&#x200B;**中繼** API 金鑰以測試中繼主機名稱上的路由。
+在設定內容傳遞網路前，請從 Adobe Brand Visibility 使用者介面取得邊緣最佳化 API 金鑰。 處理即時流量必須使用&#x200B;**生產** API 金鑰。 或者，您也可以先檢索&#x200B;**中繼** API 金鑰以測試中繼主機名稱上的路由。
 
 ## 生產 API 金鑰
 
-1. 移至&#x200B;**品牌管理**，然後按一下&#x200B;**CDN**&#x200B;標籤。
+1. 前往「**品牌管理**」，然後按一下「**內容傳遞網路**」標籤。
 
    ![品牌管理 — 內容傳遞網路記錄轉送](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -50,7 +50,7 @@ ht-degree: 85%
    >[!NOTE]
    >對話框可能會顯示設定未完成。 在路由驗證完成之前，這屬於正常情況。您仍可複製 API 金鑰，讓您的 IT 或內容傳遞網路團隊完成設定。
 
-如果您需要協助完成上述步驟，請聯絡您的 Adobe 帳戶團隊或 `llmo-at-edge@adobe.com`。
+如果您需要協助完成上述步驟，請聯絡您的 Adobe 帳戶團隊或 `abv-at-edge@adobe.com`。
 
 ## 中繼 API 金鑰 (選用)
 
@@ -63,7 +63,7 @@ ht-degree: 85%
 
 **步驟**
 
-1. 移至&#x200B;**品牌管理**，然後按一下&#x200B;**CDN**&#x200B;標籤。
+1. 前往「**品牌管理**」，然後按一下「**內容傳遞網路**」標籤。
 2. 在&#x200B;**「將最佳化部署到 AI 代理」**&#x200B;下，選取&#x200B;**「新增中繼網域」** (或如果已設定中繼網域，則選取&#x200B;**「中繼網域」**)。
 3. 輸入包含 `https://` 的完整中繼 URL 並選取&#x200B;**「設定網域」**。
 4. 複製確認對話框中的&#x200B;**中繼** API 金鑰。
@@ -72,7 +72,7 @@ ht-degree: 85%
 
 使用中繼 API 金鑰在中繼環境中部署相同的路由規則。
 
-如果您需要協助，請聯絡 `llmo-at-edge@adobe.com`。
+如果您需要協助，請聯絡 `abv-at-edge@adobe.com`。
 
 ## 後續步驟
 

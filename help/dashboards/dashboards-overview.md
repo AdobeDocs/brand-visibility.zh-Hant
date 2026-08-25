@@ -1,6 +1,6 @@
 ---
 title: 儀表板概觀
-description: 本文說明Adobe Brand Visibility （前身為LLM Optimizer）中的每個控制面板。 按一下每個連結，以進一步瞭解其功能。
+description: 此文章介紹了 Adobe Brand Visibility (前身為 LLM Optimizer) 中的每個儀表板。按一下每個連結，了解更多關於其功能的資訊。
 feature: Onboarding
 autotag-review: '2026-07-15T17:49:14.691Z'
 TQID: 'https://experienceleague.adobe.com/tF7WvqcuYsu--kShNo215zbbVg1fFQg-TXLH-YHQw0c'
@@ -16,18 +16,18 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 715
-ht-degree: 78%
+ht-degree: 100%
 
 ---
 
 
 # 儀表板概觀
 
-歡迎瀏覽儀表板概觀。 Adobe Brand Visibility中的儀表板可協助行銷人員跨AI 搜尋平台追蹤品牌可見度和情緒、識別最佳化機會，以及實作規範性變更以改善引文和效能。
+歡迎瀏覽儀表板概觀。 Adobe Brand Visibility 中的儀表板可協助行銷人員追蹤不同 AI 搜尋平台中的品牌能見度和情緒、找出最佳化機會，以及實施指示性變更以改善引用來源和效能。
 
-主要檢視包括AI可見度、提示管理、品牌可見度、代理和引薦流量、URL檢測器、機會、品牌管理和Collaboration。
+主要視圖包括 AI 能見度、提示管理、品牌能見度、代理式和轉介流量、URL 檢查器、機會、品牌管理和協作。
 
 <!--
 CARDS
@@ -93,8 +93,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./ai-visibility.md" title="AI可見性儀表板" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-visibility-overview.png" alt="AI可見性儀表板"
+                    <a href="./ai-visibility.md" title="AI 能見度儀表板" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-visibility-overview.png" alt="AI 能見度儀表板"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -102,9 +102,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./ai-visibility.md" target="_blank" rel="referrer" title="AI可見性儀表板">AI可見性儀表板</a>
+                        <a href="./ai-visibility.md" target="_blank" rel="referrer" title="AI 能見度儀表板">AI 能見度儀表板</a>
                     </p>
-                    <p class="is-size-6">由Semrush提供支援的AI可見度，可為您提供立即基準，並讓您瞭解品牌的實際需求。</p>
+                    <p class="is-size-6">由 Semrush 支援的 AI 能見度，可為您提供立即基準，並讓您了解品牌的實際需求。</p>
                 </div>
                 <a href="./ai-visibility.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">了解更多</span>
@@ -127,7 +127,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./prompt-management.md" target="_blank" rel="referrer" title="提示管理儀表板">提示管理儀表板</a>
                     </p>
-                    <p class="is-size-6">「提示策略」儀表板會建議提示，而「提示庫」儀表板可讓您管理提示。</p>
+                    <p class="is-size-6">提示策略儀表板會建議提示，而提示庫儀表板可讓您管理提示。</p>
                 </div>
                 <a href="./prompt-management.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">了解更多</span>
@@ -139,8 +139,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./brand-visibility-overview.md" title="品牌可見度儀表板" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice16by9.png" alt="品牌可見度儀表板"
+                    <a href="./brand-visibility-overview.md" title="品牌能見度儀表板" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice16by9.png" alt="品牌能見度儀表板"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -148,7 +148,7 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" title="品牌可見度儀表板">品牌可見度儀表板</a>
+                        <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" title="品牌能見度儀表板">品牌能見度儀表板</a>
                     </p>
                     <p class="is-size-6">追蹤您的品牌在各個 LLM 搜尋平台上的顯示情況，包括情緒分析以及與其他品牌進行基準對照。</p>
                 </div>
@@ -196,7 +196,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./referral-traffic.md" target="_blank" rel="referrer" title="轉介流量儀表板">轉介流量儀表板</a>
                     </p>
-                    <p class="is-size-6">衡量源自 AI 生成引用的真人造訪次數，讓您了解實際的 AI 使用者參與度</p>
+                    <p class="is-size-6">測量源自 AI 生成引用的真人造訪次數，讓您了解實際的 AI 使用者參與度</p>
                 </div>
                 <a href="./referral-traffic.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">了解更多</span>
@@ -242,7 +242,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./opportunities-overview.md" target="_blank" rel="referrer" title="機會儀表板">機會儀表板</a>
                     </p>
-                    <p class="is-size-6">顯露並優先處理能夠改善各 AI 支援的搜尋平台上品牌能見度和引用效能的可操作洞察</p>
+                    <p class="is-size-6">顯露並優先處理能夠改善各 AI 驅動的搜尋平台上品牌能見度和引用效能的可操作洞察</p>
                 </div>
                 <a href="./opportunities-overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">了解更多</span>
@@ -265,7 +265,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./collaboration.md" target="_blank" rel="referrer" title="協作儀表板">協作儀表板</a>
                     </p>
-                    <p class="is-size-6">讓您可以邀請同事加入共用的工作環境，藉此實現跨部門的團隊合作</p>
+                    <p class="is-size-6">讓您可以邀請同事加入共用的工作環境，藉此實現跨部門的團隊合作。</p>
                 </div>
                 <a href="./collaboration.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">了解更多</span>
@@ -288,7 +288,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./customer-configuration.md" target="_blank" rel="referrer" title="品牌管理儀表板">品牌管理儀表板</a>
                     </p>
-                    <p class="is-size-6">可讓組織管理Adobe Brand Visibility中的品牌，並設定CDN和整合。</p>
+                    <p class="is-size-6">可讓組織管理 Adobe Brand Visibility 中的品牌，以及設定內容傳遞網路和整合。</p>
                 </div>
                 <a href="./customer-configuration.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">了解更多</span>

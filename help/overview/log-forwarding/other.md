@@ -1,6 +1,6 @@
 ---
 title: 記錄轉送 - 其他 (手動上傳)
-description: 瞭解在使用不受支援的CDN提供者時，如何手動將CDN記錄檔上傳至Adobe的S3儲存貯體，以便在Adobe Brand Visibility中進行一般流量資料收集。
+description: 了解在使用不受支援的內容傳遞網路提供者時，如何手動將內容傳遞網路記錄上傳至 Adobe 的 S3 貯體，以便在 Adobe Brand Visibility 中收集代理式流量資料。
 feature: Agentic Traffic
 autotag-review: '2026-07-15T18:08:55.588Z'
 TQID: 'https://experienceleague.adobe.com/tuB95AJnFbB4O0o2BYHiRP-W0RTxzMeMLNg-5OjF-8s'
@@ -21,16 +21,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 674
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
 
 # 記錄轉送：其他 (手動上傳) {#log-forwarding-other}
 
-**其他BYOCDN**&#x200B;布建方法是一個全包選項，適用於想在下列情況下將CDN記錄提供給Adobe Brand Visibility的客戶：
+**其他 BYOCDN** 佈建方法是一個涵蓋所有情況的選項，適用於要在下列情況下將內容傳遞網路記錄提供給 Adobe Brand Visibility 的客戶：
 
 - 建議使用&#x200B;**手動上傳**：例如，營運團隊會匯出記錄並定期上傳。
 - 使用&#x200B;**臨時自動化流程**：一次性指令碼、排程匯出、無伺服器工作。
@@ -38,13 +38,13 @@ ht-degree: 89%
 
 此方法會模擬「持續轉送」模型：產生記錄並上傳至預期的 S3 位置，並且最終由攝取管道自動處理。
 
-## 步驟1：在Adobe Brand Visibility中加入 {#step-1}
+## 步驟 1：在 Adobe Brand Visibility 中上線 {#step-1}
 
-在[Adobe Brand Visibility](https://abv.adobe.com/)：
+在 [Adobe Brand Visibility](https://abv.adobe.com/) 上：
 
-1. 移至&#x200B;**品牌管理**。
+1. 前往&#x200B;**品牌管理**。
 
-1. 按一下&#x200B;**CDN**&#x200B;標籤。
+1. 按一下「**內容傳遞網路**」標籤。
 
    ![品牌管理 — 內容傳遞網路記錄轉送](/help/assets/brand-centric-experience/brands-management-cdn.png)
 

@@ -1,20 +1,20 @@
 ---
-title: 隱藏測試v2標籤
-description: UGP-15919的隱藏測試
+title: 隱藏測試 v2 標記
+description: UGP-15919 的隱藏測試
 solution: Target
 usetq: true
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
 source-git-commit: dc9eadc156a3ae44ebba2680fbeb5bb8846524c6
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 21
-ht-degree: 0%
+ht-degree: 100%
 
 ---
 
-# 隱藏測試v2標籤
+# 隱藏測試 v2 標記
 
-在本文中，我們使用下列中繼資料：
+在本文中，我們會使用下列後設資料：
 
 ```
 solution: Target

@@ -21,28 +21,28 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 381
-ht-degree: 82%
+ht-degree: 100%
 
 ---
 
 
 # 記錄轉寄：CloudFront (AWS CLI) {#log-forwarding-cloudfront-cli}
 
-本頁面詳細說明如何將內容傳遞網路記錄從 CloudFront 轉寄至 Adobe 的 S3 貯體，藉以彙集代理式流量資料。 您將使用Adobe Brand Visibility CDN設定頁面加入Adobe Brand Visibility。 上線流程完成後，請按照此頁面提供的步驟，使用[步驟 2](#step-2-cli) 的 [AWS 命令列介面](https://aws.amazon.com/cli/)設定記錄轉寄。
+本頁面詳細說明如何將內容傳遞網路記錄從 CloudFront 轉寄至 Adobe 的 S3 貯體，藉以彙集代理式流量資料。 您將使用 Adobe Brand Visibility 內容傳遞網路設定頁面上線 Adobe Brand Visibility。上線流程完成後，請按照此頁面提供的步驟，使用[步驟 2](#step-2-cli) 的 [AWS 命令列介面](https://aws.amazon.com/cli/)設定記錄轉送。
 
 >[!NOTE]
 >
 > 本指南將說明如何使用 [AWS 命令列介面](https://aws.amazon.com/cli/)設定記錄轉寄。 如果您想要使用 **CloudFront 使用者介面**&#x200B;設定記錄轉寄，請參閱[記錄轉寄：CloudFront](/help/overview/log-forwarding/cloudfront.md)。
 
-## 步驟1：在Adobe Brand Visibility中加入 {#step-1}
+## 步驟 1：在 Adobe Brand Visibility 中上線 {#step-1}
 
-在Adobe Brand Visibility頁面[https://abv.adobe.com/](https://abv.adobe.com/)上：
+在 Adobe Brand Visibility 頁面 [https://abv.adobe.com/](https://abv.adobe.com/) 上：
 
-1. 移至&#x200B;**品牌管理**。
+1. 前往&#x200B;**品牌管理**。
 
-1. 按一下&#x200B;**CDN**&#x200B;標籤。
+1. 按一下「**內容傳遞網路**」標籤。
 
    ![品牌管理 — 內容傳遞網路記錄轉送](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -156,4 +156,4 @@ aws logs create-delivery \
   --record-fields 'date' 'time' 'x-edge-location' 'cs-method' 'cs(Host)' 'cs-uri-stem' 'sc-status' 'cs(Referer)' 'cs(User-Agent)' 'time-to-first-byte' 'sc-content-type' 'x-host-header'
 ```
 
-&lt;！ — 如果檔案或產品值變更，將`--record-fields`和`--s3-delivery-configuration`與Adobe Brand Visibility CDN設定頁面上顯示的欄位清單和路徑尾碼對齊。—>
+&lt;!--若文件或產品值有所變更，請將 `--record-fields` 和 `--s3-delivery-configuration` 對應至您 Adobe Brand Visibility 內容傳遞網路設定頁面中顯示的欄位清單與路徑後綴。-->

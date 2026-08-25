@@ -1,6 +1,6 @@
 ---
 title: 新增相關常見問題集
-description: 瞭解Adobe Brand Visibility如何識別缺少AI代理程式結構化常見問答內容的高流量頁面，以及如何在Edge使用「最佳化」檢閱和部署AI產生的常見問答。
+description: 了解 Adobe Brand Visibility 如何識別缺少 AI 代理所需結構化常見問題集內容的高流量頁面，以及如何透過邊緣最佳化審閱與部署 AI 生成的常見問題集。
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:24.291Z'
 TQID: 'https://experienceleague.adobe.com/ObmJKEvR9-ovzugCtAsRkcUBemcsMw6cNwizkuKYPcc'
@@ -17,9 +17,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 746
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
@@ -38,11 +38,11 @@ ht-degree: 89%
 - 在 AI 代理擷取的 HTML 中加入常見問題集內容，以擴充頁面資訊。
 - 在內容傳遞網路層運作 (無需變更 CMS)。
 - 僅針對 AI 運作，不會影響真人訪客或搜尋引擎最佳化機器人。
-- 幾分鐘即可部署，而且可從Adobe Brand Visibility介面&#x200B;**完全還原**。
+- 只需幾分鐘即完成部署，且可透過 Adobe Brand Visibility 介面&#x200B;**完全還原**。
 
 ## 運作方式
 
-Adobe Brand Visibility會根據您品牌的提示集，識別缺少問答內容或內容較少的高流量頁面。 受影響的 URL 會出現在&#x200B;**「目前建議」**&#x200B;分頁標籤的&#x200B;**「有建議項目的 URL」**&#x200B;表格中，而您可以顯示資料列來檢視各個建議。
+Adobe Brand Visibility 會根據您品牌的提示集，識別缺少常見問題集內容或內容不足的高流量頁面。受影響的 URL 會出現在&#x200B;**「目前建議」**&#x200B;分頁標籤的&#x200B;**「有建議項目的 URL」**&#x200B;表格中，而您可以顯示資料列來檢視各個建議。
 
 ![目前建議上的有建議項目的 URL，已顯示的資料列包含常見問題集提示與 AI 生成回答](/help/dashboards/opportunities/assets/add-relevant-faqs-expand.png)
 
@@ -50,7 +50,7 @@ Adobe Brand Visibility會根據您品牌的提示集，識別缺少問答內容�
 
 - **顯示資料列**&#x200B;以檢視該頁面的建議常見問題集內容。
 - **預覽**&#x200B;代理式流量變更前後的比較。
-- 如果您在Adobe Brand Visibility外部處理商機，請&#x200B;**標示為已修正**。
+- 如果您在 Adobe Brand Visibility 之外處理了該機會，請&#x200B;**標記為已解決**。
 - **忽略**&#x200B;不相關的建議。
 
 每個顯示的項目都會列出與頁面相關的常見問題集&#x200B;**提示**、**AI 生成的**&#x200B;建議回答、簡述&#x200B;**理由**&#x200B;和&#x200B;**資料來源**。 此表格也會顯示每個 URL 的常見問題建議數量，並有&#x200B;**「代理式流量 (4 週)」**&#x200B;協助您排定優先順序。

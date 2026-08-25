@@ -1,6 +1,6 @@
 ---
 title: 記錄轉送 - Imperva
-description: 瞭解如何將CDN記錄檔從Imperva轉送至Adobe的S3儲存貯體，以便在Adobe Brand Visibility中收集代理流量資料。
+description: 了解如何將內容傳遞網路記錄從 Imperva 轉送至 Adobe 的 S3 貯體，以便在 Adobe Brand Visibility 中收集代理式流量資料。
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:57:30.264Z'
 TQID: 'https://experienceleague.adobe.com/l-DYz7pXzFDqZn1rnZWUOG9PpRqosq00LmGrlsOMqNk'
@@ -21,24 +21,24 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 360
-ht-degree: 72%
+ht-degree: 100%
 
 ---
 
 
 # 記錄轉送：Imperva {#log-forwarding-imperva}
 
-本指南說明如何將內容傳遞網路記錄從 Imperva 轉送至 Adobe 的 S3 貯體，以收集代理式流量資料。 您將使用Adobe Brand Visibility CDN設定頁面加入Adobe Brand Visibility。 上線流程完成後，請依照本頁面提供的步驟，從 Imperva 網頁控制台設定記錄轉送。
+本指南說明如何將內容傳遞網路記錄從 Imperva 轉送至 Adobe 的 S3 貯體，以收集代理式流量資料。 您將使用 Adobe Brand Visibility 內容傳遞網路設定頁面上線 Adobe Brand Visibility。上線流程完成後，請依照本頁面提供的步驟，從 Imperva 網頁控制台設定記錄轉送。
 
-## 步驟1：在Adobe Brand Visibility中加入 {#step-1}
+## 步驟 1：在 Adobe Brand Visibility 中上線 {#step-1}
 
-在Adobe Brand Visibility頁面[https://abv.adobe.com/](https://abv.adobe.com/)上：
+在 Adobe Brand Visibility 頁面 [https://abv.adobe.com/](https://abv.adobe.com/) 上：
 
-1. 移至&#x200B;**品牌管理**。
+1. 前往&#x200B;**品牌管理**。
 
-1. 按一下&#x200B;**CDN**&#x200B;標籤。
+1. 按一下「**內容傳遞網路**」標籤。
 
    ![品牌管理 — 內容傳遞網路記錄轉送](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -70,7 +70,7 @@ ht-degree: 72%
    | 欄位 | 說明 | 注意 |
    |---|---|---|
    | **連線名稱** | 連線的說明性名稱 (例如生產 S3 記錄)。 您可將預設名稱重新命名。 | |
-   | **路徑** | 將要儲存記錄檔案的資料夾之位置。 使用 `<Amazon S3 bucket name>/<log folder>` 格式。 例如：`MyBucket/MyImpervaLogFolder`。 | `Amazon S3 bucket name`是來自Adobe Brand Visibility設定頁面的&#x200B;**貯體名稱**。 ![儲存貯體名稱](/help/overview/assets/log-forwarding/imperva/imperva-bucket-name.png)記錄檔資料夾是來自Adobe Brand Visibility設定頁面的&#x200B;**路徑**。 ![路徑](/help/overview/assets/log-forwarding/imperva/imperva-path.png) |
+   | **路徑** | 將要儲存記錄檔案的資料夾之位置。 使用 `<Amazon S3 bucket name>/<log folder>` 格式。 例如：`MyBucket/MyImpervaLogFolder`。 | `Amazon S3 bucket name` 是 Adobe Brand Visibility 設定頁面中的「**貯體名稱**」。![貯體名稱](/help/overview/assets/log-forwarding/imperva/imperva-bucket-name.png)記錄資料夾是來自 Adobe Brand Visibility 設定頁面的&#x200B;**路徑**。![路徑](/help/overview/assets/log-forwarding/imperva/imperva-path.png) |
 
 5. 按一下「**測試連線**」。 Imperva 會執行完整測試，過程中會將一個測試檔案 (不含真實資料) 傳送到指定的資料夾，然後在轉移完成時移除。
 
@@ -79,7 +79,7 @@ ht-degree: 72%
 
 6. 按一下「**儲存**」以儲存設定。
 
-7. 設定記錄選項 (記錄類型、記錄層級、格式、壓縮) 和「**記錄層級**」。 您可以從Adobe Brand Visibility設定頁面取得值。
+7. 設定記錄選項 (記錄類型、記錄層級、格式、壓縮) 和「**記錄層級**」。 您可以從 Adobe Brand Visibility 設定頁面取得這些值。
 
    | 欄位 | 注意 |
    |---|---|

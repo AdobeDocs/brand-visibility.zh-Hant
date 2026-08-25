@@ -1,6 +1,6 @@
 ---
 title: 記錄轉送 - Akamai
-description: 瞭解如何將CDN記錄檔從Akamai轉送至Adobe的S3貯體，以便在Adobe Brand Visibility中收集代理流量資料。
+description: 了解如何將內容傳遞網路記錄從 Akamai 轉送至 Adobe 的 S3 貯體，以便在 Adobe Brand Visibility 中收集代理式流量資料。
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:40:31.728Z'
 TQID: 'https://experienceleague.adobe.com/I-FHVzjiUvTwncGnfR2aAV2lOgtyltvac8aRN5LEQoE'
@@ -19,24 +19,24 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 624
-ht-degree: 71%
+ht-degree: 100%
 
 ---
 
 
 # 記錄轉送：Akamai {#log-forwarding-akamai}
 
-本頁面說明如何將內容傳遞網路記錄從 Akamai 轉送至 Adobe 的 S3 貯體，以收集代理式流量資料。 您將使用Adobe Brand Visibility CDN設定頁面加入Adobe Brand Visibility。 上線流程完成後，請依照本頁面提供的步驟，在 Akamai 控制面板中設定記錄轉送。
+本頁面說明如何將內容傳遞網路記錄從 Akamai 轉送至 Adobe 的 S3 貯體，以收集代理式流量資料。 您將使用 Adobe Brand Visibility 內容傳遞網路設定頁面上線 Adobe Brand Visibility。上線流程完成後，請依照本頁面提供的步驟，在 Akamai 控制面板中設定記錄轉送。
 
-## 步驟1：在Adobe Brand Visibility中加入 {#step-1}
+## 步驟 1：在 Adobe Brand Visibility 中上線 {#step-1}
 
-在Adobe Brand Visibility頁面[https://abv.adobe.com/](https://abv.adobe.com/)上：
+在 Adobe Brand Visibility 頁面 [https://abv.adobe.com/](https://abv.adobe.com/) 上：
 
-1. 移至&#x200B;**品牌管理**。
+1. 前往&#x200B;**品牌管理**。
 
-1. 按一下&#x200B;**CDN**&#x200B;標籤。
+1. 按一下「**內容傳遞網路**」標籤。
 
    ![品牌管理 — 內容傳遞網路記錄轉送](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -62,9 +62,9 @@ ht-degree: 71%
 
 ## 步驟 3：選擇資料參數 {#step-3}
 
-建立串流後，在 Akamai 控制面板上，按一下「**下一步**」以繼續前往「**資料集**」標籤。 依照官方 Akamai 文件中的步驟，選擇[資料參數](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters)。 將需要Adobe Brand Visibility設定的下列欄位：
+建立串流後，在 Akamai 控制面板上，按一下「**下一步**」以繼續前往「**資料集**」標籤。 依照官方 Akamai 文件中的步驟，選擇[資料參數](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters)。需要填寫 Adobe Brand Visibility 設定中的以下欄位：
 
-![Adobe Brand Visibility設定欄位](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
+![Adobe Brand Visibility 設定欄位](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
 
 對應關係應如下所示：
 
@@ -109,19 +109,19 @@ Akamai 資料集欄位 (包括 ID) 如下所示：
 
 1. 在「**目標**」中，選取「**S3**」。
 2. 在「**名稱**」中，為目標輸入人類容易辨讀的描述。
-3. 在&#x200B;**Bucket**&#x200B;中，從Adobe Brand Visibility設定頁面複製&#x200B;**Bucket名稱**。
+3. 在「**貯體**」中，複製 Adobe Brand Visibility 設定頁面中的「**貯體名稱**」。
 
    ![貯體名稱](/help/overview/assets/log-forwarding/common/bucket-name.png)
 
-4. 在&#x200B;**資料夾路徑**&#x200B;中，從Adobe Brand Visibility設定頁面複製&#x200B;**路徑**。
+4. 在「**資料夾路徑**」中，從 Adobe Brand Visibility 設定頁面複製&#x200B;**路徑**。
 
    ![路徑設定](/help/overview/assets/log-forwarding/akamai/akamai-path-config.png)
 
-5. 在&#x200B;**地區**&#x200B;中，從Adobe Brand Visibility設定頁面複製&#x200B;**地區**。
+5. 在「**區域**」中，從 Adobe Brand Visibility 設定頁面複製&#x200B;**區域**。
 
    <!--![Region](/help/overview/assets/log-forwarding/common/region.png)-->
 
-6. 在&#x200B;**存取金鑰識別碼**&#x200B;和&#x200B;**機密存取金鑰**&#x200B;中，從Adobe Brand Visibility設定頁面複製這兩個值。
+6. 在「**存取金鑰 ID**」和「**祕密存取金鑰**」中，複製 Adobe Brand Visibility 設定頁面中的這兩個值。
 
    ![存取金鑰](/help/overview/assets/log-forwarding/common/access-keys.png)
 
@@ -129,15 +129,15 @@ Akamai 資料集欄位 (包括 ID) 如下所示：
 
 8. 在「**傳遞選項**」選單中，編輯「**檔案名稱**」欄位，如下所示：
 
-   a. 變更&#x200B;**前置詞**。 從Adobe Brand Visibility設定頁面複製&#x200B;**記錄檔首碼**&#x200B;下的值：
+   a. 變更&#x200B;**前置詞**。 在 Adobe Brand Visibility 設定頁面，複製「**記錄檔案前置詞**」下的值：
 
    ```
    {%Y}-{%m}-{%d}T{%H}:{%M}:{%S}.000
    ```
 
-   b. 變更&#x200B;**後綴**。 從&#x200B;**記錄檔尾碼**&#x200B;下的Adobe Brand Visibility設定頁面複製值。
+   b. 變更&#x200B;**後綴**。 在 Adobe Brand Visibility 設定頁面，複製「**記錄檔案後綴**」下的值。
 
-9. 變更&#x200B;**推播頻率**。 從&#x200B;**記錄間隔**&#x200B;下的Adobe Brand Visibility設定頁面複製值。
+9. 變更&#x200B;**推播頻率**。在 Adobe Brand Visibility 設定頁面，複製「**記錄間隔**」下的值。
 
    ![記錄間隔](/help/overview/assets/log-forwarding/akamai/akamai-log-interval.png)
 

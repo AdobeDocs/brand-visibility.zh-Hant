@@ -27,9 +27,9 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1488
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
@@ -62,16 +62,16 @@ ht-degree: 89%
 若要使用產業提示資料庫：
 
 1. 前往「**提示資料庫**」儀表板。
-1. 選取&#x200B;**下載提示程式庫**&#x200B;從Adobe Brand Visibility下載程式庫檔案。
+1. 選取「**下載提示資料庫**」，即可從 Adobe Brand Visibility 下載資料庫檔案。
 1. 審閱相關分頁標籤上針對您的品牌所屬產業而建議的&#x200B;**主題**&#x200B;和&#x200B;**提示**，並選擇相關性最高的選項。
 1. 審閱「**客戶歷程階段」欄**，以檢視整個客戶生命週期的提示選項 (例如從探索到轉換再到保留)。 早期階段或是漏斗頂端的提示均是高優先順序，但也要考慮後面階段要提高保留率、提供客戶支援等選項。
-1. 視需要修改主題或提示，以便在上傳主題和提示至Adobe Brand Visibility之前以最佳方式支援您的目的和目標（例如，新增您的品牌/產品名稱、新增品牌專用術語）。 可手動或使用提供的&#x200B;*.csv*&#x200B;範本透過大量上傳將提示新增至Adobe Brand Visibility。
+1. 將主題和提示上傳至 Adobe Brand Visibility 之前，視需要修改主題或提示，以有效支援目的和目標 (例如新增您的品牌/產品名稱、新增品牌專用術語)。可用手動方式或利用所提供的 *.csv* 範本透過大量上傳功能，將提示新增至 Adobe Brand Visibility。
 
 <!--![Industry prompt library download](/help/assets/best-practices/download-prompts.png) - add screenshot to steps-->
 
 >[!TIP]
 >
-> 使用初始設定期間Adobe Brand Visibility建議的網域特定提示和產業提示程式庫的組合，來組織您的提示策略。
+> 使用初始設定期間 Adobe Brand Visibility 建議的網域特定提示結合產業提示資料庫，以策劃您的提示策略。
 
 ### 提示資料庫研究基礎
 
@@ -121,7 +121,7 @@ LLM 工具中客戶在 AI 搜尋和提示行為方面的趨勢：
 
 <!--How do you pick a region? Or is that handled differently?-->
 
-![在Adobe Brand Visibility中新增類別](/help/assets/best-practices/create-category1.png)
+![在 Adobe Brand Visibility 中新增類別](/help/assets/best-practices/create-category1.png)
 
 >[!IMPORTANT]
 >
@@ -158,7 +158,7 @@ LLM 工具中客戶在 AI 搜尋和提示行為方面的趨勢：
 * 支援聯絡名單
 * 企業/新聞 (如果您真的需要這個)
 
-![在Adobe Brand Visibility中新增主題](/help/assets/best-practices/add-new-topic1.png)
+![在 Adobe Brand Visibility 中新增主題](/help/assets/best-practices/add-new-topic1.png)
 
 建立清單時，請考量下列事項：
 
@@ -193,14 +193,14 @@ LLM 工具中客戶在 AI 搜尋和提示行為方面的趨勢：
 
 >[!TIP]
 >
->* 您可以使用如Adobe Brand Visibility和Google Search Console等工具，搭配規則運算式篩選器，識別常見的問題結構（例如「如何」、「什麼」、「何時」、「何處」），並找出提示人們使用哪些內容來造訪您的網站。
+>* 您可以使用如 Adobe Brand Visibility 和 Google Search Console 等工具，搭配規則運算式篩選器，識別出常見的問題結構 (例如「如何」、「什麼」、「何時」、「何處」)，並找出人們透過哪些提示造訪您的網站。
 >* 若要了解哪些提示與您的網站或品牌相關，您可以利用站內的搜尋資料、搜尋引擎結果頁面中的常見問題集，或是直接向 LLM 聊天機器人詢問客戶可能對您的品牌提出哪些疑問。
 
 ## 追蹤其他品牌的最佳做法
 
 追蹤其他品牌可讓您針對企業重視的提示和主題，監視其在 LLM 回答中的能見度和提及次數。
 
-[!UICONTROL **其他要追蹤的品牌**]&#x200B;可在&#x200B;**品牌管理** > **市場追蹤**&#x200B;中取得，並可讓您新增其他品牌 (包括競爭者)，以追蹤其在特定提示和主題的可見度。
+[!UICONTROL **其他要追蹤的品牌**]&#x200B;可在&#x200B;**品牌管理** > **市場追蹤**&#x200B;中取得，並可讓您新增其他品牌 (包括競爭者)，以追蹤其在特定提示和主題的能見度。
 
 透過追蹤其他品牌，您可以了解在不同區域和類別中其他品牌與您的品牌一起被提及的頻率，並比較您和他們的能見度。
 
@@ -212,5 +212,5 @@ LLM 工具中客戶在 AI 搜尋和提示行為方面的趨勢：
 
 * [品牌管理](/help/dashboards/customer-configuration.md)可讓您設定分類，以及追蹤其他品牌。
 * [提示資料庫](/help/dashboards/customer-configuration.md)可讓您設定主題和提示。
-* [Adobe Brand Visibility最佳實務](/help/tutorials/best-practices.md)說明LLM最佳化的最佳實務
+* [Adobe Brand Visibility 最佳做法](/help/tutorials/best-practices.md)介紹了 LLM 最佳化的最佳做法
 

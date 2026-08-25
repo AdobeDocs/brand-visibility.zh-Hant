@@ -1,6 +1,6 @@
 ---
 title: 記錄轉送 - CloudFront
-description: 瞭解如何將CDN記錄檔從CloudFront轉送至Adobe的S3貯體，以便在Adobe Brand Visibility中收集代理流量資料。
+description: 了解如何將內容傳遞網路記錄從 CloudFront 轉送至 Adobe 的 S3 貯體，以便在 Adobe Brand Visibility 中收集代理式流量資料。
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:47:22.372Z'
 TQID: 'https://experienceleague.adobe.com/0aPeInYmcNRZLHUdABG2cEpT-dXb6GhEMoNUqMLMusY'
@@ -20,24 +20,24 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 473
-ht-degree: 67%
+ht-degree: 100%
 
 ---
 
 
 # 記錄轉送：CloudFront {#log-forwarding-cloudfront}
 
-本頁面說明如何將內容傳遞網路記錄從 CloudFront 轉送至 Adobe 的 S3 貯體，以收集代理式流量資料。 您將使用Adobe Brand Visibility CDN設定頁面加入Adobe Brand Visibility。 完成上線流程後，請依照本頁面提供的步驟，在 CloudFront 儀表板控制台中設定記錄轉送。
+本頁面說明如何將內容傳遞網路記錄從 CloudFront 轉送至 Adobe 的 S3 貯體，以收集代理式流量資料。 您將使用 Adobe Brand Visibility 內容傳遞網路設定頁面上線 Adobe Brand Visibility。完成上線流程後，請依照本頁面提供的步驟，在 CloudFront 儀表板控制台中設定記錄轉送。
 
-## 步驟1：在Adobe Brand Visibility中加入 {#step-1}
+## 步驟 1：在 Adobe Brand Visibility 中上線 {#step-1}
 
-在Adobe Brand Visibility頁面[https://abv.adobe.com/](https://abv.adobe.com/)上：
+在 Adobe Brand Visibility 頁面 [https://abv.adobe.com/](https://abv.adobe.com/) 上：
 
-1. 移至&#x200B;**品牌管理**。
+1. 前往&#x200B;**品牌管理**。
 
-1. 按一下&#x200B;**CDN**&#x200B;標籤。
+1. 按一下「**內容傳遞網路**」標籤。
 
    ![品牌管理 — 內容傳遞網路記錄轉送](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -71,17 +71,17 @@ ht-degree: 67%
 
 1. 選擇「**新增**」，然後選取要接收記錄的服務，在此案例中為 **Amazon S3**。
 
-1. 針對「**目標**」，請選取或建立資源。 輸入&#x200B;**儲存貯體名稱**，您可以從Adobe Brand Visibility CDN設定頁面複製值。
+1. 針對「**目標**」，請選取或建立資源。 輸入&#x200B;**貯體名稱**，您可以從 Adobe Brand Visibility 內容傳遞網路設定頁面複製其值。
 
    ![CloudFront 貯體名稱](/help/overview/assets/log-forwarding/cloudfront/cloudfront-bucket-name.png)
 
 1. 設定&#x200B;**其他設定**：
 
-   - **選取欄位**：選擇記錄檔案欄位。 請參閱Adobe Brand Visibility CDN設定頁面上的必要欄位。
+   - **選取欄位**：選擇記錄檔案欄位。 查看 Adobe Brand Visibility 內容傳遞網路設定頁面上的必填欄位。
 
      ![CloudFront 欄位選取](/help/overview/assets/log-forwarding/cloudfront/cloudfront-field-selection.png)
 
-   - **分割** — 從Adobe Brand Visibility設定頁面複製&#x200B;**路徑尾碼**。
+   - **分割** —從 Adobe Brand Visibility 設定頁面複製&#x200B;**路徑後綴**。
 
      ![CloudFront 分割](/help/overview/assets/log-forwarding/cloudfront/cloudfront-partitioning.png)
 
@@ -95,13 +95,13 @@ ht-degree: 67%
 
 ## 啟用跨帳戶傳遞的標準記錄 {#cross-account}
 
-**來源帳戶** （具有CloudFront分配）傳送存取記錄至&#x200B;**目的地帳戶** （Adobe Brand Visibility CDN設定頁面中顯示的S3貯體）。 兩個帳戶都必須有正確的權限。
+**來源帳戶** (具有 CloudFront 分發) 傳送存取記錄至&#x200B;**目標帳戶** (Adobe Brand Visibility 內容傳遞網路設定頁面中顯示的 S3 貯體)。兩個帳戶都必須有正確的權限。
 
 例如：來源帳戶 `111111111111` 將記錄傳送到目標帳戶 `222222222222` 中的 S3 貯體。 您可以使用 [AWS 命令列介面](https://aws.amazon.com/cli/)。
 
 >[!NOTE]
 >
->在下列命令中，從Adobe Brand Visibility設定頁面將傳遞目的地ARN值(`arn:aws:logs:us-east-1:222222222222:delivery-destination:cloudfront-delivery-destination`)取代為&#x200B;**傳遞目的地ARN**&#x200B;的值。
+>在下列命令中，將傳遞目標 ARN 的值 (`arn:aws:logs:us-east-1:222222222222:delivery-destination:cloudfront-delivery-destination`) 替換為 Adobe Brand Visibility 設定頁面中的「**傳遞目標 ARN**」的值。
 
 ![傳遞目標 ARN](/help/overview/assets/log-forwarding/cloudfront/cloudfront-delivery-destination-arn.png)
 

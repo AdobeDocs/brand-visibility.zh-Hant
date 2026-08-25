@@ -1,6 +1,6 @@
 ---
 title: 新增目錄
-description: 瞭解Adobe Brand Visibility如何識別AI代理程式缺乏明確導覽結構的高流量頁面，以及如何使用Edge最佳化檢閱和部署目錄。
+description: 了解 Adobe Brand Visibility 如何識別缺乏明確導覽結構，因此不利 AI 代理理解的高流量頁面，以及如何透過邊緣最佳化審閱及部署目錄。
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:42.882Z'
 TQID: 'https://experienceleague.adobe.com/x-7FiZKCLMmEfm1x2lQNtfOd4su1MyGLrcAtLnjpaqw'
@@ -17,9 +17,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 626
-ht-degree: 87%
+ht-degree: 100%
 
 ---
 
@@ -38,11 +38,11 @@ ht-degree: 87%
 - 在頁面中新增目錄。
 - 在內容傳遞網路層運作 (無需變更 CMS)。
 - 僅針對 AI 運作，不會影響真人訪客或搜尋引擎最佳化機器人。
-- 幾分鐘即可部署，而且可從Adobe Brand Visibility介面&#x200B;**完全還原**。
+- 只需幾分鐘即完成部署，且可透過 Adobe Brand Visibility 介面&#x200B;**完全還原**。
 
 ## 運作方式
 
-Adobe Brand Visibility會識別&#x200B;**目錄**&#x200B;可改善AI代理程式導覽標題和區段的高流量頁面。 對於每個頁面，建議皆以頁面上的既有標題為基礎，以便目錄能反映頁面結構。
+Adobe Brand Visibility 會識別可透過&#x200B;**目錄**&#x200B;改善 AI 代理導覽標題和區段之能力的高流量頁面。對於每個頁面，建議皆以頁面上的既有標題為基礎，以便目錄能反映頁面結構。
 
 受影響的 URL 會顯示在&#x200B;**「目前建議」**&#x200B;標籤的&#x200B;**「有建議項目的 URL」**&#x200B;表格中。
 
@@ -50,7 +50,7 @@ Adobe Brand Visibility會識別&#x200B;**目錄**&#x200B;可改善AI代理程式
 
 - **顯示資料列**&#x200B;以檢查建議的目錄 (從頁面上的標題剖析而來，並以錨點連結項目的形式呈現)。
 - **預覽**&#x200B;變更前後的比較。
-- 如果您在Adobe Brand Visibility外部處理商機，請&#x200B;**標示為已修正**。
+- 如果您在 Adobe Brand Visibility 之外處理了該機會，請&#x200B;**標記為已解決**。
 - **忽略**&#x200B;不相關的建議。
 
 建議項目分為&#x200B;**「目前建議」**、**「已修正建議」**&#x200B;和&#x200B;**「已忽略建議」**，這與邊緣最佳化提供的其他機會一致。
