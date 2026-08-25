@@ -25,7 +25,7 @@ ht-degree: 100%
 
 了解 LLM Optimizer 如何演進為 Adobe Brand Visibility，現在於單一工作流程中結合 Adobe 的最佳化功能與 Semrush 的市場情報。 客戶現在可以順暢地從了解其在 AI 可見度方面的落差，藉此排定商機的優先順序，以及部署能改善品牌可見度的最佳化內容。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496515/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3496524/?captions=chi_hant&learn=on){transcript=true}
 
 ## 常見問題
 
