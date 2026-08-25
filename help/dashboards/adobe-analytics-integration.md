@@ -109,7 +109,7 @@ AI 能見度只是其中一個環節。 若要了解您的最佳化努力是否�
 
 此影片介紹&#x200B;**業務影響**&#x200B;視圖，其結合 Adobe Brand Visibility 與 Adobe Analytics 來說明 AI 轉介的流量如何轉化為參與度、轉換率和收入，協助您測量 AI 存在感的真正價值。
 
->[!VIDEO](https://video.tv.adobe.com/v/3492503/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492514/?captions=chi_hant&learn=on){transcript=true}
 
 ## 運作方式 {#how-it-works}
 
