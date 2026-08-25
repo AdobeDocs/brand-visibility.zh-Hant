@@ -4,24 +4,15 @@ description: 瞭解如何在Adobe Brand Visibility中為Edge最佳化設定Akama
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
 workflow-type: tm+mt
-source-wordcount: 1170
-ht-degree: 66%
+source-wordcount: 1218
+ht-degree: 65%
 
 ---
 
@@ -74,11 +65,11 @@ ht-degree: 66%
 4. 貼上EdgeGrid認證檔案，或分別輸入使用者端密碼、API主機、存取權杖和使用者端權杖，然後連線。
 5. 選取Akamai屬性，檢閱提議的變更，然後依照引導式步驟進行部署。 啟用新屬性版本前請先取得核准。
 
-從Adobe Brand Visibility![&#128279;](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)在Akamai中部署路由
+從Adobe Brand Visibility](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)在Akamai中部署路由![
 
 >[!NOTE]
 >
->引導式設定可作為合格帳戶的搶先存取功能使用。 如需入門協助，請連絡您的Adobe客戶團隊或傳送電子郵件至[llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)。
+>引導式設定可作為合格帳戶的搶先存取功能使用。 如需入門協助，請連絡您的Adobe客戶團隊或傳送電子郵件至[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
 
 ## 選項 2：手動設定
 
@@ -165,44 +156,64 @@ ht-degree: 66%
 
 ### &#x200B;9. 網站容錯移轉
 
-網站容錯移轉設定包含兩個部分：主要邊緣最佳化路由規則內的容錯移轉行為，以及當發生遞補時新增回應標頭的同級規則。
+網站容錯移轉設定包含兩個部分：容錯移轉行為 (於主要的邊緣最佳化路由規則內設定)，和個別的容錯移轉測試標頭規則。
 
-#### 9a. 設定網站容錯移轉行為
+#### 9a. 站台容錯移轉行為（在主要邊緣最佳化路由規則內）
 
 在主要邊緣最佳化路由規則中，建立一個名為「**網站容錯移轉行為**」的子規則。 將其設定為「**符合任何**」並新增這些條件：
 
 * **回應狀態代碼**&#x200B;在 `400` 到 `599` 的範圍內。
 * **來源逾時**&#x200B;為 `Yes`。
 
+將「站台容錯移轉」行為和「進階XML程式碼片段」新增至該子規則。
+
+>[!IMPORTANT]
+>
+>此步驟中的 XML 程式碼片段需要&#x200B;**進階**&#x200B;行為。 在某些 Akamai 環境中，此行為不適用自助式編輯。 如果沒有看到&#x200B;**進階**&#x200B;選項，請聯絡您的 Akamai 帳戶團隊或 Akamai 支援，啟用必要的設定。
+
 ![網站容錯移轉](/help/assets/optimize-at-edge/akamai-step9-failover.png)
 
-![設定網站容錯移轉行為](/help/assets/optimize-at-edge/akamai-step9-failover-settings.png)
+透過進階 XML 新增值為 `fo` 的要求標頭 `x-edgeoptimize-request`：
 
-#### 9b. 設定容錯移轉回應標頭規則
+```
+<forward:availability.fail-action2>
+<add-header>
+<status>on</status>
+<name>x-edgeoptimize-request</name>
+<value>fo</value>
+</add-header>
+</forward:availability.fail-action2>
+```
+
+![容錯移轉行為](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
+
+#### 9b. 容錯移轉測試標題規則（同層級規則）
 
 >[!IMPORTANT]
 >
 >建立 **EdgeOptimize 容錯移轉，測試標頭**&#x200B;規則作為路由規則的&#x200B;**同級** (位於相同層級) 規則，而&#x200B;**不是**&#x200B;以巢狀方式置於路由規則內。 在 Akamai Property Manager 規則樹狀結構中，階層應該如下所示：
 >
 >```
->▼ Optimize at Edge                         ← parent rule group
->   ▼ Optimize at Edge Routing               ← routing child
->       Site Failover Behavior                 ← nested child
->   EdgeOptimize Failover - Test Header      ← sibling of routing child
+>▼ Optimize at Edge                          ← parent rule
+>   ▼ Optimize at Edge Routing                ← routing rule
+>           Site Failover Behavior                ← child of the routing rule
+>   EdgeOptimize Failover - Test Header       ← sibling of the routing rule
 >```
 >
->當 Akamai 針對原始主機名稱重新建議該失敗的請求時，會評估同級規則。 路由規則的 API 金鑰條件可防止將該請求再次傳送至 Edge Optimize。
+>這樣能確保容錯移轉測試標頭規則針對&#x200B;**所有**&#x200B;路由規則，而非單一規則進行評估。
 >
 >同時請確保&#x200B;**邊緣最佳化路由**&#x200B;規則不會被任何後續的相符規則覆寫，以免後續規則變更相同請求的來源、快取行為或快取 ID。 如果另一個相符的規則重設這些行為，邊緣最佳化路由或快取可能無法如預期運作。
 
-![設定容錯移轉回應標頭規則](/help/assets/optimize-at-edge/akamai-step9-failover-header.png)
+如果要求標頭 `x-edgeoptimize-request` 值為 `fo`，請將傳出回應標頭 `x-edgeoptimize-fo` 設定為 `true`。
 
-網站容錯移轉可確保若 Edge Optimize 傳回錯誤或已逾時，Akamai 會針對您的原始主機名稱重新建立請求，以便訪客仍可收到網站的正常回應。
+![容錯移轉規則](/help/assets/optimize-at-edge/akamai-step9-failover-rules.png)
+
+透過網站容錯移轉，您可以確保如果 Edge Optimize 傳回 `4XX` 或 `5XX` 錯誤，該要求會自動路由回到您的預設來源，讓一般使用者仍能收到回應。
 
 | 情境 | 行為 |
 | --- | --- |
-| 邊緣最佳化傳回 `2XX` 或 `3XX` | 提供最佳化的回應。 `x-edgeoptimize-request-id` 存在。 |
-| Edge Optimize 傳回 `4XX`–`5XX`，或來源逾時 | 系統針對原始主機名稱重新建立該請求。 回應包含 `x-edgeoptimize-fo: true`。 |
+| Edge Optimize 傳回 `2XX` | 最佳化的回應會傳送至用戶端。 |
+| Edge Optimize 傳回 `4XX` 或 `5XX` | 該要求路由回到預設來源。 |
 
 ## 驗證設定
 
