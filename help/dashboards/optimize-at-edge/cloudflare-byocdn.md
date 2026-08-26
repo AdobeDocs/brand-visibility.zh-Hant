@@ -20,9 +20,9 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
+source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
 workflow-type: tm+mt
-source-wordcount: 1706
+source-wordcount: 1738
 ht-degree: 99%
 
 ---
@@ -78,6 +78,8 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
 對於手動設定，您必須手動將工作程式連結至您的網域。 請參閱[將路由新增至您的網域](#add-a-route-to-your-domain)。
 
 ## 選項 1：Adobe Brand Visibility 中的引導式設定
+
+>[!VIDEO](https://video.tv.adobe.com/v/3502233/?captions=chi_hant&quality=12&learn=on){transcript=true}
 
 1. 針對您要設定的 URL 開啟&#x200B;**內容傳遞網路設定**。
 2. 在「**將最佳化部署至 AI 代理**」中，視需要選取「**啟用**」。
@@ -303,6 +305,8 @@ curl -svo /dev/null https://www.example.com/page.html \
 | `x-edgeoptimize-request-id` | 存在：包含唯一的要求 ID | 不存在 |
 | `x-edgeoptimize-fo` | 唯有發生容錯移轉時存在 (值：`1`) | 不存在 |
 
-{{verify-routing-status-in-ui}}
+您也可以在 Adobe Brand Visibility 使用者介面中確認流量路由的狀態。 導覽至「**客戶設定**」，然後選取「**內容傳遞網路設定**」索引標籤。
+
+![將最佳化部署到 AI 代理：已完成](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-cloudflare.png)
 
 {{return-to-overview}}

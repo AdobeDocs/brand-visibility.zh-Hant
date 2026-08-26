@@ -18,10 +18,10 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
+source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
 workflow-type: tm+mt
-source-wordcount: 1218
-ht-degree: 96%
+source-wordcount: 1252
+ht-degree: 95%
 
 ---
 
@@ -46,6 +46,8 @@ ht-degree: 96%
 * [**選項 2：手動設定**](#option-2-manual-setup)；在 Akamai 屬性管理員中設定路由。
 
 ## 選項 1：Adobe Brand Visibility 中的引導式設定
+
+>[!VIDEO](https://video.tv.adobe.com/v/3497596/?captions=chi_hant&quality=12&learn=on){transcript=true}
 
 若要進行引導式設定，您的 Akamai 帳戶中必須具備 Akamai EdgeGrid API 用戶端，並具有&#x200B;**屬性管理員 (PAPI) — 讀取-寫入**&#x200B;存取權，可存取目標屬性的群組與合約，以及在 Akamai 預備環境和生產環境啟用屬性版本的權限。 Adobe Brand Visibility 僅將這些認證用於設定，不會將其儲存。
 
@@ -133,7 +135,7 @@ ht-degree: 96%
 ### &#x200B;5. 修改傳入要求標頭
 
 設定以下傳入要求標頭：
-`x-edgeoptimize-api-key` 設定為從 LLMO 擷取的 API 金鑰
+`x-edgeoptimize-api-key`至從Adobe Brand Visibility擷取的API金鑰
 `x-edgeoptimize-config` 設定為 `LLMCLIENT=TRUE;`
 `x-edgeoptimize-url` 設定為 `{{builtin.AK_URL}}`
 
@@ -262,6 +264,8 @@ curl -svo /dev/null https://www.example.com/page.html \
 | `x-edgeoptimize-request-id` | 存在：包含唯一的要求 ID | 不存在 |
 | `x-edgeoptimize-fo` | 唯有發生容錯移轉時存在 (值：`true`) | 不存在 |
 
-{{verify-routing-status-in-ui}}
+您也可以在 Adobe Brand Visibility 使用者介面中確認流量路由的狀態。 導覽至「**客戶設定**」，然後選取「**內容傳遞網路設定**」索引標籤。
+
+![將最佳化部署到 AI 代理：已完成](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-akamai.png)
 
 {{return-to-overview}}
