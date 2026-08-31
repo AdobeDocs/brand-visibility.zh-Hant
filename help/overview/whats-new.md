@@ -5,16 +5,12 @@ feature: Onboarding
 jira: KT-22200
 autotag-review: '2026-07-30T20:08:00.803Z'
 TQID: 'https://experienceleague.adobe.com/6U9z42S6oCyMI3Jg8rgUGmpbTxgaOw10jAe7HyaC9l8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
 usetq: true
-feature_v2:
-  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
 source-git-commit: 996d3f49558b5955667946722be051805039634f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 459
 ht-degree: 100%
 
@@ -25,7 +21,7 @@ ht-degree: 100%
 
 了解 LLM Optimizer 如何演進為 Adobe Brand Visibility，現在於單一工作流程中結合 Adobe 的最佳化功能與 Semrush 的市場情報。 客戶現在可以順暢地從了解其在 AI 可見度方面的落差，藉此排定商機的優先順序，以及部署能改善品牌可見度的最佳化內容。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496524/?captions=chi_hant&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3496515/?learn=on){transcript=true}
 
 ## 常見問題
 
