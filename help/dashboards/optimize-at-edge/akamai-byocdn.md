@@ -4,24 +4,15 @@ description: 了解在 Adobe Brand Visibility 中如何設定 Akamai BYOCDN 進�
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
 workflow-type: tm+mt
 source-wordcount: 1252
-ht-degree: 95%
+ht-degree: 99%
 
 ---
 
@@ -47,7 +38,7 @@ ht-degree: 95%
 
 ## 選項 1：Adobe Brand Visibility 中的引導式設定
 
->[!VIDEO](https://video.tv.adobe.com/v/3497596/?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
 
 若要進行引導式設定，您的 Akamai 帳戶中必須具備 Akamai EdgeGrid API 用戶端，並具有&#x200B;**屬性管理員 (PAPI) — 讀取-寫入**&#x200B;存取權，可存取目標屬性的群組與合約，以及在 Akamai 預備環境和生產環境啟用屬性版本的權限。 Adobe Brand Visibility 僅將這些認證用於設定，不會將其儲存。
 
@@ -80,7 +71,7 @@ ht-degree: 95%
 
 >[!NOTE]
 >
->引導式設定為合格帳戶的搶先存取功能。 如需入門協助，請連絡您的Adobe客戶團隊或傳送電子郵件至[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
+>引導式設定為合格帳戶的搶先存取功能。 如需上線協助，請聯絡您的 Adobe 客戶團隊或傳送電子郵件至 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
 
 ## 選項 2：手動設定
 
@@ -169,14 +160,14 @@ ht-degree: 95%
 
 網站容錯移轉設定包含兩個部分：容錯移轉行為 (於主要的邊緣最佳化路由規則內設定)，和個別的容錯移轉測試標頭規則。
 
-#### 9a. 站台容錯移轉行為（在主要邊緣最佳化路由規則內）
+#### 9a. 網站容錯移轉行為 (在主要的邊緣最佳化路由規則內)
 
 在主要邊緣最佳化路由規則中，建立一個名為「**網站容錯移轉行為**」的子規則。 將其設定為「**符合任何**」並新增這些條件：
 
 * **回應狀態代碼**&#x200B;在 `400` 到 `599` 的範圍內。
 * **來源逾時**&#x200B;為 `Yes`。
 
-將「站台容錯移轉」行為和「進階XML程式碼片段」新增至該子規則。
+將網站容錯移轉行為和進階 XML 程式碼片段新增至該子規則。
 
 >[!IMPORTANT]
 >
@@ -198,7 +189,7 @@ ht-degree: 95%
 
 ![容錯移轉行為](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
 
-#### 9b. 容錯移轉測試標題規則（同層級規則）
+#### 9b. 容錯移轉測試標頭規則 (同級規則)
 
 >[!IMPORTANT]
 >

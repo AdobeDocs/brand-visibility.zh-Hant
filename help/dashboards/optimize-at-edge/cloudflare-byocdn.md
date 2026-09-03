@@ -4,26 +4,15 @@ description: 了解在 Adobe Brand Visibility 中如何設定 Cloudflare BYOCDN 
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:02.378Z'
 TQID: 'https://experienceleague.adobe.com/ZgOX0yC8qyb13Y7YNCg3Y1A6Q3TSk9-mUQ8gthzQvLM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: d095671a-1355-40aa-8b5f-06c33c68080b
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: d095671a-1355-40aa-8b5f-06c33c68080bid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
 workflow-type: tm+mt
 source-wordcount: 1738
-ht-degree: 99%
+ht-degree: 100%
 
 ---
 
@@ -66,7 +55,7 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
 | `x-forwarded-host` | 要求的原始主機。 識別網站網域時需要使用。 | `www.example.com` |
 | `x-edgeoptimize-url` | 要求的原始 URL 路徑和查詢字串。 | `/page.html` 或 `/products?id=123` |
 | `x-edgeoptimize-api-key` | Adobe 提供給您網域使用的 API 金鑰。 | `your-api-key-here` |
-| `x-edgeoptimize-config` | 快取鍵差異化的設定字串。 | `LLMCLIENT=TRUE;` |
+| `x-edgeoptimize-config` | 快取金鑰差異化的設定字串。 | `LLMCLIENT=TRUE;` |
 
 ## 設定選項
 
@@ -79,7 +68,7 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
 
 ## 選項 1：Adobe Brand Visibility 中的引導式設定
 
->[!VIDEO](https://video.tv.adobe.com/v/3502233/?captions=chi_hant&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3502223/?quality=12&learn=on){transcript=true}
 
 1. 針對您要設定的 URL 開啟&#x200B;**內容傳遞網路設定**。
 2. 在「**將最佳化部署至 AI 代理**」中，視需要選取「**啟用**」。
@@ -92,7 +81,7 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
 
 >[!NOTE]
 >
->引導式設定為合格帳戶的搶先存取功能。 如需入門協助，請連絡您的Adobe客戶團隊或傳送電子郵件至[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
+>引導式設定為合格帳戶的搶先存取功能。 如需上線協助，請聯絡您的 Adobe 客戶團隊或傳送電子郵件至 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
 
 ## 選項 2：手動設定
 
