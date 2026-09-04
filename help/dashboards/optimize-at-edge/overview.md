@@ -27,7 +27,7 @@ topic_v2:
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
 source-wordcount: 3288
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
@@ -243,12 +243,12 @@ The CDN is where the optimized version of the page is assembled and delivered to
 
 問：當來源更新內容時會發生什麼事？
 
-只要基礎的來源頁面未變更，我們會從快取提供頁面的最佳化版本。 但是，當來源的&#x200B;**復原內容能見度**&#x200B;確實有所變更時，我們的系統會自動重新整理，讓 AI 代理總是收到最新的內容。 這是因為我們使用低快取存留時間 (TTL) 設定 (通常只有數分鐘)，以便您的網站上任何內容更新都會在該視窗中觸發新的最佳化。 針對&#x200B;**新增 LLM 友善摘要**&#x200B;等內容機會，Adobe Brand Visibility 會監控來源頁面是否有所變更。 如果偵測到變更，我們會暫停最佳化並加上人工審閱的標記，防止代理可見頁面和真人可見頁面之間出現內容偏差。 若要偵測更新，Adobe Brand Visibility需仰賴來源頁面的`Last-Modified` HTTP回應標頭。 每次為頁面提供最佳化時，都會檢查此標題，以判斷來源內容在建議部署後是否有所變更。 如果`Last-Modified`標頭不存在，則會略過最佳化，因為沒有偵測頁面已更新的可靠訊號。
+只要基礎的來源頁面未變更，我們會從快取提供頁面的最佳化版本。 但是，當來源的&#x200B;**復原內容能見度**&#x200B;確實有所變更時，我們的系統會自動重新整理，讓 AI 代理總是收到最新的內容。 這是因為我們使用低快取存留時間 (TTL) 設定 (通常只有數分鐘)，以便您的網站上任何內容更新都會在該視窗中觸發新的最佳化。 針對&#x200B;**新增 LLM 友善摘要**&#x200B;等內容機會，Adobe Brand Visibility 會監控來源頁面是否有所變更。 如果偵測到變更，我們會暫停最佳化並加上人工審閱的標記，防止代理可見頁面和真人可見頁面之間出現內容偏差。 若要偵測更新，Adobe Brand Visibility 需依賴來源頁面的 `Last-Modified` HTTP 回應標頭。 每次為頁面提供最佳化時都會檢查此標頭，以判斷來源內容在建議部署以來是否有所變更。 如果 `Last-Modified` 標頭不存在，則會略過最佳化，因為沒有偵測頁面已更新的可靠訊號。
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
 
-問：我是否需要清除CDN快取以允許最佳化？
+問：我是否需要清除內容傳遞網路快取以允許最佳化？
 
-一般而言，不會。 只有當CDN層級的快取原則略過Edge中的最佳化服務，強制提供過時內容時，才需要清除。 在這種情況下，一旦部署建議後，請僅清除LLM流量的CDN快取。
+一般而言，不用。 只有當內容傳遞網路層級的快取原則繞過邊緣最佳化服務，強制提供過時內容時，才需要清除。 在這種情況下，一旦部署建議後，請僅為 LLM 流量清除內容傳遞網路快取。
 
 問：邊緣最佳化是否僅適用於使用 Adobe Edge Delivery Service (EDS) 的網站？
 

@@ -23,7 +23,7 @@ topic_v2:
 source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
 workflow-type: tm+mt
 source-wordcount: 1738
-ht-degree: 99%
+ht-degree: 100%
 
 ---
 
@@ -66,7 +66,7 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
 | `x-forwarded-host` | 要求的原始主機。 識別網站網域時需要使用。 | `www.example.com` |
 | `x-edgeoptimize-url` | 要求的原始 URL 路徑和查詢字串。 | `/page.html` 或 `/products?id=123` |
 | `x-edgeoptimize-api-key` | Adobe 提供給您網域使用的 API 金鑰。 | `your-api-key-here` |
-| `x-edgeoptimize-config` | 快取鍵差異化的設定字串。 | `LLMCLIENT=TRUE;` |
+| `x-edgeoptimize-config` | 快取金鑰差異化的設定字串。 | `LLMCLIENT=TRUE;` |
 
 ## 設定選項
 
@@ -92,7 +92,7 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
 
 >[!NOTE]
 >
->引導式設定為合格帳戶的搶先存取功能。 如需入門協助，請連絡您的Adobe客戶團隊或傳送電子郵件至[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
+>引導式設定為合格帳戶的搶先存取功能。 如需上線協助，請聯絡您的 Adobe 客戶團隊或傳送電子郵件至 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
 
 ## 選項 2：手動設定
 

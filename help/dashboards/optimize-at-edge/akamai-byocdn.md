@@ -21,7 +21,7 @@ topic_v2:
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
 workflow-type: tm+mt
 source-wordcount: 1252
-ht-degree: 95%
+ht-degree: 99%
 
 ---
 
@@ -80,7 +80,7 @@ ht-degree: 95%
 
 >[!NOTE]
 >
->引導式設定為合格帳戶的搶先存取功能。 如需入門協助，請連絡您的Adobe客戶團隊或傳送電子郵件至[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
+>引導式設定為合格帳戶的搶先存取功能。 如需上線協助，請聯絡您的 Adobe 客戶團隊或傳送電子郵件至 [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)。
 
 ## 選項 2：手動設定
 
@@ -169,14 +169,14 @@ ht-degree: 95%
 
 網站容錯移轉設定包含兩個部分：容錯移轉行為 (於主要的邊緣最佳化路由規則內設定)，和個別的容錯移轉測試標頭規則。
 
-#### 9a. 站台容錯移轉行為（在主要邊緣最佳化路由規則內）
+#### 9a. 網站容錯移轉行為 (在主要的邊緣最佳化路由規則內)
 
 在主要邊緣最佳化路由規則中，建立一個名為「**網站容錯移轉行為**」的子規則。 將其設定為「**符合任何**」並新增這些條件：
 
 * **回應狀態代碼**&#x200B;在 `400` 到 `599` 的範圍內。
 * **來源逾時**&#x200B;為 `Yes`。
 
-將「站台容錯移轉」行為和「進階XML程式碼片段」新增至該子規則。
+將網站容錯移轉行為和進階 XML 程式碼片段新增至該子規則。
 
 >[!IMPORTANT]
 >
@@ -198,7 +198,7 @@ ht-degree: 95%
 
 ![容錯移轉行為](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
 
-#### 9b. 容錯移轉測試標題規則（同層級規則）
+#### 9b. 容錯移轉測試標頭規則 (同級規則)
 
 >[!IMPORTANT]
 >
