@@ -49,7 +49,7 @@ ht-degree: 100%
 
 ## 選項 1：Adobe Brand Visibility 中的引導式設定
 
->[!VIDEO](https://video.tv.adobe.com/v/3502224/?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3502242/?captions=chi_hant&quality=12&learn=on){transcript=true}
 
 1. 針對您要設定的 URL 開啟&#x200B;**內容傳遞網路設定**。
 2. 在「**將最佳化部署至 AI 代理**」中，視需要選取「**啟用**」。
