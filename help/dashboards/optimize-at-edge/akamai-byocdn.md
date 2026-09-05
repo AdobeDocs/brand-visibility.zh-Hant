@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1252
-ht-degree: 99%
+ht-degree: 100%
 
 ---
 
@@ -135,7 +135,7 @@ ht-degree: 99%
 ### &#x200B;5. 修改傳入要求標頭
 
 設定以下傳入要求標頭：
-`x-edgeoptimize-api-key`至從Adobe Brand Visibility擷取的API金鑰
+將 `x-edgeoptimize-api-key` 設定為從 Adobe Brand Visibility 擷取的 API 金鑰
 `x-edgeoptimize-config` 設定為 `LLMCLIENT=TRUE;`
 `x-edgeoptimize-url` 設定為 `{{builtin.AK_URL}}`
 

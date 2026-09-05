@@ -20,9 +20,9 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 2589
-ht-degree: 98%
+ht-degree: 100%
 
 ---
 
@@ -44,8 +44,8 @@ ht-degree: 98%
 
 有兩種方法可設定 CloudFront 進行邊緣最佳化：
 
-* [**選項1： Adobe Brand Visibility中的引導式設定（建議）**](#option-1-guided-setup-in-adobe-brand-visibility) — 使用Adobe Brand Visibility部署路由設定。
-* [**選項2：手動設定**](#option-2-manual-setup) — 在AWS主控台中設定路由。
+* [**選項 1：在 Adobe Brand Visibility 中的引導式設定 (建議)**](#option-1-guided-setup-in-adobe-brand-visibility) - 使用 Adobe Brand Visibility 部署路由設定。
+* [**選項 2：手動設定**](#option-2-manual-setup) - 在 AWS 主控台中設定路由。
 
 ## 選項 1：Adobe Brand Visibility 中的引導式設定
 

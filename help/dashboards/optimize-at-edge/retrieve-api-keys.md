@@ -18,14 +18,14 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 332
 ht-degree: 100%
 
 ---
 
 
-# 檢索 API 金鑰
+# 擷取 API 金鑰
 
 在設定內容傳遞網路前，請從 Adobe Brand Visibility 使用者介面取得邊緣最佳化 API 金鑰。 處理即時流量必須使用&#x200B;**生產** API 金鑰。 或者，您也可以先檢索&#x200B;**中繼** API 金鑰以測試中繼主機名稱上的路由。
 
