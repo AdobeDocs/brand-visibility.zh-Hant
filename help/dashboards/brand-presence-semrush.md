@@ -3,9 +3,13 @@ title: 品牌存在感 (由 Semrush 支援)
 description: 了解 Semrush 支援的品牌存在感如何提供更豐富的競爭情報、更廣泛的 AI 平台涵蓋面和更深入的分析。
 autotag-review: '2026-09-04T18:59:12.843Z'
 TQID: 'https://experienceleague.adobe.com/lwz9kbu2knkCuvet60Ch8VsC-6VuVucY4m2q3hUqvnI'
-product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
-role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2:
+  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2:
+  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
 workflow-type: ht
 source-wordcount: 258
