@@ -13,7 +13,7 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 588
 ht-degree: 100%
 
