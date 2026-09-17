@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e4078758b9bc067e1e6fde330964f82d48730d85
+source-git-commit: 3876c8fade2e1123a73f90109855030c929df4f9
 workflow-type: tm+mt
-source-wordcount: '717'
+source-wordcount: '719'
 ht-degree: 95%
 ---
 # Adobe Brand Visibility
@@ -281,8 +281,6 @@ CARDS
 </div>
 <!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
 
-<div style="height: 2.5rem;"></div>
+## 更多資源
 
->[!NOTE]
->
->如需AI答案中AI 搜尋和收入品牌可見度的簡短實用影片教學課程，請造訪[Adobe Brand Visibility大學](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/overview)。
+如需AI答案中AI 搜尋和收入品牌可見度的簡短實用影片教學課程，請造訪[Adobe Brand Visibility大學](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/overview)。
