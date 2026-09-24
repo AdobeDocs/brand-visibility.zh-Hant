@@ -33,7 +33,7 @@ topic_v2:
 source-git-commit: 3876c8fade2e1123a73f90109855030c929df4f9
 workflow-type: tm+mt
 source-wordcount: '719'
-ht-degree: 95%
+ht-degree: 99%
 ---
 # Adobe Brand Visibility
 
@@ -283,4 +283,4 @@ CARDS
 
 ## 更多資源
 
-如需AI答案中AI 搜尋和收入品牌可見度的簡短實用影片教學課程，請造訪[Adobe Brand Visibility大學](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/overview)。
+如需 AI 答案中 AI 搜尋和獲取品牌能見度的簡短實用影片教學課程，請造訪 [Adobe Brand Visibility 大學](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/overview)。
