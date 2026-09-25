@@ -1,33 +1,37 @@
 ---
-title: YouTube 情緒分析
+title: 引證YouTube可見度和聲譽分析
 description: 了解 Adobe Brand Visibility 如何分析 YouTube 影片及留言，並提出可改進品牌知覺與 AI 搜尋結果能見度的建議。
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:20.630Z'
 TQID: 'https://experienceleague.adobe.com/qWlMzK13noSQULxakuUKHlDGZ-307yJjGJ4vsru2W6M'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
 subfeature_v2:
   - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+    internal-label: Offsite
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1257
-ht-degree: 100%
-
+    internal-label: Content strategy
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+workflow-type: tm+mt
+source-wordcount: '1251'
+ht-degree: 85%
 ---
 
-
-# YouTube 情緒分析
+# 引證YouTube可見度和聲譽分析
 
 YouTube 是最具影響力的平台之一，會影響消費者觀感與品牌聲譽。 當 AI 系統回答與品牌相關的提示時，越來越常引用 YouTube 影片作為資訊來源，因此影片內容中如何討論您的品牌，會直接影響 AI 生成的回答。
 
-當系統偵測到 YouTube 影片被列為您的品牌存在感儀表板提示集中各項提示的引用來源時，便會出現「YouTube 情緒分析」機會。 此機會針對這些被引用的影片及其留言，分析其中情緒、聲量佔比與重複主題， 接著提出優先處理的建議項目，以改進品牌在 AI 生成回答中的形象與呈現方式。
+在您的品牌存在感儀表板提示集中偵測到YouTube影片作為提示引證時，就會出現「引證的YouTube可見度和信譽分析」機會。 此機會針對這些被引用的影片及其留言，分析其中情緒、聲量佔比與重複主題， 接著提出優先處理的建議項目，以改進品牌在 AI 生成回答中的形象與呈現方式。
 
 此機會從六個維度分析您的品牌：
 
@@ -38,14 +42,11 @@ YouTube 是最具影響力的平台之一，會影響消費者觀感與品牌聲
 - **綜合情緒走向 (影片)**：彙總影片內容中對您品牌的情緒走向。
 - **綜合情緒走向 (留言)**：彙總留言中對您品牌的情緒走向。
 
->[!NOTE]
->YouTube 情緒分析功能目前處於 Beta 階段。 隨著此功能的持續發展，其特色功能與可用性可能會有所變更。
-
-![YouTube 情緒分析儀表板](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
+![引證的YouTube可見度和信譽分析儀表板](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
 
 ## 運作方式
 
-Adobe Brand Visibility 會監視 AI 系統針對品牌存在感儀表板提示集中各項提示所引用的 YouTube 影片。當偵測到被引用的影片時，系統會針對這些影片及其留言，分析品牌提及次數、情緒、聲量佔比與 AI 引用數。 系統會將您與市場競爭者及相關品牌的表現進行比較、識別影響情緒的重複主題，並生成改善品牌知覺落差的建議。
+Adobe Brand Visibility 會監視 AI 系統針對品牌存在感儀表板提示集中各項提示所引用的 YouTube 影片。 當偵測到被引用的影片時，系統會針對這些影片及其留言，分析品牌提及次數、情緒、聲量佔比與 AI 引用數。 它會比較您的品牌與市場中的其他品牌和相關品牌的績效，找出推動情緒的週期性主題，並產生建議，以解決認知差距。
 
 如果您的提示集中各項提示未引用任何 YouTube 影片，此機會便不會顯示於儀表板中。
 
@@ -74,7 +75,6 @@ Adobe Brand Visibility 會監視 AI 系統針對品牌存在感儀表板提示�
 
 - **影片**：YouTube 影片的標題與連結。
 - **頻道**：發佈影片的 YouTube 頻道。
-- **參與度**：參與程度 (低、中、高)。
 - **品牌提及次數**：您的品牌提及次數與影片的總提及次數之比較。
 - **聲量佔比**：您的品牌提及次數佔所有被提及品牌的比例。
 - **品牌前 5 名**：影片中提及次數最多的品牌。
@@ -87,15 +87,15 @@ Adobe Brand Visibility 會監視 AI 系統針對品牌存在感儀表板提示�
 
 ### 市場前景
 
-根據提及次數，比較您的品牌與相關品牌及市場競爭者之間的表現。
+市場格局：根據提及內容與市場中的其他品牌比較
 
 ![市場概況](/help/dashboards/opportunities/assets/youtube-sentiment-market-landscape.png)
 
 此區段顯示：
 
-- **影片中的品牌提及次數**：您與相關品牌及市場競爭者的聲量佔比比較。
+- **影片中的品牌提及** — 您的聲音份額與市場上的相關品牌和其他品牌的比較。
 - **留言中的品牌提及次數**：針對留言內容進行相同的比較分析。
-- **市場追蹤**：可篩選的圖表，最多可選取五個競爭者品牌，以比較影片和留言中的聲量佔比。
+- **市場追蹤** — 可篩選的圖表，最多可選取五個其他品牌，比較各影片和評論的聲音份額。
 
 ### 情緒分析
 
@@ -109,7 +109,6 @@ Adobe Brand Visibility 會監視 AI 系統針對品牌存在感儀表板提示�
 
 - **影片**：YouTube 影片的標題與連結。
 - **頻道**：發佈影片的 YouTube 頻道。
-- **參與度**：參與程度 (低、中、高)。
 - **品牌提及次數**：您的品牌提及次數與影片的總提及次數之比較。
 - **聲量佔比**：您的品牌提及次數佔所有被提及品牌的比例。
 - **品牌前 5 名**：影片中提及次數最多的品牌。
@@ -136,9 +135,9 @@ Adobe Brand Visibility 會監視 AI 系統針對品牌存在感儀表板提示�
 
 ## 在示範中試用
 
-使用 Frescopa 示範環境查看「YouTube 情緒分析」機會的實際運作情形。
+使用Frescopa示範環境檢視已引用的YouTube可見度和聲譽分析使用中的機會。
 
-[在 Frescopa 示範中檢視 YouTube 情緒分析](https://play.bv.now/org/demo-org/opportunities/youtube-analysis/971280f5-6a07-4506-85bf-d7419dca9803?siteId=frescopa-demo)
+[在Frescopa示範中檢視引用的YouTube可見度和聲譽分析](https://play.bv.now/org/demo-org/opportunities/youtube-analysis/971280f5-6a07-4506-85bf-d7419dca9803?siteId=frescopa-demo)
 
 ## 常見問題
 
@@ -162,9 +161,9 @@ AI 系統在生成與品牌、產品及主題相關的回答時，越來越常�
 
 AI 引用數會顯示引用特定影片的 AI 回答數量。 AI 引用數較高表示 AI 系統在生成相關主題回答時，經常使用該影片，因此這些影片中的情緒對您品牌的 AI 形象尤其重要。
 
-**如何識別市場競爭者？**
+**如何識別市場中的其他品牌？**
 
-系統會根據您品牌所屬產業，以及在已分析內容中最常共同被提及的品牌，自動識別競爭者。 您也可以手動選取最多五個品牌，在市場追蹤圖表中比較。
+系統會根據您的品牌產業以及分析內容中最常提及的品牌，自動識別市場中的其他品牌。 您也可以手動選取最多五個品牌，在市場追蹤圖表中比較。
 
 **分析多久會更新一次？**
 

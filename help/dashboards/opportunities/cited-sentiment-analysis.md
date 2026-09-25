@@ -1,33 +1,37 @@
 ---
-title: 引用情緒分析
+title: 引用網路資源的可見度與信譽分析
 description: 了解 Adobe Brand Visibility 如何分析熱門引用的 URL，並提出有助於提升品牌知覺及 AI 搜尋結果能見度的建議。
 feature: Opportunities
 autotag-review: '2026-07-15T17:45:11.828Z'
 TQID: 'https://experienceleague.adobe.com/B-gDBklZ7XjMCQx-HaYx8H8yr9eZbXBvuRTAUfqJ-QU'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+    internal-label: Brand intelligence
 subfeature_v2:
   - id: cd42f7fa-7c4e-41cf-ba86-6e0de16ed456
+    internal-label: Market intelligence
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1032
-ht-degree: 100%
-
+    internal-label: Insights
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+workflow-type: tm+mt
+source-wordcount: '1041'
+ht-degree: 83%
 ---
 
-
-# 引用情緒分析
+# 引用網路資源的可見度與信譽分析
 
 當 AI 系統回答關於您品牌的問題時，會依賴一組熱門引用的 URL，也就是 AI 生成回答中經常引用的第三方網頁。 您的品牌在這些頁面的呈現方式，直接影響 AI 系統向使用者描述品牌的方式。
 
-引用情緒分析機會分析針對您的品牌存在感儀表板提示集之各個提示所偵測到熱門引用 URL。 此機會評估這些頁面中的品牌提及次數、情緒、聲量佔比及重複出現的主題。 之後會提供優先處理的建議項目，以便在 AI 系統最依賴的內容中改善您的品牌形象。
+引證的網站來源可見度和聲譽分析機會會分析在您的品牌存在感儀表板提示集中針對提示偵測到的排名最前的URL。 此機會評估這些頁面中的品牌提及次數、情緒、聲量佔比及重複出現的主題。 之後會提供優先處理的建議項目，以便在 AI 系統最依賴的內容中改善您的品牌形象。
 
 此分析會提供四項關鍵量度：
 
@@ -36,14 +40,11 @@ ht-degree: 100%
 - **品牌提及次數 (頁面)**：您的品牌在已分析頁面中被提及的頻率。
 - **綜合情緒走向 (頁面)**：彙總已分析頁面對您品牌的情緒走向。
 
->[!NOTE]
->引用情緒分析功能目前處於 Beta 階段。 隨著此功能的持續發展，其特色功能與可用性可能會有所變更。
-
-![引用情緒分析儀表板](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
+![引證的Web來源可見度和信譽分析儀表板](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
 
 ## 運作方式
 
-Adobe Brand Visibility 會針對您的品牌存在感儀表板提示集之各個提示，識別在 AI 生成回答中出現的熱門引用 URL。其分析這些頁面中的品牌提及次數、情緒、聲量佔比及 AI 引用數， 還會比較您的品牌與市場競爭者的表現、識別重複出現的主題，並提出建議，以改善 AI 系統最重視頁面中的品牌知覺落差。
+Adobe Brand Visibility 會針對您的品牌存在感儀表板提示集之各個提示，識別在 AI 生成回答中出現的熱門引用 URL。 其分析這些頁面中的品牌提及次數、情緒、聲量佔比及 AI 引用數， 它會比較您的品牌與市場上的其他品牌的表現、識別週期性主題並產生建議，以解決對AI系統最重要的頁面上的認知缺口。
 
 如果針對提示集中各個提示皆未偵測到被引用的 URL，此機會便不會顯示於儀表板中。
 
@@ -73,14 +74,14 @@ Adobe Brand Visibility 會針對您的品牌存在感儀表板提示集之各個
 
 ### 市場前景
 
-根據引用頁面中的品牌提及次數，比較您的品牌與相關品牌及市場競爭者的表現。
+根據共同提及頻率，針對市場中的其他品牌進行基準設定。
 
 ![市場概況](/help/dashboards/opportunities/assets/cited-sentiment-landscape.png)
 
 此區段顯示：
 
-- **頁面中的品牌提及次數**：比較您與相關品牌及市場競爭者之間的聲量佔比。
-- **市場追蹤**：可篩選的圖表，最多可選取五個競爭者品牌，並比較在已分析頁面中的聲量佔比。
+- **個頁面中的品牌提及** — 您的聲音份額與市場上的相關品牌和其他品牌的比較。
+- **市場追蹤** — 可篩選的圖表，最多可選取五個其他品牌，以比較分析頁面中的聲音份額。
 
 ### 情緒分析
 
@@ -111,7 +112,7 @@ Adobe Brand Visibility 會針對您的品牌存在感儀表板提示集之各個
 
 ## 在示範中試用
 
-使用 Frescopa 示範環境，查看引用情緒分析機會的實際運作情形 - [在 Frescopa 示範環境檢視引用情緒分析](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo)。
+使用Frescopa示範環境，檢視「引用的Web來源可見度和信譽分析」使用中的機會 — [在Frescopa示範中檢視引用的Web來源可見度和信譽分析](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo)。
 
 ## 常見問題
 
@@ -135,9 +136,9 @@ Adobe Brand Visibility 會針對您的品牌存在感儀表板提示集之各個
 
 AI 引用數會顯示引用特定頁面的 AI 回答數量。 AI 引用數較高表示 AI 系統在生成相關主題回答時，經常使用該頁面，因此這些頁面中的情緒對您品牌的 AI 形象尤其重要。
 
-**如何識別市場競爭者？**
+**如何識別市場中的其他品牌？**
 
-系統會根據品牌所屬產業，以及在已分析頁面中最常共同被提及的品牌，自動識別競爭者。 您也可以手動選取最多五個品牌，在市場追蹤圖表中比較。
+系統會根據您的品牌產業以及在分析頁面中最常共同提及的品牌，自動識別市場中的其他品牌。 您也可以手動選取最多五個品牌，在市場追蹤圖表中比較。
 
 **分析多久會更新一次？**
 
