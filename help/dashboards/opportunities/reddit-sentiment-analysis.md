@@ -1,32 +1,35 @@
 ---
-title: Reddit 情緒分析
+title: 引用Reddit可見度和聲譽分析
 description: 了解 Adobe Brand Visibility 如何分析 Reddit 對話串，並提出有助於提升品牌知覺及 AI 搜尋結果能見度的建議。
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
 TQID: 'https://experienceleague.adobe.com/trt7J6hxXtRdGat8Ohhd32JkwwIAJ26G8M98pBrN1CY'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
 subfeature_v2:
   - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+    internal-label: Offsite
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1165
-ht-degree: 100%
-
+    internal-label: Insights
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+workflow-type: tm+mt
+source-wordcount: '1138'
+ht-degree: 84%
 ---
 
-
-# Reddit 情緒分析
+# 引用Reddit可見度和聲譽分析
 
 Reddit 是大型語言模型的重要資料來源。 當使用者向 AI 助理詢問您的品牌時，回答內容會受到 Reddit 內容情緒的影響。 各個子論壇如何討論您的品牌，會直接影響 AI 系統如何理解您的品牌，以及如何在生成回答中呈現品牌形象。
 
-當系統偵測到 Reddit 對話串被列為品牌存在感儀表板中各項提示的引用來源時，就會出現「Reddit 情緒分析」機會。 此機會針對那些被引用的對話串及其留言，分析其中的情緒、聲量佔比與重複主題， 接著會提出優先處理的建議項目，協助改善 AI 系統對您品牌的認知與引用方式。
+在您的品牌存在感儀表板提示集中檢測到Reddit對話串作為提示引用時，就會出現「引證的Reddit可見度和信譽分析」機會。 此機會針對那些被引用的對話串及其留言，分析其中的情緒、聲量佔比與重複主題， 接著會提出優先處理的建議項目，協助改善 AI 系統對您品牌的認知與引用方式。
 
 此機會從四個維度分析您的品牌：
 
@@ -35,14 +38,11 @@ Reddit 是大型語言模型的重要資料來源。 當使用者向 AI 助理�
 - **品牌提及次數 (對話串)**：您的品牌在已分析對話串中被提及的頻率。
 - **綜合情緒走向 (對話串)**：彙總已分析對話串中對您品牌的情緒走向。
 
->[!NOTE]
->Reddit 情緒分析功能目前處於 Beta 階段。 隨著此功能的持續發展，其特色功能與可用性可能會有所變更。
-
-![Reddit 情緒分析儀表板](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
+![已引用的Reddit可見度和信譽分析儀表板](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
 
 ## 運作方式
 
-Adobe Brand Visibility 會監視 AI 系統針對品牌存在感儀表板提示集之各項提示所引用的 Reddit 對話串。當偵測到被引用的對話串時，系統會針對這些對話串及其留言分析品牌提及次數、情緒、聲量佔比與 AI 引用數。 系統會將您與市場競爭者的品牌表現進行比較、識別影響情緒的重複主題，並生成改善品牌知覺落差的建議。
+Adobe Brand Visibility 會監視 AI 系統針對品牌存在感儀表板提示集之各項提示所引用的 Reddit 對話串。 當偵測到被引用的對話串時，系統會針對這些對話串及其留言分析品牌提及次數、情緒、聲量佔比與 AI 引用數。 它會比較市場中的其他品牌的品牌效能，並識別情緒驅動因素。
 
 如果您的提示集中各項提示皆未引用 Reddit 對話串，此機會便不會顯示於儀表板中。
 
@@ -71,7 +71,6 @@ Adobe Brand Visibility 會監視 AI 系統針對品牌存在感儀表板提示�
 
 - **對話串**：Reddit 對話串的標題與連結。
 - **子論壇**：發佈該對話串的子論壇。
-- **參與度**：參與程度 (低、中、高)。
 - **品牌提及次數**：您的品牌提及次數與對話串上的總提及次數之比較。
 - **聲量佔比**：您的品牌提及次數佔所有被提及品牌的比例。
 - **品牌前 5 名**：對話串中提及次數最多的品牌。
@@ -84,14 +83,14 @@ Adobe Brand Visibility 會監視 AI 系統針對品牌存在感儀表板提示�
 
 ### 市場前景
 
-根據對話串中的品牌提及次數，比較您的品牌與相關品牌及市場競爭者的表現情形。
+市場概況：比較市場內其他品牌的品牌提及
 
 ![市場概況](/help/dashboards/opportunities/assets/reddit-sentiment-landscape.png)
 
 此區段顯示：
 
-- **對話串中的品牌提及次數**：您與相關品牌及市場競爭者的聲量佔比比較。
-- **市場追蹤**：可篩選的圖表，最多可選取五個競爭者品牌，以比較在各對話串的聲量佔比。
+- **執行緒中的品牌提及** — 您的聲音份額與相關品牌和市場上的其他品牌的比較。
+- **市場追蹤** — 可篩選的圖表，最多可選取五個其他品牌來比較不同執行緒的聲音份額。
 
 ### 情緒分析
 
@@ -105,7 +104,6 @@ Adobe Brand Visibility 會監視 AI 系統針對品牌存在感儀表板提示�
 
 - **對話串**：Reddit 對話串的標題與連結。
 - **子論壇**：發佈該對話串的子論壇。
-- **參與度**：參與程度 (低、中、高)。
 - **品牌提及次數**：您的品牌提及次數與對話串上的總提及次數之比較。
 - **聲量佔比**：您的品牌提及次數佔所有被提及品牌的比例。
 - **品牌前 5 名**：對話串中提及次數最多的品牌。
@@ -127,9 +125,9 @@ Adobe Brand Visibility 會監視 AI 系統針對品牌存在感儀表板提示�
 
 ## 在示範中試用
 
-使用 Frescopa 示範環境查看「Reddit 情緒分析」機會的實際運作情形。
+使用Frescopa示範環境檢視被引用的Reddit可見度和聲譽分析使用中的機會。
 
-[在 Frescopa 示範中檢視 Reddit 情緒分析](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
+[在Frescopa示範中檢視引用的Reddit可見度和信譽分析](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
 
 ## 常見問題
 
@@ -147,15 +145,15 @@ Reddit 是 LLM 訓練資料與即時擷取中權重最高的來源之一。 當 
 
 **什麼是聲量佔比？**
 
-聲量佔比是指您的品牌在特定對話串或所有已分析對話串中，相對於其他被提及品牌所佔的品牌提及比例。
+您的品牌相對於市場上其他品牌的執行緒中品牌提及總數的百分比。
 
 **什麼是 AI 引用數？**
 
 AI 引用數顯示引用特定對話串的 AI 回答數量。 AI 引用數較高表示 AI 系統在生成相關主題的回答時經常使用該對話串，因此這些對話串中的情緒對您品牌的 AI 形象尤其重要。
 
-**如何識別市場競爭者？**
+**如何識別市場中的其他品牌？**
 
-系統會根據您品牌所屬產業，以及在已分析對話串中最常共同被提及的品牌，自動識別競爭者。 您也可以手動選取最多五個品牌，在市場追蹤圖表中比較。
+系統會根據您的品牌產業以及在分析對話串中最常共同提及的品牌，自動識別市場中的其他品牌。 您也可以手動選取最多五個品牌，在市場追蹤圖表中比較。
 
 **分析多久會更新一次？**
 

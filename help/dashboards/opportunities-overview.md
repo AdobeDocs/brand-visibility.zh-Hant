@@ -6,26 +6,34 @@ autotag-review: '2026-07-15T18:08:26.657Z'
 TQID: 'https://experienceleague.adobe.com/nEVOXJiQZIqfs2Q-tpA3DeiBNwpZAjhMSyIVuNlACdM'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+    internal-label: Content optimization
   - id: a6256a78-8814-462c-9627-86699b39cee1
+    internal-label: Commerce
   - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
+    internal-label: Technical GEO
   - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+    internal-label: Offsite
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1270
-ht-degree: 100%
-
+    internal-label: Insights
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+workflow-type: tm+mt
+source-wordcount: '1343'
+ht-degree: 77%
 ---
-
 
 # 最佳化機會
 
@@ -56,15 +64,16 @@ ht-degree: 100%
 | [復原內容能見度](/help/dashboards/opportunities/recover-content-visibility.md) | 技術性 GEO | 標示對 AI 代理隱藏重要內容的頁面。 顯示受影響的 URL 和可復原的預期內容。 | 使用邊緣最佳化在內容傳遞網路層預先轉譯頁面，以便 AI 代理無需執行 JavaScript 即可獲得更多內容。 |
 | [新增目錄](/help/dashboards/opportunities/add-table-of-contents.md) | 技術性 GEO | 偵測因為缺少清晰結構或導覽標題，導致 AI 代理難以剖析內容並將內容對應至使用者查詢的頁面。 顯示受影響的 URL 以及建議使用結構化目錄的位置。 | 審閱建議的結構化目錄，其包含可反映頁面主要區段的錨點連結標題，然後透過邊緣最佳化部署至內容傳遞網路邊緣，將目錄插入 HTML 中，以改善頁面結構，讓模型更容易擷取、對應及引用相關區段。 |
 | [維基百科分析](/help/dashboards/opportunities/wikipedia-analysis.md) | 站外 | 根據參考資料、區段、內容長度、影像及資訊框內容完整性等面向，分析貴公司與業界競爭者的維基百科頁面。 找出您的頁面低於產業基準的具體落差。 | 審閱為改善您的維基百科存在感由 AI 生成的策略性建議，包括新增參考資料、補強資訊框內容、擴充區段及提升條目品質。 |
-| [YouTube 情緒分析 (Beta)](/help/dashboards/opportunities/youtube-sentiment-analysis.md) | 站外、社交和社群 | 針對您的品牌存在感提示集所引用的 YouTube 影片，分析其中的品牌提及次數、情緒、聲量佔比及重複主題。 唯有系統偵測到 YouTube 影片被列為您的提示集之引用來源時才會顯示。 | 審閱可改善 YouTube 內容中品牌知覺的優先處理建議項目，包括建議採取的動作及負責實施的團隊。 |
-| [Reddit 情緒分析 (Beta)](/help/dashboards/opportunities/reddit-sentiment-analysis.md) | 站外、社交和社群 | 針對您的品牌存在感提示集所引用的 Reddit 對話串，分析其中的品牌提及次數、情緒、聲量佔比及重複主題。 唯有系統偵測到 Reddit 對話串被列為您的提示集之引用來源時才會顯示。 | 審閱可改善 Reddit 內容中品牌知覺的優先處理建議項目，包括建議採取的動作及負責實施的團隊。 |
-| [引用情緒分析 (Beta)](/help/dashboards/opportunities/cited-sentiment-analysis.md) | 站外、社交和社群 | 針對您的品牌存在感提示集中偵測到的熱門引用 URL，分析其中的品牌提及次數、情緒、聲量佔比及重複主題。 | 審閱優先處理的建議項目，針對 AI 系統在回答與您品牌相關的提示時最常引用的頁面，改善其中的品牌知覺。 |
+| [已引用的YouTube可見度和信譽分析](/help/dashboards/opportunities/youtube-sentiment-analysis.md) | 站外、社交和社群 | 分析AI引擎為您的品牌存在感提示集所引用的YouTube影片。 此機會會衡量在市場中，如何跨市場、情緒、聲音份額和循環主題，針對其他品牌提及、描繪和棧疊您的品牌。 只有在偵測到YouTube影片為引文時才會顯示。 | 檢閱優先建議，以強化您的品牌在AI所引述的影片中的顯示方式，以及建議的行動和負責的團隊。 |
+| [已引用的Reddit可見度和信譽分析](/help/dashboards/opportunities/reddit-sentiment-analysis.md) | 站外、社交和社群 | 分析AI引擎為您的品牌存在感提示集所引用的Reddit對話串。 此機會會衡量在市場中，如何跨市場、情緒、聲音份額和循環主題，針對其他品牌提及、描繪和棧疊您的品牌。 只有在偵測到Reddit執行緒為引文時才會顯示。 | 檢閱優先建議，以強化您的品牌在AI所引述的對話串中的顯示方式，以及建議的行動和負責的團隊。 |
+| [被引用的Web來源可見度和信譽分析](/help/dashboards/opportunities/cited-sentiment-analysis.md) | 站外、社交和社群 | 分析AI引擎為品牌存在感提示集最常引用的網頁。 它會檢查這些頁面是否完全且有利地代表您的品牌，以及您可以在何處修正、加強或獲得引用。 檢閱最高權威引用頁面上的品牌提及、聲音份額和循環主題。 | 檢閱優先建議，以強化您的品牌在AI所引述頁面上顯示的方式，並包含建議的行動和負責的團隊。 |
 | [擴充產品目錄 (Beta)](/help/dashboards/opportunities/enrich-product-catalog.md) | 內容 (站內)，Adobe Commerce | 識別名稱或說明過於籠統、技術資訊量極大或意義模糊，導致 LLM 難以解讀的 Commerce 目錄產品。 顯示已評估的 PDP、代理式流量背景資訊，以及 AI 生成的敘事強化內容。 | 審閱並編輯建議的產品名稱與說明，然後部署最佳化項目，將更新直接發佈至您的 Adobe Commerce 目錄 (可從「已修正建議」中復原)。 |
 | [擴充產品詳細資訊頁面](/help/dashboards/opportunities/enrich-product-detail-pages.md) | 技術性生成式引擎最佳化，Adobe Commerce | 針對 Adobe Commerce 店面，比較完整目錄資料與 AI 代理在各產品詳細資訊頁面中可存取的內容；並顯示 AI 代理可見 HTML 中缺少變體、規格、屬性及相關目錄欄位的 PDP，並依代理式流量排定優先順序。 | 強調 AI 代理視圖中遺失的可復原目錄資訊，以及其對 LLM 驅動產品搜尋的重要性；並透過邊緣最佳化部署，在內容傳遞網路邊緣為代理式流量提供完整預先轉譯、適合 AI 使用的 HTML 快照，讓 AI 代理無需變更 CMS 或目錄，即可取得來自您目錄的豐富產品背景資訊。 |
 
 ## 機會工作區
 
-一旦您決定針對某個機會採取行動，[機會工作區](/help/dashboards/opportunities/opportunity-workspace.md)就是您規劃、執行和追蹤所產生之最佳化行動方案的位置。其會將相關機會分組為不同策略，讓您能藉由影響測量引擎指派所有權、監控進度和測量結果。
+一旦您決定針對機會採取行動，
+[商機Workspace](/help/dashboards/opportunities/opportunity-workspace.md)是您規劃、執行和追蹤所產生最佳化行動方案的位置。 它會分組相關的商機，以便您能透過影響測量引擎指派所有權、監控進度和測量結果。
 
 ## 自動最佳化 {#auto-optimization}
 
@@ -78,7 +87,8 @@ As stated above, the content visibility opportunity, flags pages where key conte
 
 ### 其他工具
 
-[LLM 能見度檢查程式](https://chromewebstore.google.com/detail/is-your-webpage-citable/jbjngahjjdgonbeinjlepfamjdmdcbcc)是 Chrome 擴充功能，讓您精準了解 LLM 可以存取您的網站多少內容，以及哪些內容仍是隱藏狀態。 這是一項免費使用的獨立診斷工具，不需要產品授權或設定。 只要點按一次，使用者就可以評估任何網站的電腦可讀性，用並排比較的方式查看 AI 代理與真人使用者看到的內容。 此外，也會預估使用 Adobe Brand Visibility 可以復原多少內容。
+[LLM可見性檢查程式](https://chromewebstore.google.com/detail/is-your-webpage-citable/jbjngahjjdgonbeinjlepfamjdmdcbcc)
+是Chrome擴充功能，可讓您確切瞭解LLM可存取的網頁內容量，以及隱藏的專案。 這是一項免費使用的獨立診斷工具，不需要產品授權或設定。 只要點按一次，使用者就可以評估任何網站的電腦可讀性，用並排比較的方式查看 AI 代理與真人使用者看到的內容。 此外，也會預估使用 Adobe Brand Visibility 可以復原多少內容。
 
 <!--
 | Detect Missing Hreflang | Content (Onsite)| Flags pages missing hreflang attributes. Provides affected URLs and expected coverage by language/region.| Implement hreflang tags to indicate correct localized versions. |
