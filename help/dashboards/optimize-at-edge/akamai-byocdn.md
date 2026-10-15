@@ -54,7 +54,7 @@ ht-degree: 100%
 
 ## 選項 1：Adobe Brand Visibility 中的引導式設定
 
->[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3497596/?captions=chi_hant&quality=12&learn=on){transcript=true}
 
 若要進行引導式設定，您的 Akamai 帳戶中必須具備 Akamai EdgeGrid API 用戶端，並具有&#x200B;**屬性管理員 (PAPI) — 讀取-寫入**&#x200B;存取權，可存取目標屬性的群組與合約，以及在 Akamai 預備環境和生產環境啟用屬性版本的權限。 Adobe Brand Visibility 僅將這些認證用於設定，不會將其儲存。
 
