@@ -6,25 +6,32 @@ autotag-review: '2026-07-15T18:04:23.113Z'
 TQID: 'https://experienceleague.adobe.com/rk82xEtvYBr47tTNzhC6ZbFw1Bim3Otr-D2ncBWPmwM'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
 subfeature_v2:
   - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
+    internal-label: Technical GEO
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 824
+workflow-type: tm+mt
+source-wordcount: '824'
 ht-degree: 100%
-
 ---
-
 
 # 遭 robots.txt 封鎖的流量
 
@@ -114,7 +121,7 @@ Adobe Brand Visibility 會檢查 ClaudeBot、GPTBot、OAI-SearchBot、OAI-User�
 
 **Adobe Brand Visibility 如何追蹤 robots.txt 的歷時變更？**
 
-Adobe Brand Visibility 使用雜湊技術來追蹤您 `robots.txt` 內容在不同版本中的運作情況。如果先前已解決的封鎖規則重新出現 (例如 `robots.txt` 更新後)，系統會將其重新顯示為新的建議。
+Adobe Brand Visibility 使用雜湊技術來追蹤您 `robots.txt` 內容在不同版本中的運作情況。 如果先前已解決的封鎖規則重新出現 (例如 `robots.txt` 更新後)，系統會將其重新顯示為新的建議。
 
 **如何判定熱門頁面？**
 

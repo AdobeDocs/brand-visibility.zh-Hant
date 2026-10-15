@@ -6,24 +6,30 @@ autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+    internal-label: Content optimization
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 933
+workflow-type: tm+mt
+source-wordcount: '933'
 ht-degree: 100%
-
 ---
-
 
 # 復原內容能見度
 
@@ -45,7 +51,7 @@ AI 代理只能引用其可存取的內容。 當頁面上的關鍵內容隱藏�
 
 ## 運作方式
 
-Adobe Brand Visibility 會比較 AI 代理可存取的內容與頁面上實際存在的內容，藉此分析您的頁面。接收大量代理式流量但內容能見度偏低的頁面，會顯示於&#x200B;**「有建議項目的 URL」**&#x200B;表格中，並以代理式流量多寡進行排序。
+Adobe Brand Visibility 會比較 AI 代理可存取的內容與頁面上實際存在的內容，藉此分析您的頁面。 接收大量代理式流量但內容能見度偏低的頁面，會顯示於&#x200B;**「有建議項目的 URL」**&#x200B;表格中，並以代理式流量多寡進行排序。
 
 對於每個受影響的 URL，Adobe Brand Visibility 會提供：
 
@@ -95,7 +101,7 @@ Adobe Brand Visibility 會比較 AI 代理可存取的內容與頁面上實際�
 
 **此最佳化是否會影響真人訪客或搜尋引擎最佳化機器人？**
 
-不是。邊緣最佳化僅針對 AI 使用者代理。 真人訪客與搜尋引擎最佳化機器人仍會與以往一樣接收原始頁面，其使用體驗與效能不受影響。
+不是。 邊緣最佳化僅針對 AI 使用者代理。 真人訪客與搜尋引擎最佳化機器人仍會與以往一樣接收原始頁面，其使用體驗與效能不受影響。
 
 **我需要變更我的 CMS 或讓開發人員參與嗎？**
 
@@ -103,7 +109,7 @@ Adobe Brand Visibility 會比較 AI 代理可存取的內容與頁面上實際�
 
 **如果部署後頁面內容有所變更，會發生什麼事？**
 
-對於「復原內容能見度」，Adobe Brand Visibility 會使用低快取 TTL 設定，以便網站上任何內容的更新都會在數分鐘內觸發重新整理。AI 代理總是會取得內容的最新版本。
+對於「復原內容能見度」，Adobe Brand Visibility 會使用低快取 TTL 設定，以便網站上任何內容的更新都會在數分鐘內觸發重新整理。 AI 代理總是會取得內容的最新版本。
 
 **如何開始使用邊緣最佳化？**
 

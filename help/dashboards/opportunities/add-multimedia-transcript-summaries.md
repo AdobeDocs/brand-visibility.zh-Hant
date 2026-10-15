@@ -6,24 +6,30 @@ autotag-review: '2026-07-15T16:47:13.112Z'
 TQID: 'https://experienceleague.adobe.com/lsMTVS4cFaGnhZonULQE4MB31bMdkzxoKA62o4IBcz0'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+    internal-label: Content optimization
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 779
+workflow-type: tm+mt
+source-wordcount: '779'
 ht-degree: 100%
-
 ---
-
 
 # 新增多媒體逐字稿摘要
 
@@ -47,7 +53,7 @@ ht-degree: 100%
 
 ## 運作方式
 
-Adobe Brand Visibility 會根據您的設定與頁面結構，標示嵌入式媒體缺乏機器可讀文字的高流量頁面。受影響的 URL 會顯示在&#x200B;**「目前建議」**&#x200B;標籤的&#x200B;**「有建議項目的 URL」**&#x200B;表格中，您可以顯示資料列來檢視每個&#x200B;**「內容修補」**、其套用方式，以及建議使用的原因。
+Adobe Brand Visibility 會根據您的設定與頁面結構，標示嵌入式媒體缺乏機器可讀文字的高流量頁面。 受影響的 URL 會顯示在&#x200B;**「目前建議」**&#x200B;標籤的&#x200B;**「有建議項目的 URL」**&#x200B;表格中，您可以顯示資料列來檢視每個&#x200B;**「內容修補」**、其套用方式，以及建議使用的原因。
 
 每個頁面皆有以下項目：
 

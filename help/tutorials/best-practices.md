@@ -6,27 +6,36 @@ autotag-review: '2026-07-15T17:43:32.482Z'
 TQID: 'https://experienceleague.adobe.com/-6jlC0LzPlLvJwhl07pgeT3BDbzeP-K7LrfyhepJ5UA'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: c898dfb2-0885-42fb-b2af-b2d756752646
+    internal-label: Best practices
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+    internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
+    internal-label: Accessibility
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 1037f57d6d326d1ea64274af6817e13f8b6994a2
-workflow-type: ht
-source-wordcount: 1725
+workflow-type: tm+mt
+source-wordcount: '1725'
 ht-degree: 100%
-
 ---
-
 
 # Adobe Brand Visibility 最佳做法
 
@@ -104,7 +113,7 @@ LLM 能見度的關鍵在於您的品牌在 AI 生成回答中出現的頻率及
 
 >[!TIP]
 >
->Adobe Brand Visibility 會在[機會](/help/dashboards/opportunities-overview.md)儀表板中為您建議站內和站外的最佳化機會。這些是您的網站特有的機會。這些建議當中有許多皆可使用 Adobe Brand Visibility 直接部署到您的網站上。
+>Adobe Brand Visibility 會在[機會](/help/dashboards/opportunities-overview.md)儀表板中為您建議站內和站外的最佳化機會。 這些是您的網站特有的機會。 這些建議當中有許多皆可使用 Adobe Brand Visibility 直接部署到您的網站上。
 
 以下是一些最佳化的最佳做法：
 
@@ -136,7 +145,7 @@ LLM 能見度的關鍵在於您的品牌在 AI 生成回答中出現的頻率及
 
 >[!TIP]
 >
->Adobe Brand Visibility 會在[機會](/help/dashboards/opportunities-overview.md)儀表板中為您建議站內和站外的最佳化機會。這些是您的網站特有的機會。這些建議當中有許多皆可使用 Adobe Brand Visibility 直接部署到您的網站上。
+>Adobe Brand Visibility 會在[機會](/help/dashboards/opportunities-overview.md)儀表板中為您建議站內和站外的最佳化機會。 這些是您的網站特有的機會。 這些建議當中有許多皆可使用 Adobe Brand Visibility 直接部署到您的網站上。
 
 
 主要的站外管道：
@@ -150,7 +159,7 @@ LLM 能見度的關鍵在於您的品牌在 AI 生成回答中出現的頻率及
 最佳做法：
 
 * 建立多元化的站外足跡。
-* 使用 Adobe Brand Visibility 監視引用。查看[品牌能見度視圖](/help/dashboards/brand-visibility-overview.md)。
+* 使用 Adobe Brand Visibility 監視引用。 查看[品牌能見度視圖](/help/dashboards/brand-visibility-overview.md)。
 * 更新過時的內容並尋找新的置入機會。
 * 與公關及社交媒體團隊協調。
 * 確保貢獻內容公正客觀且資訊豐富。
@@ -175,7 +184,7 @@ LLM 能見度的關鍵在於您的品牌在 AI 生成回答中出現的頻率及
 您可以依照下列步驟來監視進度：
 
 1. 依目前的能見度建立基準。
-   * 確認您的品牌被提及和引用的頻率和位置，以及在 Adobe Brand Visibility 中的情緒。查看[品牌能見度視圖](/help/dashboards/brand-visibility-overview.md)。
+   * 確認您的品牌被提及和引用的頻率和位置，以及在 Adobe Brand Visibility 中的情緒。 查看[品牌能見度視圖](/help/dashboards/brand-visibility-overview.md)。
    * 分析您的品牌有出現和沒有出現的提示。
    * 與競爭者在內的其他品牌進行能見度比較 (在[客戶設定儀表板](/help/dashboards/customer-configuration.md)中的「**其他品牌追蹤**」)
    * 審閱在使用者生成內容平台 (例如 Reddit、Quora 和維基百科) 上的能見度。 依平台細分 (ChatGPT、Google AI 模式等)
@@ -185,10 +194,10 @@ LLM 能見度的關鍵在於您的品牌在 AI 生成回答中出現的頻率及
    * 留意能見度分數的飆升或驟降的情況。
    * 分析情緒趨勢以了解品牌知覺。
 1. 分析能見度與流量、參與度和轉換率的關聯性。
-   * 使用歸因功能，讓能見度的改善情況與流量、參與度和轉換率建立關聯。 Adobe Brand Visibility 中的歸因功能可協助您將能見度量度 (提及次數、引用次數、情緒) 的改善情況，與網站流量、使用者參與度和轉換率等實際的業務成果建立關聯。這樣可以證明您所做的最佳化努力能夠轉變成 ROI。
+   * 使用歸因功能，讓能見度的改善情況與流量、參與度和轉換率建立關聯。 Adobe Brand Visibility 中的歸因功能可協助您將能見度量度 (提及次數、引用次數、情緒) 的改善情況，與網站流量、使用者參與度和轉換率等實際的業務成果建立關聯。 這樣可以證明您所做的最佳化努力能夠轉變成 ROI。
    * 追蹤代理式和轉介流量的變更，以驗證最佳化的 ROI。
 1. 改善您的內容
-   * 使用 Adobe Brand Visibility 的[機會儀表板](/help/dashboards/opportunities-overview.md)來發現合適的機會，然後根據具體的建議立即對您的網站進行變更。請參閱[機會](/help/dashboards/opportunities-overview.md) (然後衡量其結果)。 定期審閱機會區段，並按照所提供的建議採取行動。
+   * 使用 Adobe Brand Visibility 的[機會儀表板](/help/dashboards/opportunities-overview.md)來發現合適的機會，然後根據具體的建議立即對您的網站進行變更。 請參閱[機會](/help/dashboards/opportunities-overview.md) (然後衡量其結果)。 定期審閱機會區段，並按照所提供的建議採取行動。
    * 優先處理能力度下降中的頁面。
    * 更新您的網站和其他內容，以便與您所要針對的提示更加相關。
    * 在您的頁面上新增常見問題集，以便回答人們可能詢問的常見問題。

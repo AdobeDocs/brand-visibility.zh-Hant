@@ -2,12 +2,10 @@
 title: 品牌能見度概觀
 description: 了解品牌能見度如何根據您設定的提示策略來測量組織的 AI 能見度。
 source-git-commit: 996d3f49558b5955667946722be051805039634f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '771'
 ht-degree: 100%
-
 ---
-
 
 # 品牌能見度概觀
 

@@ -6,23 +6,28 @@ autotag-review: '2026-07-15T17:44:10.254Z'
 TQID: 'https://experienceleague.adobe.com/XBRLNcs-1flf9qdYI93NAwqusTP8i8-1ulTfz-iLD-4'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+    internal-label: Brand intelligence
 subfeature_v2:
   - id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
+    internal-label: Brand presence
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1364
+workflow-type: tm+mt
+source-wordcount: '1364'
 ht-degree: 100%
-
 ---
-
 
 # 品牌存在感 {#brand-presence}
 
@@ -80,7 +85,7 @@ ht-degree: 100%
 
 ## 市場追蹤 {#market-tracking}
 
-在行銷追蹤區段，您可以選取最多五個其他品牌，並就提及次數和引用次數與您的品牌進行比較。這樣，您便可以檢視您的效能與其他品牌的比較結果並進行基準對照。
+在行銷追蹤區段，您可以選取最多五個其他品牌，並就提及次數和引用次數與您的品牌進行比較。 這樣，您便可以檢視您的效能與其他品牌的比較結果並進行基準對照。
 
 ![市場追蹤](/help/dashboards/assets/other-comparison.png)
 
@@ -88,7 +93,7 @@ ht-degree: 100%
 
 ## 情緒分析 {#sentiment-analysis}
 
-在情緒分析區段，您可以追蹤自己的品牌在所抽樣的 AI 回答中之形象。情緒量度可為正面、中性或負面。例如，如果回答強調產品品質，可能是正面的，如果答案提及服務不佳，則可能是負面的。 趨勢圖顯示品牌知覺每週的變化情況。 本區段僅在您的品牌被提及之後才會填入資料。
+在情緒分析區段，您可以追蹤自己的品牌在所抽樣的 AI 回答中之形象。 情緒量度可為正面、中性或負面。 例如，如果回答強調產品品質，可能是正面的，如果答案提及服務不佳，則可能是負面的。 趨勢圖顯示品牌知覺每週的變化情況。 本區段僅在您的品牌被提及之後才會填入資料。
 
 ![情緒分析](/help/dashboards/assets/sentiment-trend.png)
 

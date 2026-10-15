@@ -6,24 +6,30 @@ autotag-review: '2026-07-15T17:50:18.330Z'
 TQID: 'https://experienceleague.adobe.com/UINqU57uqqbNJE3cV6zK56hxCcAmRrMMv-esNEfxqKI'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: a6256a78-8814-462c-9627-86699b39cee1
+    internal-label: Commerce
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
+    internal-label: Metadata
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1216
+workflow-type: tm+mt
+source-wordcount: '1216'
 ht-degree: 100%
-
 ---
-
 
 # 擴充產品詳細資訊頁面
 
@@ -96,12 +102,12 @@ Adobe Commerce 目錄代理會讀取您的完整產品目錄資料，包括：�
 
 **這個最佳化項目是否會影響真人訪客、搜尋引擎最佳化爬蟲或店面表現？**
 
-不是。邊緣最佳化僅針對 AI 使用者代理。 真人訪客與搜尋引擎最佳化爬蟲接收到的原始產品頁面與先前完全相同，其使用體驗、頁面載入效能與店面設計皆不受影響。
+不是。 邊緣最佳化僅針對 AI 使用者代理。 真人訪客與搜尋引擎最佳化爬蟲接收到的原始產品頁面與先前完全相同，其使用體驗、頁面載入效能與店面設計皆不受影響。
 
 **我需要變更 Commerce 目錄、CMS 或讓開發人員參與嗎？**
 
-否。最佳化項目會在內容傳遞網路邊緣層進行套用，無需變更 Adobe Commerce 目錄，亦無需部署程式碼或讓開發人員參與。 完成邊緣最佳化上線後，您可以直接透過 Adobe Brand Visibility 介面，在數分鐘內部署及復原擴充。
+否。 最佳化項目會在內容傳遞網路邊緣層進行套用，無需變更 Adobe Commerce 目錄，亦無需部署程式碼或讓開發人員參與。 完成邊緣最佳化上線後，您可以直接透過 Adobe Brand Visibility 介面，在數分鐘內部署及復原擴充。
 
 **如果我的產品資料在部署後有所變更，會發生什麼事？**
 
-在「擴充產品詳細資訊頁面」機會中，Adobe Brand Visibility 會使用低快取 TTL 設定，因此 Commerce 目錄中的任何產品更新都會在數分鐘內觸發重新整理。AI 代理總是會取得產品資料的最新版本。
+在「擴充產品詳細資訊頁面」機會中，Adobe Brand Visibility 會使用低快取 TTL 設定，因此 Commerce 目錄中的任何產品更新都會在數分鐘內觸發重新整理。 AI 代理總是會取得產品資料的最新版本。
