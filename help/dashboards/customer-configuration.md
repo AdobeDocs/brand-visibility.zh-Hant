@@ -6,33 +6,42 @@ autotag-review: '2026-07-15T17:48:20.742Z'
 TQID: 'https://experienceleague.adobe.com/BvaFF-pMzojy1TNZvCQQRbcT5c5AQ75OqjclmDi14Z0'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: c898dfb2-0885-42fb-b2af-b2d756752646
+    internal-label: Best practices
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
 subfeature_v2:
   - id: e69d5a42-0217-4ca5-9396-a9a826a170da
+    internal-label: Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+    internal-label: Content strategy
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 3966
+workflow-type: tm+mt
+source-wordcount: '3966'
 ht-degree: 100%
-
 ---
-
 
 # 客戶設定 {#customer-configuration}
 
 >[!WARNING]
 >
->此頁面僅保留供舊版參考。設定已移至[品牌管理](/help/dashboards/brands-management.md)儀表板。
+>此頁面僅保留供舊版參考。 設定已移至[品牌管理](/help/dashboards/brands-management.md)儀表板。
 
 「客戶設定儀表板」是功能強大的工具，可協助您洞察品牌在 LLM 中的能見度。 只要正確設定類別、主題、提示，便可以確保品牌具備出現在 LLM 生成回答的極佳條件。 此設定可確保平台根據您的業務情境提供量身打造的洞察，讓您能夠準確地分析能見度、流量和機會。
 
@@ -131,7 +140,7 @@ ht-degree: 100%
 
 ## 內容傳遞網路設定 {#cdn-configuration}
 
-您可以利用此分頁標籤設定內容傳遞網路串流，讓 Adobe Brand Visibility 分析您的內容傳遞網路資料。這些資訊將可用於支援儀表板 (如代理式流量)，提供有關流量模式、效能量度和最佳化機會的洞察。 若要讓您的內容傳遞網路供應商上線，請點選「**內容傳遞網路上線**」。
+您可以利用此分頁標籤設定內容傳遞網路串流，讓 Adobe Brand Visibility 分析您的內容傳遞網路資料。 這些資訊將可用於支援儀表板 (如代理式流量)，提供有關流量模式、效能量度和最佳化機會的洞察。 若要讓您的內容傳遞網路供應商上線，請點選「**內容傳遞網路上線**」。
 
 ![客戶設定內容傳遞網路](/help/overview/assets/cc-cdn.png)
 
@@ -144,11 +153,11 @@ ht-degree: 100%
 
 ## Google Search Console {#google-console}
 
-您可以透過 Adobe Brand Visibility 整合 Google Search Console 帳戶，以便將真實的搜尋查詢直接導入介面中。透過顯示真實的 Google Search Console 查詢，您可以根據實際的搜尋行為和高意圖探索模式來建立提示集。 藉此，您可以根據經證實的需求來決定提示的優先順序，並確保 LLM 最佳化作業符合使用者目前的搜尋方式。 此外，您保有完整的控制權，因為查詢絕對不會自動新增，且必須經過明確選取才會成為有效的提示。
+您可以透過 Adobe Brand Visibility 整合 Google Search Console 帳戶，以便將真實的搜尋查詢直接導入介面中。 透過顯示真實的 Google Search Console 查詢，您可以根據實際的搜尋行為和高意圖探索模式來建立提示集。 藉此，您可以根據經證實的需求來決定提示的優先順序，並確保 LLM 最佳化作業符合使用者目前的搜尋方式。 此外，您保有完整的控制權，因為查詢絕對不會自動新增，且必須經過明確選取才會成為有效的提示。
 
 ### 運作方式 {#how-it-works}
 
-關於 Adobe Brand Visibility 與 Google Search Console 之間的整合，最需要記住的一點是：無須用人工方式猜測客戶可能會對 AI 助理提出什麼問題，請了解他們&#x200B;**目前正在搜尋的內容**，並將這些真實的查詢轉換成自然的對話式提示。這個從搜尋查詢轉換成 AI 提示的過程，如下方圖表所示。
+關於 Adobe Brand Visibility 與 Google Search Console 之間的整合，最需要記住的一點是：無須用人工方式猜測客戶可能會對 AI 助理提出什麼問題，請了解他們&#x200B;**目前正在搜尋的內容**，並將這些真實的查詢轉換成自然的對話式提示。 這個從搜尋查詢轉換成 AI 提示的過程，如下方圖表所示。
 
 ![流程圖](/help/dashboards/assets/diagram-flow.png)
 
@@ -164,7 +173,7 @@ ht-degree: 100%
 
 #### 步驟 3：根據類別和主題進行分組 {#gsc-three}
 
-相關的查詢資料會自動依據&#x200B;**類別** (廣泛的業務主題) 和&#x200B;**主題** (每個類別內的細分子主題) 分類在一起。 系統會優先處理 Adobe Brand Visibility 設定中已設定的類別。此外，也會顯示您的搜尋資料所揭露但尚未受到監視的新類別。 下圖是某個家具品牌之類別和主題的範例：
+相關的查詢資料會自動依據&#x200B;**類別** (廣泛的業務主題) 和&#x200B;**主題** (每個類別內的細分子主題) 分類在一起。 系統會優先處理 Adobe Brand Visibility 設定中已設定的類別。 此外，也會顯示您的搜尋資料所揭露但尚未受到監視的新類別。 下圖是某個家具品牌之類別和主題的範例：
 
 ![家具品牌](/help/dashboards/assets/diagram-example.png)
 
@@ -281,7 +290,7 @@ ht-degree: 100%
 
 **提示建議**&#x200B;不會猜測哪些提示最重要，而是從 AI 代理與使用者目前已存取或透過轉介連至您網站的內容為起點。
 
-Adobe Brand Visibility 會分析您的內容傳遞網路資料，以找出 AI 代理目前已經持續存取哪些頁面 (引用嘗試次數)，以及轉介使用者前往哪些頁面 (LLM 轉介流量)。之後其會根據目前提示涵蓋範圍的缺口自動產生提示建議。 工作流程不會猜測要優先處理哪些 URL 及要建立哪些提示，而是從真正的流量訊號，即 AI 代理已經持續觸及的頁面著手，然後定義相關頁面應該回應哪些類型的使用者提示。
+Adobe Brand Visibility 會分析您的內容傳遞網路資料，以找出 AI 代理目前已經持續存取哪些頁面 (引用嘗試次數)，以及轉介使用者前往哪些頁面 (LLM 轉介流量)。 之後其會根據目前提示涵蓋範圍的缺口自動產生提示建議。 工作流程不會猜測要優先處理哪些 URL 及要建立哪些提示，而是從真正的流量訊號，即 AI 代理已經持續觸及的頁面著手，然後定義相關頁面應該回應哪些類型的使用者提示。
 
 當 AI 代理已經持續存取某個頁面時，重點不是如何讓 AI 代理發現這個頁面，而是頁面內容可以回答哪些問題。 如果沒有針對這些頁面設定相關提示，您將無從瞭解您的品牌在最重要主題的 AI 回答中如何被呈現。 來自代理式流量的提示建議會填補該缺口，讓您針對 AI 代理已經最為活躍的頁面追蹤及改善品牌能見度。
 
@@ -368,7 +377,7 @@ Adobe Brand Visibility 會分析您的內容傳遞網路資料，以找出 AI �
 
 問：建議內容會隨著時間改變嗎？
 
-是。有新的內容傳遞網路資料可用時，管道會定期執行。 隨著使用者和 AI 代理的行為演變 (存取哪些頁面、存取頻率以及哪些頁面推動轉介流量)，建議會反映這些變更。 先前不是高訊號的頁面在未來的執行中可能會符合資格，而已解決的既有缺口將不再產生新建議。
+是。 有新的內容傳遞網路資料可用時，管道會定期執行。 隨著使用者和 AI 代理的行為演變 (存取哪些頁面、存取頻率以及哪些頁面推動轉介流量)，建議會反映這些變更。 先前不是高訊號的頁面在未來的執行中可能會符合資格，而已解決的既有缺口將不再產生新建議。
 
 問：為什麼我在建議中看到非預期的 URL？
 

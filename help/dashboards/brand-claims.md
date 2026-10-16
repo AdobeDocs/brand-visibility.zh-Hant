@@ -2,7 +2,7 @@
 title: 品牌聲明
 description: 了解 Adobe Brand Visibility 中的品牌聲明如何揭示 AI 系統對您品牌的看法，以便您識別認知、為聲明排定優先順序並採取行動。
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1236'
 ht-degree: 100%
 ---

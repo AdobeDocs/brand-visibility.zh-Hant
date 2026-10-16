@@ -6,28 +6,31 @@ autotag-review: '2026-07-15T17:51:53.586Z'
 TQID: 'https://experienceleague.adobe.com/SvWn3W6hpVsWNzfWdJFvPs94lwlKX4ufjjcXKM-6xIc'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
 subfeature_v2:
   - id: f5a6cbd1-8a9a-4c79-a6db-ba46537f516e
+    internal-label: Integrations
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1205
+workflow-type: tm+mt
+source-wordcount: '1205'
 ht-degree: 100%
-
 ---
-
 
 # Google Analytics 整合
 
-Google Analytics 4 (GA4) 整合將 Adobe Brand Visibility 與您組織的 GA4 資料連接在一起，讓您能夠測量包含 ChatGPT、Gemini、Copilot、Claude 和 Perplexity 的各個平台上，AI 驅動的探索如何轉化為實際的網站參與度和業務成果。連接 GA4 屬性後，Adobe Brand Visibility 會將 GA4 歸因於這些來源的轉介流量、參與度和轉換量度提取出來，並將其顯示在「**業務影響**」標籤下的「**轉介流量**」儀表板中。
+Google Analytics 4 (GA4) 整合將 Adobe Brand Visibility 與您組織的 GA4 資料連接在一起，讓您能夠測量包含 ChatGPT、Gemini、Copilot、Claude 和 Perplexity 的各個平台上，AI 驅動的探索如何轉化為實際的網站參與度和業務成果。 連接 GA4 屬性後，Adobe Brand Visibility 會將 GA4 歸因於這些來源的轉介流量、參與度和轉換量度提取出來，並將其顯示在「**業務影響**」標籤下的「**轉介流量**」儀表板中。
 
 >[!IMPORTANT]
 >
->GA4 整合包含在付費 Adobe Brand Visibility 產品方案中。使用免費試用版的客戶在升級至付費產品方案之前，將無法連接 GA4。
+>GA4 整合包含在付費 Adobe Brand Visibility 產品方案中。 使用免費試用版的客戶在升級至付費產品方案之前，將無法連接 GA4。
 
 ## 開始之前 {#before-you-begin}
 
@@ -37,7 +40,7 @@ Google Analytics 4 (GA4) 整合將 Adobe Brand Visibility 與您組織的 GA4 �
 * 在 Adobe Brand Visibility 中管理設定的權限 (否則「連接」按鈕將是可看見但停用的狀態)。
 * 瀏覽器允許來自 Adobe Brand Visibility 來源的快顯視窗，Google 登入步驟會在新的索引標籤中開啟。
 
-您&#x200B;**不**&#x200B;需要建立 Google Cloud 專案、產生服務帳戶、上傳 JSON 金鑰或輸入屬性 ID。Adobe Brand Visibility 會透過 Google 的標準 OAuth 同意畫面代理此連線。
+您&#x200B;**不**&#x200B;需要建立 Google Cloud 專案、產生服務帳戶、上傳 JSON 金鑰或輸入屬性 ID。 Adobe Brand Visibility 會透過 Google 的標準 OAuth 同意畫面代理此連線。
 
 ## 將 GA4 連接到「轉介流量」儀表板 {#connect}
 
@@ -49,7 +52,7 @@ Google Analytics 4 (GA4) 整合將 Adobe Brand Visibility 與您組織的 GA4 �
 
    ![轉介流量，「業務影響」索引標籤與「連結以檢視業務影響」橫幅](/help/dashboards/assets/referral-traffic-business-impact-connect.png)
 
-1. 選取「**連結 Analytics**」，會自動將您導向至「**品牌管理 > Analytics**」。在分析服務提供者選擇器中，選取「**連接 Google Analytics 4**」。
+1. 選取「**連結 Analytics**」，會自動將您導向至「**品牌管理 > Analytics**」。 在分析服務提供者選擇器中，選取「**連接 Google Analytics 4**」。
 
    ![「品牌管理」中的 Analytics 服務提供者選擇器，以及 Adobe Analytics、Google Analytics 4 和 Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
@@ -57,9 +60,9 @@ Google Analytics 4 (GA4) 整合將 Adobe Brand Visibility 與您組織的 GA4 �
 
 1. 使用可存取您要連接之 GA4 資源的 Google 帳戶登入。 在 Google 提示您時核准`See and download your Google Analytics data`權限 (`analytics.readonly` 範圍)。
 
-1. Google 讓您返回 Adobe Brand Visibility，並列出您的帳戶可存取的 GA4 資產。選取要連接並提交的資產。
+1. Google 讓您返回 Adobe Brand Visibility，並列出您的帳戶可存取的 GA4 資產。 選取要連接並提交的資產。
 
-1. 返回 Adobe Brand Visibility 索引標籤。「分析」分頁標籤會自動偵測已完成的連線，且 GA4 卡會顯示「**已連接**」狀態。
+1. 返回 Adobe Brand Visibility 索引標籤。 「分析」分頁標籤會自動偵測已完成的連線，且 GA4 卡會顯示「**已連接**」狀態。
 
 ### 完成連結之後 {#after-connect}
 
@@ -82,7 +85,7 @@ GA4 連接到 Adobe Brand Visibility 後，會發生以下情況：
 
 ### LLM 流量辨識方式
 
-Adobe Brand Visibility 只要求 GA4 處理其本身歸因於 LLM 平台的工作階段。今天，這些是 `sessionSourceMedium` 符合 `chatgpt`、`gemini.google.com`、`copilot.microsoft.com`、`claude` 或 `perplexity` 其中一項的工作階段。 支援的 LLM 來源清單由 Adobe 維護，並可能會隨時間而擴展。
+Adobe Brand Visibility 只要求 GA4 處理其本身歸因於 LLM 平台的工作階段。 今天，這些是 `sessionSourceMedium` 符合 `chatgpt`、`gemini.google.com`、`copilot.microsoft.com`、`claude` 或 `perplexity` 其中一項的工作階段。 支援的 LLM 來源清單由 Adobe 維護，並可能會隨時間而擴展。
 
 ### 攝取的資料 {#data-ingested}
 
@@ -112,7 +115,7 @@ Adobe Brand Visibility 只要求 GA4 處理其本身歸因於 LLM 平台的工�
 
 ### Adobe Brand Visibility 如何使用此資料
 
-Adobe Brand Visibility 會使用此資料來填入「業務影響」儀表板的頁面層級績效、來源劃分、國家和裝置分佈以及時間趨勢。沒有資料會用於訓練模型或在您的租用戶以外共用。
+Adobe Brand Visibility 會使用此資料來填入「業務影響」儀表板的頁面層級績效、來源劃分、國家和裝置分佈以及時間趨勢。 沒有資料會用於訓練模型或在您的租用戶以外共用。
 
 ### 未攝取的內容
 
@@ -122,11 +125,11 @@ Adobe Brand Visibility 會使用此資料來填入「業務影響」儀表板的
 
 問：在試用版期間是否能使用 GA4 整合？
 
-否。此整合功能僅供 Adobe Brand Visibility 付費客戶使用。
+否。 此整合功能僅供 Adobe Brand Visibility 付費客戶使用。
 
 問：我需要建立 Google Cloud 專案或服務帳戶嗎？
 
-不是。連線是標準的 Google 登入流程。 Adobe Brand Visibility 在 Adobe 端管理 Google OAuth 用戶端；您只需要對 GA4 資產擁有檢視器存取權的 Google 帳戶。
+不是。 連線是標準的 Google 登入流程。 Adobe Brand Visibility 在 Adobe 端管理 Google OAuth 用戶端；您只需要對 GA4 資產擁有檢視器存取權的 Google 帳戶。
 
 問：會收集或儲存哪些資料？
 
@@ -134,7 +137,7 @@ Adobe Brand Visibility 使用來自您組織授權的 GA4 資料 API 的彙總�
 
 問：用何種方式收錄資料？
 
-您組織授權 Adobe Brand Visibility 查詢 GA4 資料 API 以取得選取的資源。與 LLM 來源對應的轉介流量會透過該 API 取用。
+您組織授權 Adobe Brand Visibility 查詢 GA4 資料 API 以取得選取的資源。 與 LLM 來源對應的轉介流量會透過該 API 取用。
 
 問：資料重新整理的頻率為何？
 
@@ -142,7 +145,7 @@ Adobe Brand Visibility 使用來自您組織授權的 GA4 資料 API 的彙總�
 
 問：原始事件層級資料是否儲存在 Adobe Brand Visibility 中？
 
-不是。了解流量模式和趨勢時僅使用&#x200B;**彙總**&#x200B;量度。
+不是。 了解流量模式和趨勢時僅使用&#x200B;**彙總**&#x200B;量度。
 
 問：是否會儲存完整 URL、查詢字串或頁面內容？
 
@@ -162,12 +165,12 @@ Adobe Brand Visibility 使用來自您組織授權的 GA4 資料 API 的彙總�
 
 問：是否會回填歷史資料？
 
-是。設定成功後，系統會回填過去四個完整日曆週和目前日曆週的資料。 另請參閱[連結之後](#after-connect)。
+是。 設定成功後，系統會回填過去四個完整日曆週和目前日曆週的資料。 另請參閱[連結之後](#after-connect)。
 
 問：我可以中斷連接或撤銷存取權嗎？
 
-是，隨時都可以。 您可以從 Adobe Brand Visibility 中的 GA4 卡片重新連接其他帳戶或資源，或前往 [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions)，把您 Google 帳戶的 Adobe Brand Visibility 存取權完全撤銷。撤銷存取權會停止提取新資料；先前攝取的彙總資料會保留在 Adobe Brand Visibility 中。
+是，隨時都可以。 您可以從 Adobe Brand Visibility 中的 GA4 卡片重新連接其他帳戶或資源，或前往 [https://myaccount.google.com/permissions](https://myaccount.google.com/permissions)，把您 Google 帳戶的 Adobe Brand Visibility 存取權完全撤銷。 撤銷存取權會停止提取新資料；先前攝取的彙總資料會保留在 Adobe Brand Visibility 中。
 
 問：我的 GA4 資源已連接，但「業務影響」是空的。為什麼？
 
-Adobe Brand Visibility 只會提取 GA4 本身歸因於受支援 LLM 來源/媒體的工作階段 (今日：ChatGPT、Gemini、Copilot、Claude、Perplexity)。即使連線狀態良好，如果您的 GA4 資源尚未在顯示的時間範圍內記錄來自這些來源的轉介工作階段，則儀表板將會是空白的。
+Adobe Brand Visibility 只會提取 GA4 本身歸因於受支援 LLM 來源/媒體的工作階段 (今日：ChatGPT、Gemini、Copilot、Claude、Perplexity)。 即使連線狀態良好，如果您的 GA4 資源尚未在顯示的時間範圍內記錄來自這些來源的轉介工作階段，則儀表板將會是空白的。

@@ -6,29 +6,36 @@ autotag-review: '2026-07-15T17:45:52.167Z'
 TQID: 'https://experienceleague.adobe.com/6D7Xe-ysQOSsNMONyart2HaTfdyQR64l0r3AeFNsOpI'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 388
+workflow-type: tm+mt
+source-wordcount: '388'
 ht-degree: 100%
-
 ---
-
 
 # 記錄轉送：Cloudflare {#log-forwarding-cloudflare}
 
-本頁面詳細說明如何將內容傳遞網路記錄從 Cloudflare 轉送至 Adobe 的 S3 貯體，以收集代理式流量資料。 您將使用 Adobe Brand Visibility 內容傳遞網路設定頁面上線 Adobe Brand Visibility。完成上線流程後，請依照本頁面提供的步驟，在 Cloudflare 儀表板控制台中設定記錄轉送。
+本頁面詳細說明如何將內容傳遞網路記錄從 Cloudflare 轉送至 Adobe 的 S3 貯體，以收集代理式流量資料。 您將使用 Adobe Brand Visibility 內容傳遞網路設定頁面上線 Adobe Brand Visibility。 完成上線流程後，請依照本頁面提供的步驟，在 Cloudflare 儀表板控制台中設定記錄轉送。
 
 ## 步驟 1：在 Adobe Brand Visibility 中上線 {#step-1}
 
@@ -85,7 +92,7 @@ ht-degree: 100%
 
    完成上述步驟後，請選取「**繼續**」。
 
-1. 為了證明所有權，Cloudflare 會將一個檔案傳送至您指定的目標。 若要尋找權杖，請在所有權挑戰檔案的「**概觀**」分頁中按一下「**開啟**」按鈕。 從 Adobe Brand Visibility 內容傳遞網路設定頁面複製所有權權杖，然後貼到 Cloudflare 儀表板中，驗證您對貯體的存取權。輸入所有權權杖並選取「**繼續**」。
+1. 為了證明所有權，Cloudflare 會將一個檔案傳送至您指定的目標。 若要尋找權杖，請在所有權挑戰檔案的「**概觀**」分頁中按一下「**開啟**」按鈕。 從 Adobe Brand Visibility 內容傳遞網路設定頁面複製所有權權杖，然後貼到 Cloudflare 儀表板中，驗證您對貯體的存取權。 輸入所有權權杖並選取「**繼續**」。
 
    <!--![Ownership token](/help/overview/assets/log-forwarding/cloudflare/cloudflare-ownership-token.png)-->
 

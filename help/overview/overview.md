@@ -1,26 +1,31 @@
 ---
 title: Adobe Brand Visibility 概觀
-description: 了解 Adobe Brand Visibility (前身為 LLM Optimizer) 如何在 AI 驅動的搜尋中提高品牌能見度。追蹤提及次數、引用次數和洞察。 立即開始最佳化，以利增進參與度和影響力。
+description: 了解 Adobe Brand Visibility (前身為 LLM Optimizer) 如何在 AI 驅動的搜尋中提高品牌能見度。 追蹤提及次數、引用次數和洞察。 立即開始最佳化，以利增進參與度和影響力。
 feature: Onboarding
 autotag-review: '2026-07-15T18:10:25.350Z'
 TQID: 'https://experienceleague.adobe.com/C-54mDBaDgmIWPOrLhkeUHlK1cXMbX0kRNrJZTC--4c'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: c898dfb2-0885-42fb-b2af-b2d756752646
+    internal-label: Best practices
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+    internal-label: Getting started
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+    internal-label: Content strategy
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 671
+workflow-type: tm+mt
+source-wordcount: '681'
 ht-degree: 100%
-
 ---
-
 
 # Adobe Brand Visibility 概觀
 
@@ -39,11 +44,11 @@ ht-degree: 100%
 
 >[!NOTE]
 >
-> LLM Optimizer 已演進為 Adobe Brand Visibility，在單一工作流程中結合 Adobe 的最佳化功能與 Semrush 的市場情報。客戶現在可以順暢地從了解其在 AI 能見度方面的落差，藉此排定商機的優先順序，以及部署能改善品牌能見度的最佳化內容。
+> LLM Optimizer 已演進為 Adobe Brand Visibility，在單一工作流程中結合 Adobe 的最佳化功能與 Semrush 的市場情報。 客戶現在可以順暢地從了解其在 AI 能見度方面的落差，藉此排定商機的優先順序，以及部署能改善品牌能見度的最佳化內容。
 
 ## Adobe Brand Visibility 是什麼？
 
-Adobe Brand Visibility 是生成式 AI 優先的應用程式並適用於生成式引擎最佳化 (亦稱為回答引擎最佳化)，專門協助各品牌在 AI 驅動的搜尋環境中提升能見度、準確性和影響力。此應用程式可以針對品牌在 AI 生成回答中的品牌存在感進行洞察分析、提供指示性內容建議，並自動執行最佳化修正。
+Adobe Brand Visibility 是生成式 AI 優先的應用程式並適用於生成式引擎最佳化 (亦稱為回答引擎最佳化)，專門協助各品牌在 AI 驅動的搜尋環境中提升能見度、準確性和影響力。 此應用程式可以針對品牌在 AI 生成回答中的品牌存在感進行洞察分析、提供指示性內容建議，並自動執行最佳化修正。
 
 ## Adobe Brand Visibility 功能是什麼？
 
@@ -66,7 +71,7 @@ LLM 最佳化的重要性越來越高：
 
 ## 哪些人應該使用 Adobe Brand Visibility？
 
-生成式引擎最佳化在本質上就必須跨部門運作。Adobe Brand Visibility 的設計從這個角度出發，針對所列的不同人物誌量身打造：
+生成式引擎最佳化在本質上就必須跨部門運作。 Adobe Brand Visibility 的設計從這個角度出發，針對所列的不同人物誌量身打造：
 
 * **行銷經理**&#x200B;要衡量 AI 搜尋中的品牌能見度和行銷活動成效。
 * **SEO 分析人員**&#x200B;要追蹤品牌提及次數、引用次數和其他洞察，作為制定內容策略的參考。

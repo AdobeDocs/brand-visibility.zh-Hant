@@ -6,29 +6,36 @@ autotag-review: '2026-07-15T17:40:31.728Z'
 TQID: 'https://experienceleague.adobe.com/I-FHVzjiUvTwncGnfR2aAV2lOgtyltvac8aRN5LEQoE'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 624
+workflow-type: tm+mt
+source-wordcount: '624'
 ht-degree: 100%
-
 ---
-
 
 # 記錄轉送：Akamai {#log-forwarding-akamai}
 
-本頁面說明如何將內容傳遞網路記錄從 Akamai 轉送至 Adobe 的 S3 貯體，以收集代理式流量資料。 您將使用 Adobe Brand Visibility 內容傳遞網路設定頁面上線 Adobe Brand Visibility。上線流程完成後，請依照本頁面提供的步驟，在 Akamai 控制面板中設定記錄轉送。
+本頁面說明如何將內容傳遞網路記錄從 Akamai 轉送至 Adobe 的 S3 貯體，以收集代理式流量資料。 您將使用 Adobe Brand Visibility 內容傳遞網路設定頁面上線 Adobe Brand Visibility。 上線流程完成後，請依照本頁面提供的步驟，在 Akamai 控制面板中設定記錄轉送。
 
 ## 步驟 1：在 Adobe Brand Visibility 中上線 {#step-1}
 
@@ -62,7 +69,7 @@ ht-degree: 100%
 
 ## 步驟 3：選擇資料參數 {#step-3}
 
-建立串流後，在 Akamai 控制面板上，按一下「**下一步**」以繼續前往「**資料集**」標籤。 依照官方 Akamai 文件中的步驟，選擇[資料參數](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters)。需要填寫 Adobe Brand Visibility 設定中的以下欄位：
+建立串流後，在 Akamai 控制面板上，按一下「**下一步**」以繼續前往「**資料集**」標籤。 依照官方 Akamai 文件中的步驟，選擇[資料參數](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters)。 需要填寫 Adobe Brand Visibility 設定中的以下欄位：
 
 ![Adobe Brand Visibility 設定欄位](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
 
@@ -137,7 +144,7 @@ Akamai 資料集欄位 (包括 ID) 如下所示：
 
    b. 變更&#x200B;**後綴**。 在 Adobe Brand Visibility 設定頁面，複製「**記錄檔案後綴**」下的值。
 
-9. 變更&#x200B;**推播頻率**。在 Adobe Brand Visibility 設定頁面，複製「**記錄間隔**」下的值。
+9. 變更&#x200B;**推播頻率**。 在 Adobe Brand Visibility 設定頁面，複製「**記錄間隔**」下的值。
 
    ![記錄間隔](/help/overview/assets/log-forwarding/akamai/akamai-log-interval.png)
 

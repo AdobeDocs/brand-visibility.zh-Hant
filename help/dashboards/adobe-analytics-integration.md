@@ -6,28 +6,34 @@ autotag-review: '2026-07-15T16:46:49.693Z'
 TQID: 'https://experienceleague.adobe.com/H0p8HV2bf1KuKYqF1ByAF2BpGlb4YScsWDQU5mMkTRY'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
 subfeature_v2:
   - id: e69d5a42-0217-4ca5-9396-a9a826a170da
+    internal-label: Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
+    internal-label: Measurement
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 080ca6ca28d213a151ce524f7fb4056ea0e57c9e
-workflow-type: ht
-source-wordcount: 1175
+workflow-type: tm+mt
+source-wordcount: '1175'
 ht-degree: 100%
-
 ---
-
 
 # Adobe Analytics 整合
 
-Adobe Analytics 整合會將 Adobe Brand Visibility 與您組織的 Adobe Analytics 資料連結，讓您能夠測量 AI 驅動的探索如何轉化為實際的網站參與度和業務成果。整合程序完成後，可於「**業務影響**」標籤下的「**轉介流量**」儀表板中使用資料。
+Adobe Analytics 整合會將 Adobe Brand Visibility 與您組織的 Adobe Analytics 資料連結，讓您能夠測量 AI 驅動的探索如何轉化為實際的網站參與度和業務成果。 整合程序完成後，可於「**業務影響**」標籤下的「**轉介流量**」儀表板中使用資料。
 
 藉由連結分析資料與 AI 能見度洞察，Adobe Brand Visibility 能協助您追蹤：
 
@@ -41,7 +47,7 @@ Adobe Analytics 整合會將 Adobe Brand Visibility 與您組織的 Adobe Analyt
 
 >[!IMPORTANT]
 >
->Adobe Analytics 整合包含在付費 Adobe Brand Visibility 產品方案中。使用免費試用版的客戶在升級至付費產品方案之前，無法連結 Adobe Analytics。
+>Adobe Analytics 整合包含在付費 Adobe Brand Visibility 產品方案中。 使用免費試用版的客戶在升級至付費產品方案之前，無法連結 Adobe Analytics。
 
 ## 將 Adobe Analytics 連結至轉介流量儀表板 {#connect}
 
@@ -54,7 +60,7 @@ Adobe Analytics 整合會將 Adobe Brand Visibility 與您組織的 Adobe Analyt
 * 您的 Adobe Analytics 產品存取權必須包含您要連線的報告套裝。
 * 您必須具備在 Adobe Brand Visibility 中管理設定的權限。
 
-您不需要建立 Adobe Developer Console 專案，也不需要提供技術帳戶、用戶端 ID 或用戶者端密碼。Adobe Brand Visibility 會使用您現有的 Adobe 登入來探索您已有存取權的 Adobe Analytics 公司和報告套裝。
+您不需要建立 Adobe Developer Console 專案，也不需要提供技術帳戶、用戶端 ID 或用戶者端密碼。 Adobe Brand Visibility 會使用您現有的 Adobe 登入來探索您已有存取權的 Adobe Analytics 公司和報告套裝。
 
 1. 開啟「[轉介流量](/help/dashboards/referral-traffic.md)」儀表板。 預設視圖為「**流量洞察**」。
 
@@ -62,19 +68,19 @@ Adobe Analytics 整合會將 Adobe Brand Visibility 與您組織的 Adobe Analyt
 
    ![轉介流量，「業務影響」索引標籤與「連結以檢視業務影響」橫幅](/help/dashboards/assets/referral-traffic-business-impact-connect.png)
 
-1. 選取「**連結 Analytics**」，會自動將您導向至「**品牌管理 > Analytics**」。在分析服務提供者選擇器中，選取「**連結 Adobe Analytics**」。
+1. 選取「**連結 Analytics**」，會自動將您導向至「**品牌管理 > Analytics**」。 在分析服務提供者選擇器中，選取「**連結 Adobe Analytics**」。
 
    ![「品牌管理」中的 Analytics 服務提供者選擇器，以及 Adobe Analytics、Google Analytics 4 和 Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
-1. 選取「**連結 Adobe Analytics**」。如果系統提示，請以可存取網站 IMS 組織和 Adobe Analytics 報告套裝的 Adobe 帳戶登入。
+1. 選取「**連結 Adobe Analytics**」。 如果系統提示，請以可存取網站 IMS 組織和 Adobe Analytics 報告套裝的 Adobe 帳戶登入。
 
    ![使用「連結 Adobe Analytics」按鈕完成 Adobe Analytics 連線步驟](/help/dashboards/assets/brands-management-analytics-connect.png)
 
-1. 如果您的帳戶有多個可用的 Adobe Analytics 公司，請選取擁有您所需報告套裝的公司，然後選取「**繼續**」。如果只有一個符合資格的公司可供使用，Adobe Brand Visibility 會略過此步驟。
+1. 如果您的帳戶有多個可用的 Adobe Analytics 公司，請選取擁有您所需報告套裝的公司，然後選取「**繼續**」。 如果只有一個符合資格的公司可供使用，Adobe Brand Visibility 會略過此步驟。
 
    ![Adobe Analytics 公司選擇器顯示可用的公司](/help/dashboards/assets/brands-management-analytics-choose-company.png)
 
-1. 審閱建議的&#x200B;**報告套裝**&#x200B;和&#x200B;**頁面 URL 維度**，然後選取「**儲存並啟用**」。請注意下列事項：
+1. 審閱建議的&#x200B;**報告套裝**&#x200B;和&#x200B;**頁面 URL 維度**，然後選取「**儲存並啟用**」。 請注意下列事項：
 
    * Adobe Brand Visibility 在可能的狀況下會預先選取建議值；您可以變更任一選取內容。
    * 標準&#x200B;**頁面**&#x200B;維度可做為預設內容使用。
@@ -82,7 +88,7 @@ Adobe Analytics 整合會將 Adobe Brand Visibility 與您組織的 Adobe Analyt
 
    ![報告套裝和頁面 URL 維度審閱畫面，顯示儲存並啟用功能](/help/dashboards/assets/brands-management-analytics-review-settings.png)
 
-1. 儲存後，設定會顯示「**已連結**」狀態。您可以使用「**前往轉介流量儀表板**」返回轉介流量儀表板。 在「**業務影響**」標籤上的「**轉介流量**」中，狀態應顯示為「**已連結 Adobe Analytics**」。
+1. 儲存後，設定會顯示「**已連結**」狀態。 您可以使用「**前往轉介流量儀表板**」返回轉介流量儀表板。 在「**業務影響**」標籤上的「**轉介流量**」中，狀態應顯示為「**已連結 Adobe Analytics**」。
 
    ![Adobe Analytics 設定顯示「已連結」狀態、報告套裝和頁面 URL 維度](/help/dashboards/assets/brands-management-analytics-connected.png)
 
@@ -115,7 +121,7 @@ AI 能見度只是其中一個環節。 若要了解您的最佳化努力是否�
 
 ### 設定
 
-在設定期間，您會定義 Adobe Brand Visibility 在進行 Adobe Analytics 資料收錄時所使用的報告套裝和頁面維度。頁面維度可以是標準 `variables/page` 對應或自訂 `eVar`，取決於您的報告套裝。
+在設定期間，您會定義 Adobe Brand Visibility 在進行 Adobe Analytics 資料收錄時所使用的報告套裝和頁面維度。 頁面維度可以是標準 `variables/page` 對應或自訂 `eVar`，取決於您的報告套裝。
 
 ### LLM 流量辨識方式
 
@@ -165,7 +171,7 @@ Adobe Brand Visibility 會收錄下列資料：
 
 問：試用版期間是否能使用 Adobe Analytics 整合？
 
-否。此整合功能僅供 Adobe Brand Visibility 付費客戶使用。
+否。 此整合功能僅供 Adobe Brand Visibility 付費客戶使用。
 
 問：會收集或儲存哪些資料？
 
@@ -173,7 +179,7 @@ Adobe Brand Visibility 會收錄下列資料：
 
 問：資料收錄方式為何？
 
-您的組織授權 Adobe Brand Visibility 查詢 Adobe Analytics API。您可以透過這些 API 使用與 LLM 來源一致的轉介流量。
+您的組織授權 Adobe Brand Visibility 查詢 Adobe Analytics API。 您可以透過這些 API 使用與 LLM 來源一致的轉介流量。
 
 問：資料重新整理的頻率為何？
 
@@ -181,7 +187,7 @@ Adobe Brand Visibility 會收錄下列資料：
 
 問：原始點擊層級資料是否儲存在 Adobe Brand Visibility 中？
 
-不是。了解流量模式和趨勢時僅使用&#x200B;**彙總**&#x200B;量度。
+不是。 了解流量模式和趨勢時僅使用&#x200B;**彙總**&#x200B;量度。
 
 問：是否會儲存完整 URL、查詢字串或頁面內容？
 
@@ -201,4 +207,4 @@ Adobe Brand Visibility 會收錄下列資料：
 
 問：是否會回填歷史資料？
 
-是。設定成功後，系統會回填過去四個完整日曆週和目前日曆週的資料。 另請參閱[連結之後](#after-connect)。
+是。 設定成功後，系統會回填過去四個完整日曆週和目前日曆週的資料。 另請參閱[連結之後](#after-connect)。

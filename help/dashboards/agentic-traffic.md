@@ -6,22 +6,26 @@ autotag-review: '2026-07-15T17:38:14.233Z'
 TQID: 'https://experienceleague.adobe.com/4pvsCwqZXkX7xOJWqKge6rkJYaAq27cSjLeTxaA4ysM'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1253
+workflow-type: tm+mt
+source-wordcount: '1253'
 ht-degree: 100%
-
 ---
-
 
 # 代理式流量 {#agentic-traffic}
 
@@ -48,7 +52,7 @@ ht-degree: 100%
 
 關於使用客戶管理的內容傳遞網路 (BYOCDN) 時進行記錄轉送的詳細資訊，請參閱 [BYOCDN 記錄轉送概觀](/help/overview/log-forwarding/log-forwarding-overview.md)
 
-Adobe Brand Visibility 會處理內容傳遞網路記錄中的部分欄位。雖然原始記錄欄位名稱會因內容傳遞網路提供者而異，這些名稱經過標準化後，呈現如下：
+Adobe Brand Visibility 會處理內容傳遞網路記錄中的部分欄位。 雖然原始記錄欄位名稱會因內容傳遞網路提供者而異，這些名稱經過標準化後，呈現如下：
 
 * URL (路徑和查詢參數)
 * 使用者代理

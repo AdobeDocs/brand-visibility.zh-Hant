@@ -6,33 +6,40 @@ autotag-review: '2026-07-15T18:07:16.514Z'
 TQID: 'https://experienceleague.adobe.com/Hp5j1st4fkfiBVKTTL-eHQX6Ovmw61-2hX2g1T8Ui8Y'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+    internal-label: Getting started
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+    internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1234
+workflow-type: tm+mt
+source-wordcount: '1234'
 ht-degree: 100%
-
 ---
-
 
 # 快速開始
 
-若要開始使用 Adobe Brand Visibility，請完成上線程序。然後，請自訂類別、主題和提示，設定內容傳遞網路記錄轉送並開啟[儀表板](/help/dashboards/dashboards-overview.md)，即可獲得更完整的洞察。
+若要開始使用 Adobe Brand Visibility，請完成上線程序。 然後，請自訂類別、主題和提示，設定內容傳遞網路記錄轉送並開啟[儀表板](/help/dashboards/dashboards-overview.md)，即可獲得更完整的洞察。
 
 >[!NOTE]
 >
->LLM Optimizer 已演進為 Adobe Brand Visibility，在單一工作流程中結合 Adobe 的最佳化功能與 Semrush 的市場情報。客戶現在可以順暢地從了解其在 AI 可見度方面的落差，藉此排定商機的優先順序，以及部署能改善品牌可見度的最佳化內容。
+>LLM Optimizer 已演進為 Adobe Brand Visibility，在單一工作流程中結合 Adobe 的最佳化功能與 Semrush 的市場情報。 客戶現在可以順暢地從了解其在 AI 可見度方面的落差，藉此排定商機的優先順序，以及部署能改善品牌可見度的最佳化內容。
 
 
 ## 品牌導向體驗 {#brand-centric-experience}
@@ -45,7 +52,7 @@ ht-degree: 100%
 
 ### 允許 Adobe Brand Visibility 存取公開頁面
 
-為了提供精確的內容和技術建議，Adobe Brand Visibility 需要存取您的公開頁面。而這項操作是透過安全內部爬蟲 (Spacecat/1.0 使用者代理) 所完成。
+為了提供精確的內容和技術建議，Adobe Brand Visibility 需要存取您的公開頁面。 而這項操作是透過安全內部爬蟲 (Spacecat/1.0 使用者代理) 所完成。
 
 設定要求：
 
@@ -66,7 +73,7 @@ ht-degree: 100%
 
 若要啟用試用版，您身為 AEM Cloud 客戶，可以執行下列動作：
 
-* 導覽至 [Experience Hub](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/experience-hub/experience-hub)，並使用產品公告卡片啟用 Adobe Brand Visibility。選取「**試用 Adobe Brand Visibility**」後，您會重新導向至 [https://abv.adobe.com](https://abv.adobe.com)。透過 IMS 登入，然後輸入網域和品牌名稱，開始上線程序。
+* 導覽至 [Experience Hub](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/experience-hub/experience-hub)，並使用產品公告卡片啟用 Adobe Brand Visibility。 選取「**試用 Adobe Brand Visibility**」後，您會重新導向至 [https://abv.adobe.com](https://abv.adobe.com)。 透過 IMS 登入，然後輸入網域和品牌名稱，開始上線程序。
 * 或者直接前往 [https://abv.adobe.com](https://abv.adobe.com) 並登入。
 
 ![Adobe 品牌能見度試用版](/help/overview/assets/llm-trial.png)
@@ -114,11 +121,11 @@ Adobe Analytics 和 Adobe Customer Journey Analytics 的客戶會在 Experience 
 
 也可以在邊緣架構部署最佳化。 若要了解更多相關資訊，請參閱[邊緣架構最佳化 - 常見問題](/help/dashboards/optimize-at-edge/overview.md#frequently-asked-questions)。
 
-此外，若要進行流量分析，請設定[內容傳遞網路記錄轉送](#step-4)。Adobe Brand Visibility 需要利用代理式和轉介流量的品牌存在感資料與洞察，才能確認機會並提供能提高 AI 能見度的規範性建議。
+此外，若要進行流量分析，請設定[內容傳遞網路記錄轉送](#step-4)。 Adobe Brand Visibility 需要利用代理式和轉介流量的品牌存在感資料與洞察，才能確認機會並提供能提高 AI 能見度的規範性建議。
 
 ### 非 AEM Cloud 客戶
 
-您組織的業務合約定案後，您便會以組織選取的網域上線至 Adobe Brand Visibility。上線完成後，請登入 [https://abv.adobe.com](https://abv.adobe.com)。
+您組織的業務合約定案後，您便會以組織選取的網域上線至 Adobe Brand Visibility。 上線完成後，請登入 [https://abv.adobe.com](https://abv.adobe.com)。
 
 ## 第 2 步：自訂類別、主題和提示 {#step-2-customize-categories-topics-and-prompts}
 
@@ -128,7 +135,7 @@ Adobe Analytics 和 Adobe Customer Journey Analytics 的客戶會在 Experience 
 
 您可以新增類別、主題和提示，如下所示：
 
-* **類別** - 導覽至「**品牌管理**」，然後按一下「**類別**」。類別是在全域層級定義，並套用至「品牌管理」下的所有品牌。
+* **類別** - 導覽至「**品牌管理**」，然後按一下「**類別**」。 類別是在全域層級定義，並套用至「品牌管理」下的所有品牌。
 
   ![在導覽中使用類別的品牌管理](/help/assets/brand-centric-experience/llmo-app-shell.png)
 

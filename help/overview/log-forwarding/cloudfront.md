@@ -6,30 +6,38 @@ autotag-review: '2026-07-15T17:47:22.372Z'
 TQID: 'https://experienceleague.adobe.com/0aPeInYmcNRZLHUdABG2cEpT-dXb6GhEMoNUqMLMusY'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
   - id: e69d5a42-0217-4ca5-9396-a9a826a170da
+    internal-label: Configuration
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 473
+workflow-type: tm+mt
+source-wordcount: '473'
 ht-degree: 100%
-
 ---
-
 
 # 記錄轉送：CloudFront {#log-forwarding-cloudfront}
 
-本頁面說明如何將內容傳遞網路記錄從 CloudFront 轉送至 Adobe 的 S3 貯體，以收集代理式流量資料。 您將使用 Adobe Brand Visibility 內容傳遞網路設定頁面上線 Adobe Brand Visibility。完成上線流程後，請依照本頁面提供的步驟，在 CloudFront 儀表板控制台中設定記錄轉送。
+本頁面說明如何將內容傳遞網路記錄從 CloudFront 轉送至 Adobe 的 S3 貯體，以收集代理式流量資料。 您將使用 Adobe Brand Visibility 內容傳遞網路設定頁面上線 Adobe Brand Visibility。 完成上線流程後，請依照本頁面提供的步驟，在 CloudFront 儀表板控制台中設定記錄轉送。
 
 ## 步驟 1：在 Adobe Brand Visibility 中上線 {#step-1}
 
@@ -95,7 +103,7 @@ ht-degree: 100%
 
 ## 啟用跨帳戶傳遞的標準記錄 {#cross-account}
 
-**來源帳戶** (具有 CloudFront 分發) 傳送存取記錄至&#x200B;**目標帳戶** (Adobe Brand Visibility 內容傳遞網路設定頁面中顯示的 S3 貯體)。兩個帳戶都必須有正確的權限。
+**來源帳戶** (具有 CloudFront 分發) 傳送存取記錄至&#x200B;**目標帳戶** (Adobe Brand Visibility 內容傳遞網路設定頁面中顯示的 S3 貯體)。 兩個帳戶都必須有正確的權限。
 
 例如：來源帳戶 `111111111111` 將記錄傳送到目標帳戶 `222222222222` 中的 S3 貯體。 您可以使用 [AWS 命令列介面](https://aws.amazon.com/cli/)。
 

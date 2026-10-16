@@ -6,23 +6,28 @@ autotag-review: '2026-07-15T16:47:24.291Z'
 TQID: 'https://experienceleague.adobe.com/ObmJKEvR9-ovzugCtAsRkcUBemcsMw6cNwizkuKYPcc'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+    internal-label: Content optimization
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 746
+workflow-type: tm+mt
+source-wordcount: '746'
 ht-degree: 100%
-
 ---
-
 
 # 新增相關常見問題集
 
@@ -42,7 +47,7 @@ ht-degree: 100%
 
 ## 運作方式
 
-Adobe Brand Visibility 會根據您品牌的提示集，識別缺少常見問題集內容或內容不足的高流量頁面。受影響的 URL 會出現在&#x200B;**「目前建議」**&#x200B;分頁標籤的&#x200B;**「有建議項目的 URL」**&#x200B;表格中，而您可以顯示資料列來檢視各個建議。
+Adobe Brand Visibility 會根據您品牌的提示集，識別缺少常見問題集內容或內容不足的高流量頁面。 受影響的 URL 會出現在&#x200B;**「目前建議」**&#x200B;分頁標籤的&#x200B;**「有建議項目的 URL」**&#x200B;表格中，而您可以顯示資料列來檢視各個建議。
 
 ![目前建議上的有建議項目的 URL，已顯示的資料列包含常見問題集提示與 AI 生成回答](/help/dashboards/opportunities/assets/add-relevant-faqs-expand.png)
 

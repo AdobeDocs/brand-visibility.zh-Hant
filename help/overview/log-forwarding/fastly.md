@@ -6,29 +6,36 @@ autotag-review: '2026-07-15T17:51:11.580Z'
 TQID: 'https://experienceleague.adobe.com/HPUxzfbvA4DtdNmjgTMvVVv-WqtjPcAUeZmg8JdvL-s'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 390
+workflow-type: tm+mt
+source-wordcount: '390'
 ht-degree: 100%
-
 ---
-
 
 # 記錄轉送：Fastly {#log-forwarding-fastly}
 
-本頁面說明如何將內容傳遞網路記錄從 Fastly 轉送至 Adobe 的 S3 貯體，以收集代理式流量資料。 您將使用 Adobe Brand Visibility 內容傳遞網路設定頁面上線 Adobe Brand Visibility。完成上線流程後，請依照本頁面提供的步驟，在 Fastly 網頁控制台中設定記錄轉送。
+本頁面說明如何將內容傳遞網路記錄從 Fastly 轉送至 Adobe 的 S3 貯體，以收集代理式流量資料。 您將使用 Adobe Brand Visibility 內容傳遞網路設定頁面上線 Adobe Brand Visibility。 完成上線流程後，請依照本頁面提供的步驟，在 Fastly 網頁控制台中設定記錄轉送。
 
 ## 步驟 1：在 Adobe Brand Visibility 中上線 {#step-1}
 
@@ -63,10 +70,10 @@ ht-degree: 100%
 | **放置環境** | 預設 |
 | **記錄格式** | 使用以下&#x200B;**記錄格式字串**&#x200B;區段中顯示的記錄格式字串。 |
 | **時間戳記格式** | `%Y-%m-%dT%H:%M:%S.000` |
-| **貯體名稱** | 複製 Adobe Brand Visibility 設定頁面中的「**貯體名稱**」。![貯體名稱](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
-| **網域** | 複製 Adobe Brand Visibility 設定頁面中的「**網域名稱**」。![網域名稱](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
+| **貯體名稱** | 複製 Adobe Brand Visibility 設定頁面中的「**貯體名稱**」。 ![貯體名稱](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
+| **網域** | 複製 Adobe Brand Visibility 設定頁面中的「**網域名稱**」。 ![網域名稱](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
 | **存取方法** | **使用者認證** |
-| **使用者認證** | 複製 Adobe Brand Visibility 設定頁面中的「**存取金鑰**」和「**秘密金鑰**」。![存取金鑰](/help/overview/assets/log-forwarding/common/access-keys.png) |
+| **使用者認證** | 複製 Adobe Brand Visibility 設定頁面中的「**存取金鑰**」和「**秘密金鑰**」。 ![存取金鑰](/help/overview/assets/log-forwarding/common/access-keys.png) |
 | **時段** | `300` |
 
 **記錄格式字串：**
@@ -83,7 +90,7 @@ ht-degree: 100%
 
 | 欄位 | 說明 |
 | --- | --- |
-| **路徑** | 複製 Adobe Brand Visibility 設定頁面的&#x200B;**路徑**。![路徑](/help/overview/assets/log-forwarding/fastly/fastly-path.png) |
+| **路徑** | 複製 Adobe Brand Visibility 設定頁面的&#x200B;**路徑**。 ![路徑](/help/overview/assets/log-forwarding/fastly/fastly-path.png) |
 | **選取記錄行格式** | 空白 |
 | **壓縮** | Gzip |
 | **備援層級** | 標準 |

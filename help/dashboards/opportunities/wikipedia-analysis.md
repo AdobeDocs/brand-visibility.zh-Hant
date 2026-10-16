@@ -6,22 +6,26 @@ autotag-review: '2026-07-15T18:00:40.599Z'
 TQID: 'https://experienceleague.adobe.com/6hIopMgj9ZrnFAV3XqzS1XIotYtBZc4GTKlcLbl8uiU'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
 subfeature_v2:
   - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+    internal-label: Offsite
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 984
+workflow-type: tm+mt
+source-wordcount: '984'
 ht-degree: 100%
-
 ---
-
 
 # 維基百科分析
 
@@ -41,7 +45,7 @@ ht-degree: 100%
 
 ## 運作方式
 
-Adobe Brand Visibility 會抓取貴公司的維基百科頁面內容，並針對一組依業務類別自動識別的業界競爭者進行比較。此機會針對每個維度計算您與業界平均值之間的差距，並根據支援資料來源提出具體且優先處理的建議。
+Adobe Brand Visibility 會抓取貴公司的維基百科頁面內容，並針對一組依業務類別自動識別的業界競爭者進行比較。 此機會針對每個維度計算您與業界平均值之間的差距，並根據支援資料來源提出具體且優先處理的建議。
 
 結果會顯示於三個標籤中：**「建議與指引」**、**「市場比較」**&#x200B;以及&#x200B;**「您的文章」**。
 
@@ -125,11 +129,11 @@ Adobe Brand Visibility 會抓取貴公司的維基百科頁面內容，並針對
 
 **我該如何編輯維基百科頁面？**
 
-維基百科的編輯必須直接在維基百科上進行，並遵循其[編輯準則](https://zh.wikipedia.org/wiki/Wikipedia:Editing_policy)。 Adobe Brand Visibility 會提供您所需的具體建議與資料來源，但實際編輯仍需在維基百科上完成。如果您的文章因語氣問題而被標記，請先審閱維基百科的[中立觀點政策](https://zh.wikipedia.org/wiki/Wikipedia:Neutral_point_of_view)，再進行修改。
+維基百科的編輯必須直接在維基百科上進行，並遵循其[編輯準則](https://zh.wikipedia.org/wiki/Wikipedia:Editing_policy)。 Adobe Brand Visibility 會提供您所需的具體建議與資料來源，但實際編輯仍需在維基百科上完成。 如果您的文章因語氣問題而被標記，請先審閱維基百科的[中立觀點政策](https://zh.wikipedia.org/wiki/Wikipedia:Neutral_point_of_view)，再進行修改。
 
 **我可以直接從 Adobe Brand Visibility 套用建議嗎？**
 
-不能直接套用，維基百科的編輯必須直接在維基百科上進行。Adobe Brand Visibility 會明確指出需要修正的內容、為何重要，以及可支援這些修改的資料來源位置。
+不能直接套用，維基百科的編輯必須直接在維基百科上進行。 Adobe Brand Visibility 會明確指出需要修正的內容、為何重要，以及可支援這些修改的資料來源位置。
 
 **分析多久會更新一次？**
 

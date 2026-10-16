@@ -6,23 +6,28 @@ autotag-review: '2026-07-15T18:05:26.973Z'
 TQID: 'https://experienceleague.adobe.com/L1Aqqdbs-aPaX0Qj0ekHaQHjx0713gZfY740wIwAtRY'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
+    internal-label: Referral traffic
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
+    internal-label: Privacy
 source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
-workflow-type: ht
-source-wordcount: 741
+workflow-type: tm+mt
+source-wordcount: '741'
 ht-degree: 100%
-
 ---
-
 
 # 轉介流量
 
@@ -38,7 +43,7 @@ ht-degree: 100%
 <!-- -->
 
 >[!NOTE]
->為您的組織啟用 CJA 後，您也可以連線 **Customer Journey Analytics** (CJA)，藉以填入&#x200B;**業務影響**&#x200B;索引標籤內容。請參閱 [Customer Journey Analytics 整合](/help/dashboards/customer-journey-analytics-integration.md)了解進一步資訊。
+>為您的組織啟用 CJA 後，您也可以連線 **Customer Journey Analytics** (CJA)，藉以填入&#x200B;**業務影響**&#x200B;索引標籤內容。 請參閱 [Customer Journey Analytics 整合](/help/dashboards/customer-journey-analytics-integration.md)了解進一步資訊。
 
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 
