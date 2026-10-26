@@ -26,15 +26,33 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 949dd9469d14fc81a231996fbec702a42bca5a18
-workflow-type: ht
-source-wordcount: '3369'
-ht-degree: 100%
+source-git-commit: 8e3bbe89acd73a3ae67b81b39c44d53e326222ec
+workflow-type: tm+mt
+source-wordcount: '3516'
+ht-degree: 96%
 ---
 
 # 發行說明
 
 Adobe Brand Visibility 會定期更新，提供新功能、增強功能並修正錯誤。 請審閱以下發行說明，了解各個版本的變更內容。
+
+## 2026-10-23
+
+**新增功能：**
+
+* **提示庫**
+  * **付費客戶的自訂標籤** — 提示資料庫中的自訂標籤現在可供所有付費的Adobe Brand Visibility客戶使用，因此您可以標籤提示，以根據您自己的分類來組織大型提示資料庫。
+* **機會與機會工作區**
+  * **實驗完成通知** — 在Opportunity Workspace中，您現在會在實驗完成時收到通知，其中會有一個直接指向其結果的連結，因此您不必再往回檢視。
+
+## 錯誤修正
+
+* 修正了提示庫CSV檔案中的巢狀標籤階層因試算表編碼而損毀的問題。
+* 修正URL Inspector針對來自共用主機名稱之地區網站的請求使用錯誤品牌的問題。
+* 修正摘要機會顯示錯誤的高潛在URL篩選和計數，並移除清單上的顯示上限。 部署和復原限制現在會計為唯一URL。
+* 已修正Opportunity Workspace中錯誤傳回「已修正」狀態的復原建議。
+* 多項本地化修正。
+
 
 ## 2026-10-09
 
