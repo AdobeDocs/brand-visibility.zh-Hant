@@ -19,7 +19,7 @@ ht-degree: 69%
 1. 比較最佳化前後的結果。
 1. 產生機會工作區的影響分析。
 
-此工作流程提供端到端最佳化體驗，從建議到可測量的影響，只需最少的手動工作。 [檢視示範逐步說明](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work)。
+此工作流程提供端到端最佳化體驗，從建議到可測量的影響，只需最少的手動工作。 [檢視示範逐步說明](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work)。
 
 ![機會工作區中的策略卡片，顯示已完成復原內容能見度策略的主要結果和最佳化程序](/help/dashboards/opportunities/assets/impact-measurement-engine-overview.png)
 
