@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 84fb5f9c8c30ef1d8f781350e8891b17b62c46bf
+source-git-commit: ba8633ee723c87e2a36d0f6e25f9ff47fc425353
 workflow-type: tm+mt
-source-wordcount: '1365'
+source-wordcount: '1366'
 ht-degree: 83%
 ---
 
@@ -91,11 +91,9 @@ Content AI服務會分析公開可用的內容，以建立知識庫，為常見�
 
 #### 疑難排解存取問題
 
-如果控制面板中的內容可見度顯示低下或缺少預期的建議，請確認Adobe Brand Visibility可存取您的公開頁面。
+如果控制面板中的內容可見度顯示低下或缺少預期的建議，請確認Adobe Brand Visibility可存取您的公開頁面。限制存取是不完整索引的常見原因，並可能影響常見問題集、品牌宣告事實檢查和內容建議等功能。
 
-限制存取是不完整索引的常見原因，並可能影響常見問題集、品牌宣告事實檢查和內容建議等功能。
-
-請確定您網站適用的存取控制組態允許使用上述`Spacecat/1.0`使用者代理程式和IP位址。
+此外，請確定您網站適用的存取控制組態允許上述`Spacecat/1.0`使用者代理程式和IP位址。
 
 ## 步驟 1：將您的品牌名稱和網域上線 {#step-1-onboard-your-domain}
 
