@@ -25,17 +25,13 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 3ac176f6fb8f593a826b2bc721f8c3b0fadee327
 workflow-type: tm+mt
-source-wordcount: '779'
+source-wordcount: '744'
 ht-degree: 100%
 ---
 
 # 新增多媒體逐字稿摘要
-
->[!NOTE]
->
-> **搶先體驗** —「新增多媒體逐字稿摘要」功能目前處於搶先體驗階段。 隨著此功能逐漸成熟，其可用性、適用資格及部分工作流程可能會有所變更。 如果您對存取權有任何疑問，請聯絡您的 Adobe 帳戶團隊。
 
 「新增多媒體逐字稿摘要」機會可識別重要資訊位於影片或其他媒體內，但是缺乏 AI 代理可讀取的逐字稿或簡短文字摘要的頁面。 此機會引進以媒體內容及周邊頁面內容為基礎的 **AI 生成逐字稿摘要**。 此機會將多媒體內容變成 AI 代理可理解的形式，協助復原原本可能被遺漏的重要品牌資訊。
 
