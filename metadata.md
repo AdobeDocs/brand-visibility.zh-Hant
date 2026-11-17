@@ -8,7 +8,7 @@ usetq: true
 type: Documentation
 description: 品牌可見度檔案。
 mini-toc-levels: 2
-git-repo: https://github.com/AdobeDocs/brand-visibility.en
+git-repo: https://github.com/AdobeDocs/brand-visibility.zh-Hant
 index: true
 nudge: true
 recommendations: noDisplay
