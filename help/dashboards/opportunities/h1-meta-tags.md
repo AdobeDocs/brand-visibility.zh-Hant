@@ -19,19 +19,15 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
+source-git-commit: 88dec749b0c30e7f86b28209f865e5a327788033
 workflow-type: tm+mt
-source-wordcount: '1630'
+source-wordcount: '1613'
 ht-degree: 0%
 ---
 
 # H1與Meta標籤
 
 您的H1標題、頁面標題和中繼說明是搜尋引擎為瞭解頁面的內容所讀取的第一個專案。 清晰、目標明確的標籤可協助您的頁面針對重要搜尋進行排名，以及從搜尋結果中獲得更多點按。 排名對AI答案也非常重要：對於某些提示，AI答案引擎會執行自己的網頁搜尋來尋找來源，因此更容易找到對這些搜尋排名良好的頁面。 當這些標籤遺失或太長且模糊時，即使是有價值的頁面也會被忽略。 H1和Meta標籤會尋找具有最大改善空間的頁面，並建議為標籤進行重寫。 它同時支援SEO （傳統搜尋中的排名）和GEO （產生式引擎最佳化：讓AI回答引擎在搜尋網頁時探索）。
-
->[!NOTE]
->
->此機會目前處於Beta版。 在Adobe Brand Visibility中，它會顯示為&#x200B;**[Beta]最佳化H1與中繼資料**。
 
 ## 使用H1與Meta標籤的需求
 
