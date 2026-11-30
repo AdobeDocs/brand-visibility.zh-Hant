@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: 透過 Adobe Brand Visibility 提升您的品牌。 追蹤提及次數、揭露洞察，並主導 AI 驅動的搜尋。 掌控您的能見度，馬上開始最佳化！
 color: red
-source-git-commit: 436cbb368799083eadcb0d6a75c42cbd4538d42d
+source-git-commit: 2ca46fa9167d0a39c25f4f73915f33578efa831b
 workflow-type: tm+mt
-source-wordcount: '238'
-ht-degree: 98%
+source-wordcount: '250'
+ht-degree: 94%
 ---
 
 # Adobe Brand Visibility {#using}
@@ -23,6 +23,10 @@ ht-degree: 98%
   + [儀表板概觀](/help/dashboards/dashboards-overview.md)
   + [AI 能見度](/help/dashboards/ai-visibility.md)
   + [提示管理](/help/dashboards/prompt-management.md)
+  + [總覽儀表板](/help/dashboards/overview-dashboard.md)
+  + ABV MCP{#mcp}
+    + [ABV MCP](/help/dashboards/abv-mcp.md)
+    + [詢問ABV正在執行](/help/dashboards/abv-mcp/ask-abv-in-action.md)
   + 品牌能見度{#brand-visibility}
     + [品牌能見度概觀](/help/dashboards/brand-visibility-overview.md)
     + [品牌存在感 (由 Semrush 支援)](/help/dashboards/brand-presence-semrush.md)
@@ -50,6 +54,7 @@ ht-degree: 98%
     + [擴充產品目錄](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [擴充產品詳細資訊頁面](/help/dashboards/opportunities/enrich-product-detail-pages.md)
     + [H1和Meta標籤](/help/dashboards/opportunities/h1-meta-tags.md)
+  + [自訂檢視](/help/dashboards/custom-views.md)
   + [品牌管理](/help/dashboards/brands-management.md)
   + [客戶設定](/help/dashboards/customer-configuration.md)
   + [協作](/help/dashboards/collaboration.md)
