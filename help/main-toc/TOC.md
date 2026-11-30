@@ -3,9 +3,9 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: 透過 Adobe Brand Visibility 提升您的品牌。 追蹤提及次數、揭露洞察，並主導 AI 驅動的搜尋。 掌控您的能見度，馬上開始最佳化！
 color: red
-source-git-commit: bbcea4183f0383e8131e5786211361cc753efc65
+source-git-commit: a168d72c35c25af95c72262e861d7b9fbca7b31e
 workflow-type: tm+mt
-source-wordcount: '246'
+source-wordcount: '248'
 ht-degree: 95%
 ---
 
@@ -53,6 +53,7 @@ ht-degree: 95%
     + [擴充產品目錄](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [擴充產品詳細資訊頁面](/help/dashboards/opportunities/enrich-product-detail-pages.md)
     + [H1和Meta標籤](/help/dashboards/opportunities/h1-meta-tags.md)
+  + [自訂檢視](/help/dashboards/custom-views.md)
   + [品牌管理](/help/dashboards/brands-management.md)
   + [客戶設定](/help/dashboards/customer-configuration.md)
   + [協作](/help/dashboards/collaboration.md)
