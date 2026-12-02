@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 4919b6b556b3357a054ae01a3f7c15cfa6821afc
 workflow-type: tm+mt
-source-wordcount: '1270'
-ht-degree: 100%
+source-wordcount: '1288'
+ht-degree: 96%
 ---
 
 # 擴充產品目錄
@@ -39,10 +39,6 @@ LLM 會嘗試將產品屬性與實際價值、使用案例及購物者意圖建�
 - **代理式流量**：網站上由自主 AI 代理 (例如由 LLM 驅動的助理或機器人) 代表使用者發起並驅動，用於搜尋內容、擷取內容或與內容互動的總造訪次數與互動量。
 
 ![擴充產品目錄儀表板](/help/dashboards/opportunities/assets/enrich-product-catalog-overview.png)
-
->[!NOTE]
->
->此機會目前處於 Beta 階段，可由 Adobe Commerce 客戶啟用。 請洽詢您的客戶經理，以取得 Beta 版的存取權。
 
 ## 運作方式
 
@@ -77,11 +73,11 @@ Adobe Commerce 目錄代理會讀取您的產品目錄資料，並分析每個�
 
 審閱並選擇性編輯所選產品的建議後，按一下&#x200B;**「部署最佳化項目」**&#x200B;將已更新的產品名稱和說明發佈到您的 Adobe Commerce 目錄。 確認對話框會顯示已選取的產品和已套用的變更。 確認後，結果畫面會確認哪些產品已成功更新。
 
-由於擴充項目會直接套用至 Adobe Commerce 目錄，因此所有使用該目錄的管道都能立即取得更新後的產品名稱與說明，包括店面、廣告摘要，以及任何直接的 LLM 產品整合。 這可確保產品出現的每個管道都能傳達一致的高品質資訊。
+由於擴充項目會直接套用至 Adobe Commerce 目錄，因此所有使用該目錄的管道都能立即取得更新後的產品名稱與說明，包括店面、廣告摘要，以及任何直接的 LLM 產品整合。 這可確保產品出現的每個管道都能傳達一致的高品質資訊。 請參閱[Adobe Commerce檔案](https://experienceleague.adobe.com/zh-hant/docs/commerce/abv-integration/enrich-products/enrich-product-catalog)，深入瞭解Commerce Admin中的目錄擴充。
 
 >[!NOTE]
 >
->目錄擴充功能需要將 Adobe Brand Visibility 連接到 Adobe Commerce。 如果您的 Commerce 執行個體尚未連接至 Adobe Brand Visibility，系統會在套用擴充項目之前將您導向連線設定。
+>目錄擴充功能需要將 Adobe Brand Visibility 連接到 Adobe Commerce。 如果您的 Commerce 執行個體尚未連接至 Adobe Brand Visibility，系統會在套用擴充項目之前將您導向連線設定。 [深入瞭解](../adobe-commerce-integration.md)如何將Adobe Commerce on Cloud或Adobe Commerce Optimizer連線至Adobe Brand Visibility。
 
 ![套用擴充項目對話框](/help/dashboards/opportunities/assets/enrich-product-catalog-deploy.png)
 

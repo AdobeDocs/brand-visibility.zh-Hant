@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 2d7e602237eaca26edfca66190c0afac2302bcbe
 workflow-type: tm+mt
-source-wordcount: '1216'
-ht-degree: 100%
+source-wordcount: '1234'
+ht-degree: 98%
 ---
 
 # 擴充產品詳細資訊頁面
@@ -44,7 +44,7 @@ AI 代理只能推薦其能完全理解的產品。 在大多數電商店面平�
 
 ![擴充產品詳細資訊頁面儀表板](/help/dashboards/opportunities/assets/enrich-product-detail-pages-overview.png)
 
-此機會可透過](https://experienceleague.adobe.com/zh-hant/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge)邊緣最佳化[進行最佳化。 最佳化項目只會提供給 AI 代理，不會影響真人訪客 (僅對機器人傳遞)，並在內容傳遞網路層進行套用且無需變更 CMS 或產品目錄，無需開發人員參與即可在數分鐘內生效，因此成為大型產品目錄快速且低風險的部署方式。
+此機會可透過[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge)邊緣最佳化進行最佳化。 最佳化項目只會提供給 AI 代理，不會影響真人訪客 (僅對機器人傳遞)，並在內容傳遞網路層進行套用且無需變更 CMS 或產品目錄，無需開發人員參與即可在數分鐘內生效，因此成為大型產品目錄快速且低風險的部署方式。
 
 ## 運作方式
 
@@ -78,7 +78,7 @@ Adobe Commerce 目錄代理會讀取您的完整產品目錄資料，包括：�
 >
 >部署最佳化項目需要 (1) 將 Adobe Brand Visibility 連接至 Adobe Commerce，以及 (2) 完成邊緣最佳化上線流程。
 
-如果您的 Commerce 執行個體尚未連接至 Adobe Brand Visibility，系統會在套用擴充項目之前將您導向連線設定。
+如果您的 Commerce 執行個體尚未連接至 Adobe Brand Visibility，系統會在套用擴充項目之前將您導向連線設定。 [深入瞭解](../adobe-commerce-integration.md)如何將Adobe Commerce on Cloud或Adobe Commerce Optimizer連線至Adobe Brand Visibility。
 
 如果您尚未上線，按一下&#x200B;**「部署最佳化項目」**，系統便會將您導向上線流程。 如需了解邊緣最佳化的運作方式、支援的內容傳遞網路提供者和上線流程的完整詳細資訊，請參閱[邊緣最佳化](https://experienceleague.adobe.com/zh-hant/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge)頁面。
 
