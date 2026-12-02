@@ -44,7 +44,7 @@ AI 代理只能推薦其能完全理解的產品。 在大多數電商店面平�
 
 ![擴充產品詳細資訊頁面儀表板](/help/dashboards/opportunities/assets/enrich-product-detail-pages-overview.png)
 
-此機會可透過](https://experienceleague.adobe.com/zh-hant/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge)邊緣最佳化[進行最佳化。 最佳化項目只會提供給 AI 代理，不會影響真人訪客 (僅對機器人傳遞)，並在內容傳遞網路層進行套用且無需變更 CMS 或產品目錄，無需開發人員參與即可在數分鐘內生效，因此成為大型產品目錄快速且低風險的部署方式。
+此機會可透過[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge)邊緣最佳化進行最佳化。 最佳化項目只會提供給 AI 代理，不會影響真人訪客 (僅對機器人傳遞)，並在內容傳遞網路層進行套用且無需變更 CMS 或產品目錄，無需開發人員參與即可在數分鐘內生效，因此成為大型產品目錄快速且低風險的部署方式。
 
 ## 運作方式
 
