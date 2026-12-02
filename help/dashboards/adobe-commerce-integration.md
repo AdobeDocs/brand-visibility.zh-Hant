@@ -63,7 +63,7 @@ ht-degree: 2%
 
 1. 輸入用於驗證[!DNL Adobe Commerce] API之要求的&#x200B;**[!UICONTROL API金鑰]**。
 
-   若要複製金鑰，請按一下[複製]。****
+   若要複製金鑰，請按一下[複製]。**&#x200B;**
 
 1. 按一下&#x200B;**[!UICONTROL 儲存]**。
 
@@ -80,7 +80,7 @@ ht-degree: 2%
 | [!UICONTROL Adobe Commerce端點] | [!DNL Adobe Commerce]執行個體的URL。 |
 | [!UICONTROL API 金鑰] | 用於存取[!DNL Adobe Commerce] API的驗證金鑰。 |
 
-若要移除存放區檢視設定，請開啟其專案，然後按一下[刪除]。****
+若要移除存放區檢視設定，請開啟其專案，然後按一下[刪除]。**&#x200B;**
 
 ### 確認租使用者和環境整備
 
