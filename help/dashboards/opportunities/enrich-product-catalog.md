@@ -73,7 +73,7 @@ Adobe Commerce 目錄代理會讀取您的產品目錄資料，並分析每個�
 
 審閱並選擇性編輯所選產品的建議後，按一下&#x200B;**「部署最佳化項目」**&#x200B;將已更新的產品名稱和說明發佈到您的 Adobe Commerce 目錄。 確認對話框會顯示已選取的產品和已套用的變更。 確認後，結果畫面會確認哪些產品已成功更新。
 
-由於擴充項目會直接套用至 Adobe Commerce 目錄，因此所有使用該目錄的管道都能立即取得更新後的產品名稱與說明，包括店面、廣告摘要，以及任何直接的 LLM 產品整合。 這可確保產品出現的每個管道都能傳達一致的高品質資訊。 請參閱[Adobe Commerce檔案](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/enrich-products/enrich-product-catalog)，深入瞭解Commerce Admin中的目錄擴充。
+由於擴充項目會直接套用至 Adobe Commerce 目錄，因此所有使用該目錄的管道都能立即取得更新後的產品名稱與說明，包括店面、廣告摘要，以及任何直接的 LLM 產品整合。 這可確保產品出現的每個管道都能傳達一致的高品質資訊。 請參閱[Adobe Commerce檔案](https://experienceleague.adobe.com/zh-hant/docs/commerce/abv-integration/enrich-products/enrich-product-catalog)，深入瞭解Commerce Admin中的目錄擴充。
 
 >[!NOTE]
 >
