@@ -1,11 +1,11 @@
 ---
 title: Adobe Commerce整合
-description: 瞭解如何將Adobe Commerce Cloud、內部部署、Adobe Commerce Optimizer或協力廠商目錄連線至[!DNL Adobe Brand Visibility]。
+description: 瞭解如何將Adobe Commerce Cloud或內部部署、[!DNL Adobe Commerce as a Cloud Service]、Adobe Commerce Optimizer或協力廠商目錄連線至[!DNL Adobe Brand Visibility]。
 role: Admin, User
 recommendations: noCatalog
-source-git-commit: 447eb4a4791d1dfca6d378bc4f1e3433fcd2867b
+source-git-commit: d30d8e3a0003dfea811590b3e56868a2b3f1a6cb
 workflow-type: tm+mt
-source-wordcount: '934'
+source-wordcount: '952'
 ht-degree: 2%
 ---
 
@@ -17,7 +17,9 @@ ht-degree: 2%
 
 使用與您的目錄來源相符的工作：
 
-- [[!DNL Adobe Commerce Cloud]或內部部署](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
+雲端基礎結構或內部部署目錄、[!DNL Adobe Commerce Optimizer]目錄或協力廠商目錄上的[!DNL Adobe Commerce]已擷取到[!DNL Adobe Commerce Optimizer]
+
+- [[!DNL Adobe Commerce Cloud]或內部部署或 [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
 - [協力廠商商務平台](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/third-party-commerce/third-party-commerce)
 
@@ -31,7 +33,7 @@ ht-degree: 2%
 - 您知道您是設定沙箱還是生產環境，以及目錄和[!DNL Adobe Brand Visibility]使用預期的環境。
 - Commerce管理員可提供架構特定的存取詳細資訊。 針對[!DNL Adobe Commerce Optimizer]，請與您的技術客戶經理協調以完成租使用者連線。
 
-## 連線您的Adobe Commerce Cloud或內部部署目錄
+## 連線您的Adobe Commerce Cloud或內部部署或[!DNL Adobe Commerce as a Cloud Service]目錄 {#connect-your-adobe-commerce-cloud-or-on-premises-catalog}
 
 設定存放區檢視連線，讓[!DNL Adobe Brand Visibility]可以存取您的[!DNL Adobe Commerce]目錄。 準備好商店檢視URL、環境ID、網站代碼、商店代碼和商店檢視代碼。
 
@@ -140,7 +142,7 @@ ht-degree: 2%
 
 ## 後續步驟
 
-將雲端或內部部署、[!DNL Adobe Commerce Optimizer]或協力廠商目錄上的[!DNL Adobe Commerce]連線至[!DNL Adobe Brand Visibility]後，您就可以解除鎖定目錄和產品頁面清單機會。
+將雲端或內部部署、[!DNL Adobe Commerce as a Cloud Service]、[!DNL Adobe Commerce Optimizer]或協力廠商目錄上的[!DNL Adobe Commerce]連線至[!DNL Adobe Brand Visibility]後，您就可以解除鎖定目錄和產品頁面清單機會。
 
 - [目錄擴充機會](./opportunities/enrich-product-catalog.md)
 - [產品詳細資料頁面商機](./opportunities/enrich-product-detail-pages.md)
