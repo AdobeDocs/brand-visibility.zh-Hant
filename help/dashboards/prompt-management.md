@@ -1,10 +1,10 @@
 ---
 title: 提示管理
 description: 在 Adobe Brand Visibility (前身為 LLM Optimizer) 中，了解如何使用提示管理來定義、組織及維護用於測量您品牌在 AI 平台間能見度的提示。
-source-git-commit: 63b6d18ba7584e9a822aabeabe6f3f21c2c7a4fe
+source-git-commit: c89be284f69762d1c0c5b394bb5a87427c74c85e
 workflow-type: tm+mt
-source-wordcount: '1249'
-ht-degree: 100%
+source-wordcount: '1288'
+ht-degree: 96%
 ---
 
 # 提示管理 {#prompt-management}
@@ -22,6 +22,12 @@ ht-degree: 100%
 * 建置及調整您的提示策略。
 * 管理用於測量能見度的提示。
 * 監視類別、意圖和追蹤 URL 的提示涵蓋範圍。
+
+## 提示策略 — 略過猜測
+
+本影片說明什麼是提示策略，如何依賴品牌可見度的提示策略而不是從頭開始建立綜合提示集，以及如何在Adobe Brand Visibility中使用提示策略。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507140/?captions=chi_hant&learn=on){transcript=true}
 
 ## 提示管理中的功能 {#capabilities}
 

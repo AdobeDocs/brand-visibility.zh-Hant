@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 6564f05c06d147d2d0535c02899bc0cd673f8866
 workflow-type: tm+mt
-source-wordcount: '1253'
-ht-degree: 100%
+source-wordcount: '1298'
+ht-degree: 96%
 ---
 
 # 代理式流量 {#agentic-traffic}
@@ -41,6 +41,12 @@ ht-degree: 100%
 * [代理式流量趨勢](#agentic-trends)
 * [上升最快者與下滑最快者](#top-bottom-movers)
 * [使用者代理與 URL 效能分析](#user-url-performance)
+
+## 為何CDN記錄轉送對行銷人員很重要
+
+此影片可協助您瞭解為何機器人和AI代理程式無法以人類的方式讀取頁面，瞭解為何CDN記錄轉送可開啟代理/AI流量的可見度，並瞭解該可見度如何啟用Edge的最佳化。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507120/?captions=chi_hant&learn=on){transcript=true}
 
 ## 內容傳遞網路記錄轉送 {#cdn-setup}
 
