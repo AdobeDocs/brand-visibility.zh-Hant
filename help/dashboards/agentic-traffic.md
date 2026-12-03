@@ -46,7 +46,7 @@ ht-degree: 96%
 
 此影片可協助您瞭解為何機器人和AI代理程式無法以人類的方式讀取頁面，瞭解為何CDN記錄轉送可開啟代理/AI流量的可見度，並瞭解該可見度如何啟用Edge的最佳化。
 
->[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507120/?captions=chi_hant&learn=on){transcript=true}
 
 ## 內容傳遞網路記錄轉送 {#cdn-setup}
 

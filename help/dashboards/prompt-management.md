@@ -27,7 +27,7 @@ ht-degree: 96%
 
 本影片說明什麼是提示策略，如何依賴品牌可見度的提示策略而不是從頭開始建立綜合提示集，以及如何在Adobe Brand Visibility中使用提示策略。
 
->[!VIDEO](https://video.tv.adobe.com/v/3507102/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507140/?captions=chi_hant&learn=on){transcript=true}
 
 ## 提示管理中的功能 {#capabilities}
 

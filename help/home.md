@@ -37,7 +37,7 @@ ht-degree: 100%
 ---
 # Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3507100/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507111/?captions=chi_hant&learn=on){transcript=true}
 
 Adobe Brand Visibility 是生成式 AI 優先的應用程式，並適用於生成式引擎最佳化，專門協助各品牌在 AI 驅動的搜尋環境中提升能見度、準確性和影響力。 此應用程式可以針對品牌在 AI 生成回答中的品牌存在感進行洞察分析、提供指示性內容建議，並自動執行最佳化修正。
 
