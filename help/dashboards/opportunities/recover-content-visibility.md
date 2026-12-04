@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: b7b137f02dfeec2c57c03d8aef961b56370d71f9
 workflow-type: tm+mt
-source-wordcount: '933'
-ht-degree: 100%
+source-wordcount: '971'
+ht-degree: 95%
 ---
 
 # 復原內容能見度
@@ -45,7 +45,7 @@ AI 代理只能引用其可存取的內容。 當頁面上的關鍵內容隱藏�
 
 ![復原內容能見度儀表板](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-如需概述此機會的影片，您可以觀看[復原內容能見度](https://www.youtube.com/watch?v=BigPyJssFCw)。
+如需概述此機會的影片，您可以觀看[復原內容能見度](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)。
 
 此機會可透過](/help/dashboards/optimize-at-edge/overview.md)邊緣最佳化[進行最佳化。 最佳化內容只會提供給 AI 代理，且不會影響真人訪客 (僅對機器人傳遞)。 最佳化會直接在內容傳遞網路層套用，無需變更 CMS，且可在數分鐘內生效，也不需開發人員參與，是快速且低風險的部署方式。
 
@@ -86,6 +86,12 @@ Adobe Brand Visibility 會比較 AI 代理可存取的內容與頁面上實際�
 >部署最佳化項目之前，必須先完成邊緣最佳化的上線流程。 如果您尚未上線，按一下&#x200B;**「部署最佳化項目」**，系統便會將您導向上線流程。 如需了解邊緣最佳化的運作方式、支援的內容傳遞網路提供者和上線流程的完整詳細資訊，請參閱[邊緣最佳化](/help/dashboards/optimize-at-edge/overview.md)頁面。
 
 ![部署至邊緣對話框](/help/dashboards/opportunities/assets/recover-content-visibility-deploy.png)
+
+## 復原內容可見度 — 選擇正確的頁面
+
+在本影片中，您將會瞭解為何復原可見度需要磁碟區（20個以上的URL）才能運作，以及如何正確設定。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
 
 ## 在示範中試用
 
