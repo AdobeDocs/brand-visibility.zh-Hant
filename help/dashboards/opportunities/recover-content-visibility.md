@@ -92,7 +92,7 @@ Adobe Brand Visibility 會比較 AI 代理可存取的內容與頁面上實際�
 
 在本影片中，您將會瞭解為何復原可見度需要磁碟區（20個以上的URL）才能運作，以及如何正確設定。
 
->[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509021/?captions=chi_hant&learn=on){transcript=true}
 
 ## 在示範中試用
 
