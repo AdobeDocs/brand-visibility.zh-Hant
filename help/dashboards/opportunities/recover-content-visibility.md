@@ -2,6 +2,7 @@
 title: 復原內容能見度
 description: 了解 Adobe Brand Visibility 如何識別對 AI 代理隱藏關鍵內容的頁面，以及如何透過邊緣最佳化復原這些內容的能見度。
 feature: Opportunities
+nudge: edit
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
 product_v2:
@@ -25,7 +26,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: b7b137f02dfeec2c57c03d8aef961b56370d71f9
+source-git-commit: 48f036b083651e9e05d7f931106306a7e50a42e0
 workflow-type: tm+mt
 source-wordcount: '971'
 ht-degree: 95%
@@ -45,9 +46,9 @@ AI 代理只能引用其可存取的內容。 當頁面上的關鍵內容隱藏�
 
 ![復原內容能見度儀表板](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-如需概述此機會的影片，您可以觀看[復原內容能見度](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)。
+如需概述此機會的影片，您可以觀看[復原內容能見度](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)。
 
-此機會可透過[&#128279;](/help/dashboards/optimize-at-edge/overview.md)邊緣最佳化進行最佳化。 最佳化內容只會提供給 AI 代理，且不會影響真人訪客 (僅對機器人傳遞)。 最佳化會直接在內容傳遞網路層套用，無需變更 CMS，且可在數分鐘內生效，也不需開發人員參與，是快速且低風險的部署方式。
+此機會可透過](/help/dashboards/optimize-at-edge/overview.md)邊緣最佳化[進行最佳化。 最佳化內容只會提供給 AI 代理，且不會影響真人訪客 (僅對機器人傳遞)。 最佳化會直接在內容傳遞網路層套用，無需變更 CMS，且可在數分鐘內生效，也不需開發人員參與，是快速且低風險的部署方式。
 
 ## 運作方式
 
@@ -91,7 +92,7 @@ Adobe Brand Visibility 會比較 AI 代理可存取的內容與頁面上實際�
 
 在本影片中，您將會瞭解為何復原可見度需要磁碟區（20個以上的URL）才能運作，以及如何正確設定。
 
->[!VIDEO](https://video.tv.adobe.com/v/3509021/?captions=chi_hant&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
 
 ## 在示範中試用
 
