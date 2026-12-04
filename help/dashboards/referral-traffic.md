@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
+source-git-commit: 4a47e88d009cd24d87cd9940ca4278ec10cf7026
 workflow-type: tm+mt
-source-wordcount: '741'
-ht-degree: 100%
+source-wordcount: '743'
+ht-degree: 97%
 ---
 
 # 轉介流量
@@ -90,7 +90,7 @@ ht-degree: 100%
 
 儀表板會顯示多項主要量度，以便凸顯整體轉介效能，而這些量度包括：
 
-* **來自 LLM 的轉介流量** - 真人使用者點擊 AI 產生回答之引用連結的總流量。
+* **來自LLM的引薦流量** — 來自在AI產生的答案中點按引文連結或廣告之人類使用者的總流量。
 * **同意率**：訪客接受同意提示的百分比。
 * **跳出率**：來自轉介來源但是沒有任何參與事件的工作階段之百分比。
 
