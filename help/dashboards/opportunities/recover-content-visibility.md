@@ -45,7 +45,7 @@ AI 代理只能引用其可存取的內容。 當頁面上的關鍵內容隱藏�
 
 ![復原內容能見度儀表板](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-如需概述此機會的影片，您可以觀看[復原內容能見度](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)。
+如需概述此機會的影片，您可以觀看[復原內容能見度](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)。
 
 此機會可透過[&#128279;](/help/dashboards/optimize-at-edge/overview.md)邊緣最佳化進行最佳化。 最佳化內容只會提供給 AI 代理，且不會影響真人訪客 (僅對機器人傳遞)。 最佳化會直接在內容傳遞網路層套用，無需變更 CMS，且可在數分鐘內生效，也不需開發人員參與，是快速且低風險的部署方式。
 
