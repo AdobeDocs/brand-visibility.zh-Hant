@@ -21,7 +21,7 @@ ht-degree: 2%
 
 - [[!DNL Adobe Commerce Cloud]或內部部署或 [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
-- [協力廠商商務平台](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/overview)
+- [協力廠商商務平台](https://experienceleague.adobe.com/zh-hant/docs/commerce/abv-integration/overview)
 
 ## 常見必要條件
 
