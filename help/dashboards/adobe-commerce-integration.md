@@ -3,9 +3,9 @@ title: Adobe Commerce整合
 description: 瞭解如何將Adobe Commerce Cloud或內部部署、[!DNL Adobe Commerce as a Cloud Service]、Adobe Commerce Optimizer或協力廠商目錄連線至[!DNL Adobe Brand Visibility]。
 role: Admin, User
 recommendations: noCatalog
-source-git-commit: d30d8e3a0003dfea811590b3e56868a2b3f1a6cb
+source-git-commit: 957b4455fa1fa01ac788bc92fa688426513b79b6
 workflow-type: tm+mt
-source-wordcount: '952'
+source-wordcount: '947'
 ht-degree: 2%
 ---
 
@@ -21,7 +21,7 @@ ht-degree: 2%
 
 - [[!DNL Adobe Commerce Cloud]或內部部署或 [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
-- [協力廠商商務平台](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/third-party-commerce/third-party-commerce)
+- [協力廠商商務平台](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/overview)
 
 ## 常見必要條件
 
@@ -63,7 +63,7 @@ ht-degree: 2%
 
 1. 輸入用於驗證[!DNL Adobe Commerce] API之要求的&#x200B;**[!UICONTROL API金鑰]**。
 
-   若要複製金鑰，請按一下[複製]。**&#x200B;**
+   若要複製金鑰，請按一下[複製]。****
 
 1. 按一下&#x200B;**[!UICONTROL 儲存]**。
 
@@ -80,7 +80,7 @@ ht-degree: 2%
 | [!UICONTROL Adobe Commerce端點] | [!DNL Adobe Commerce]執行個體的URL。 |
 | [!UICONTROL API 金鑰] | 用於存取[!DNL Adobe Commerce] API的驗證金鑰。 |
 
-若要移除存放區檢視設定，請開啟其專案，然後按一下[刪除]。**&#x200B;**
+若要移除存放區檢視設定，請開啟其專案，然後按一下[刪除]。****
 
 ### 確認租使用者和環境整備
 
