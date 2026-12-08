@@ -3,9 +3,9 @@ title: Adobe Commerce整合
 description: 瞭解如何將Adobe Commerce Cloud或內部部署、[!DNL Adobe Commerce as a Cloud Service]、Adobe Commerce Optimizer或協力廠商目錄連線至[!DNL Adobe Brand Visibility]。
 role: Admin, User
 recommendations: noCatalog
-source-git-commit: d30d8e3a0003dfea811590b3e56868a2b3f1a6cb
+source-git-commit: 957b4455fa1fa01ac788bc92fa688426513b79b6
 workflow-type: tm+mt
-source-wordcount: '952'
+source-wordcount: '947'
 ht-degree: 2%
 ---
 
@@ -21,7 +21,7 @@ ht-degree: 2%
 
 - [[!DNL Adobe Commerce Cloud]或內部部署或 [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
-- [協力廠商商務平台](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/third-party-commerce/third-party-commerce)
+- [協力廠商商務平台](https://experienceleague.adobe.com/zh-hant/docs/commerce/abv-integration/overview)
 
 ## 常見必要條件
 
