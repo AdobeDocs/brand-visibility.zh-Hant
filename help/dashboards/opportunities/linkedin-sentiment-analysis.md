@@ -156,7 +156,7 @@ Select **來源**&#x200B;圖示（**檢視此簡介的來源**）以檢視簡介
 
 如果您可以存取「同事」，則可以在聊天中提供簡短的上下文內容。 若您的環境支援下載的Markdown檔案格式，則Select **+**&#x200B;和&#x200B;**附加檔案**&#x200B;以上傳該檔案；否則，請貼上複製的簡短文字。 請同事協助處理一個交付專案，例如：「使用此摘要來草擬對LinkedIn貼文的回覆」。 在採取行動之前，請先檢閱其輸出和相關平台規則。
 
-可用的功能和檔案格式取決於貴組織的存取和設定。 這是手動移交：上傳摘要本身不會進行工作或更新其品牌可見度狀態。 請參閱[開始使用同事聊天](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide)。
+可用的功能和檔案格式取決於貴組織的存取和設定。 這是手動移交：上傳摘要本身不會進行工作或更新其品牌可見度狀態。 請參閱[開始使用同事聊天](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/ui-guide)。
 
 **為什麼LinkedIn對AI 搜尋很重要？**
 
