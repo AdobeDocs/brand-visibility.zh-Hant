@@ -26,15 +26,22 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 5395b0268b9387be29f2f5e0c047b1f448dcdcf3
+source-git-commit: a5c9d0734c65763c16d1d1db1e67323d6925e86e
 workflow-type: tm+mt
-source-wordcount: '4344'
-ht-degree: 81%
+source-wordcount: '4435'
+ht-degree: 80%
 ---
 
 # 發行說明
 
 Adobe Brand Visibility 會定期更新，提供新功能、增強功能並修正錯誤。 請審閱以下發行說明，了解各個版本的變更內容。
+
+## 2026-12-02
+
+**新增功能：**
+
+* **提示限制**
+  * Adobe Brand Visibility現在會根據客戶合約中的即時配置強制執行即時限制，這些限制會在其組織內所有品牌和市場之間共用。 客戶可以直接在提示資料庫中，檢視提示使用量、剩餘容量以及依品牌和市場的配置劃分。 「提示資料庫」中的產品內橫幅會在客戶接近或達到其提示限制時提醒客戶。 一旦達到限制，客戶必須刪除現有提示或購買額外的提示容量，才能新增或匯入新提示。
 
 ## 2026-11-30
 
