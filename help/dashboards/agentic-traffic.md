@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6564f05c06d147d2d0535c02899bc0cd673f8866
+source-git-commit: 751fa85eedd6c8c27caeb31a084e503e0bb39368
 workflow-type: tm+mt
-source-wordcount: '1298'
-ht-degree: 96%
+source-wordcount: '1347'
+ht-degree: 93%
 ---
 
 # 代理式流量 {#agentic-traffic}
@@ -46,7 +46,13 @@ ht-degree: 96%
 
 此影片可協助您瞭解為何機器人和AI代理程式無法以人類的方式讀取頁面，瞭解為何CDN記錄轉送可開啟代理/AI流量的可見度，並瞭解該可見度如何啟用Edge的最佳化。
 
->[!VIDEO](https://video.tv.adobe.com/v/3507120/?captions=chi_hant&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
+
+## 為什麼CDN記錄轉送對IT專業人員很重要
+
+此影片可協助您瞭解Adobe Brand Visibility會從CDN記錄檔收集哪些資料（以及未收集哪些資料），並逐步引導您設定CDN記錄檔轉送，以便啟用AI流量深入分析，同時保留對資料的控制權。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510623/?learn=on){transcript=true}
 
 ## 內容傳遞網路記錄轉送 {#cdn-setup}
 
