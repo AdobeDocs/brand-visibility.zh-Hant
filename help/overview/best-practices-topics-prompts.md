@@ -43,18 +43,25 @@ topic_v2:
     internal-label: Administration
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 9945af6b609ca568011b6a959f583cd1ed3a6bf4
 workflow-type: tm+mt
-source-wordcount: '1488'
-ht-degree: 100%
+source-wordcount: '1642'
+ht-degree: 86%
 ---
 # 設定要追蹤的類別、主題、提示和其他品牌的最佳做法
 
 本節說明決定如何設定要追蹤的類別、主題、提示和其他品牌的最佳做法。 此外，其中也包含產業提示資料庫的資訊，此資料庫是 Adobe 透過與產業專家進行深入研究後所開發而成。
 
-此設定是至關重要的第一步。 您現在的決定會確定如何針對您的業務情境量身打造相關資訊。 未來針對類別所做的任何變更，都會重設歷史資料。
+此設定是至關重要的第一步。 您現在的決定會確定如何針對您的業務情境量身打造相關資訊。 類別變更對歷史資料的影響方式，取決於您使用的Adobe Brand Visibility版本：
 
-[[!UICONTROL 品牌管理]](/help/dashboards/customer-configuration.md)儀表板可讓您定義如何在 LLM Optimizer 平台中監控與分析您的品牌。
+* **試用版：**&#x200B;變更提示類別可能導致歷史資料遺失。
+* **付費（由Semrush提供技術支援）：**&#x200B;類別和標籤更新會保留提示ID和歷史資料，前提是您不會刪除和重新新增提示。
+
+>[!NOTE]
+>
+>自訂標籤現在通常可供付費（由Semrush提供技術支援）客戶使用。 自訂標籤是組織和分組提示的建議方法，可取代舊類別和子類別。 如需詳細資訊，請參閱[管理自訂標籤](/help/dashboards/brands-management.md#manage-custom-tags)。
+
+[[!UICONTROL 品牌管理]](/help/dashboards/brands-management.md)儀表板是您定義如何在Adobe Brand Visibility平台中監視和分析品牌的位置。
 
 您可以在此處自訂類別 (例如業務單位或產品線)、追蹤其他品牌，並新增品牌提及別名，以擷取在不同提示中您的品牌之所有變化版本。 此設定可確保平台根據您的業務情境提供量身打造的洞察，讓您能夠準確地分析能見度、流量和機會。
 
@@ -118,7 +125,14 @@ LLM 工具中客戶在 AI 搜尋和提示行為方面的趨勢：
 
 >[!IMPORTANT]
 >
-> 請務必從一開始便正確地設定類別，因為對類別進行變更將會重設歷史資料。 這也意味著，如果您變更這些類別，便會失去變更之前的歷史資料。
+> 確保類別從一開始就設定正確。 類別變更對歷史資料的影響方式，取決於您使用的Adobe Brand Visibility版本：
+>
+> * **試用版：**&#x200B;變更提示類別可能導致歷史資料遺失。
+> * **付費（由Semrush提供技術支援）：**&#x200B;類別和標籤更新會保留提示ID和歷史資料，前提是您不會刪除和重新新增提示。
+
+>[!NOTE]
+>
+>對於付費（由Semrush提供技術支援）客戶，通常會提供自訂標籤，建議您使用這種方法來組織和分組提示，取代舊版類別和子類別。 如需詳細資訊，請參閱[管理自訂標籤](/help/dashboards/brands-management.md#manage-custom-tags)。
 
 以下概述您可以採取哪些類型的方法，以及您在什麼時候會選擇特定方法：
 
@@ -225,7 +239,8 @@ LLM 工具中客戶在 AI 搜尋和提示行為方面的趨勢：
 
 ## 了解更多
 
-* [品牌管理](/help/dashboards/customer-configuration.md)可讓您設定分類，以及追蹤其他品牌。
-* [提示資料庫](/help/dashboards/customer-configuration.md)可讓您設定主題和提示。
+* [品牌管理](/help/dashboards/brands-management.md)可讓您設定分類，以及追蹤其他品牌。
+* [管理自訂標籤](/help/dashboards/brands-management.md#manage-custom-tags)說明付費客戶如何建立並指派自訂標籤，以整理並分組提示。
+* [提示管理](/help/dashboards/prompt-management.md)是您設定主題和提示的位置。
 * [Adobe Brand Visibility 最佳做法](/help/tutorials/best-practices.md)介紹了 LLM 最佳化的最佳做法
 
